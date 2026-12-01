@@ -1,8 +1,10 @@
-# Kronb
+# Additional weights for Krona One
 
-Kronb 是基于 Krona One 的独立、非官方字重扩展。它保留了原作宽阔的字形和较小的笔画粗细对比，提供从 300 到 700 的五档静态字重。
+Four additional weights drawn by Ma Rui for [Krona One](https://fonts.google.com/specimen/Krona+One), shown here alongside Yvonne Schüttler’s original Regular. The four editable UFOs, test fonts and specimens are available for review. In this independent study, the original drawing sits at 600 on the comparison scale.
 
-Kronb is an independent, unofficial weight extension of Krona One. It brings this wide, low-contrast sans-serif to five static weights, from 300 to 700. [Krona One on Google Fonts](https://fonts.google.com/specimen/Krona+One)
+Ma Rui 为 Krona One 试作了四个新字重，与 Yvonne Schüttler 设计的原版 Regular 并列展示。四份可编辑 UFO、测试字体和字样都可供审阅。此独立项目将原版字形放在 600 一栏，便于比较。
+
+[Editable sources / 可编辑字形源](sources) · [Compare the weights / 字重对照](specimens/selected-glyphs.png) · [Test fonts / 测试字体](ttf)
 
 <a name="preview"></a>
 
@@ -11,12 +13,6 @@ Kronb is an independent, unofficial weight extension of Krona One. It brings thi
 https://github.com/user-attachments/assets/f1d15b11-8c71-47c9-988e-e6039ce9c193
 
 [宣传片 / Film (MP4, 11.5 s)](media/kronb-five-weights.mp4) · [查看全部 8 张字符对照图 / Browse all eight character sheets](specimens/README.md)
-
-## 为什么叫 Kronb？ / Why Kronb?
-
-原作的许可证将 **Krona** 和 **Krona One** 列为保留字体名称，因此这套独立扩展以 **Kronb** 发布。新名字保留了 `Kro` 开头，安装后在字体菜单里输入 `kro` 就能找到。
-
-The original font’s license reserves the names **Krona** and **Krona One**, so this independent extension is released as **Kronb**. The name keeps the `Kro` prefix so you can find it by typing `kro` in your font menu. [原作许可证 / Original license](https://github.com/google/fonts/blob/main/ofl/kronaone/OFL.txt)
 
 <a name="selected-glyphs"></a>
 
@@ -40,9 +36,9 @@ Each row shows the same glyph from Light 300 to Bold 700. The shaded 600 column 
 | 600 | 半粗 / SemiBold |
 | 700 | 粗体 / Bold |
 
-Krona One 原本只有 Regular（400）一款。Kronb 把原作字形放在 **SemiBold 600** 这一档，沿用它的轮廓、字距和渲染数据，并调整了字体名称和字重标记，让它在菜单中归入 Kronb 家族。300、400、500 和 700 是基于原作设计的四档新字重。
+Krona One 的原版是 Regular（400）。本项目在 **SemiBold 600** 中沿用原版轮廓、字距和渲染数据。300、400、500 和 700 是新增字重。
 
-Krona One originally came in a single Regular (400) style. Kronb uses that drawing for **SemiBold 600**, preserving its outlines, spacing and rendering tables. The installation name and weight metadata place it in the Kronb family. Light, Regular, Medium and Bold are the four new weights based on the original.
+The upstream Regular is weight 400. In these test fonts, **SemiBold 600** preserves its outlines, spacing and rendering tables. Light, Regular, Medium and Bold are the four additional designs.
 
 <a name="install"></a>
 
@@ -70,7 +66,7 @@ Use one `@font-face` rule for each file in the [WOFF2 folder](woff2), with the w
 }
 ```
 
-[下载字体包 / Download the font package](https://github.com/BakalaStudio/kronb-font/releases/latest)（TTF + WOFF2）
+[下载字体包 / Download the font package](https://github.com/BakalaStudio/additional-weights-for-krona-one/releases/tag/v0.947)（TTF + WOFF2）
 
 如需整个仓库，请选择 **Code → Download ZIP**。To download the whole repository, choose **Code → Download ZIP**.
 
@@ -79,5 +75,5 @@ Use one `@font-face` rule for each file in the [WOFF2 folder](woff2), with the w
 ## 署名与许可 / Credits and license
 
 - **Krona One** 由 Yvonne Schüttler 设计，Eben Sorkin 负责字距和字体成品制作。Designed by Yvonne Schüttler, with spacing and mastering by Eben Sorkin. © 2011 Sorkin Type Co. [原作与许可 / Upstream source and license](https://github.com/google/fonts/tree/main/ofl/kronaone)
-- **Kronb** 的新增字重由 Ma Rui 设计。New weight design by Ma Rui.
-- **许可证 / License**　Kronb 采用 SIL 开放字体许可证 1.1。Kronb is licensed under the [SIL Open Font License 1.1](OFL.txt).
+- **新增字重 / Additional weights**　Ma Rui.
+- **许可证 / License**　The font sources and builds are licensed under the [SIL Open Font License 1.1](OFL.txt).

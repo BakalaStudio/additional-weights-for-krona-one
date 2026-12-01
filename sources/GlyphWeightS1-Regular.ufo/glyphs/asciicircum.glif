@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="asciicircum" format="2">
+  <advance width="1698"/>
+  <unicode hex="005E"/>
+  <outline>
+    <contour>
+      <point x="256.33333333333337" y="494.33333333333337" type="line"/>
+      <point x="849.0000000000001" y="1399.3333333333335" type="line"/>
+      <point x="1441.6666666666665" y="494.33333333333366" type="line"/>
+      <point x="1279.3333333333333" y="387.0" type="line"/>
+      <point x="849.0000000000002" y="1048.6666666666667" type="line"/>
+      <point x="418.66666666666686" y="387.0000000000001" type="line"/>
+      <point x="256.3333333333333" y="494.33333333333337" type="line"/>
+    </contour>
+  </outline>
+</glyph>

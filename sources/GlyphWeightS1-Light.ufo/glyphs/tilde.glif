@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tilde" format="2">
+  <advance width="1236"/>
+  <unicode hex="02DC"/>
+  <outline>
+    <contour>
+      <point x="170.0" y="1468.5" type="curve"/>
+      <point x="170.0" y="1613.5" type="line"/>
+      <point x="239.74" y="1687.19"/>
+      <point x="337.94" y="1729.66"/>
+      <point x="430.0" y="1729.66" type="curve" smooth="yes"/>
+      <point x="589.23" y="1729.66"/>
+      <point x="668.23" y="1604.66"/>
+      <point x="806.0" y="1604.66" type="curve" smooth="yes"/>
+      <point x="889.94" y="1604.66"/>
+      <point x="999.74" y="1651.19"/>
+      <point x="1066.0" y="1718.5" type="curve"/>
+      <point x="1066.0" y="1573.5" type="line"/>
+      <point x="996.26" y="1499.81"/>
+      <point x="898.06" y="1457.34"/>
+      <point x="806.0" y="1457.34" type="curve" smooth="yes"/>
+      <point x="646.77" y="1457.34"/>
+      <point x="567.77" y="1582.34"/>
+      <point x="430.0" y="1582.34" type="curve" smooth="yes"/>
+      <point x="346.06" y="1582.34"/>
+      <point x="236.26" y="1535.81"/>
+    </contour>
+  </outline>
+</glyph>

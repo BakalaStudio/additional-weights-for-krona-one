@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="grave.cap" format="2">
+  <advance width="1244"/>
+  <outline>
+    <contour>
+      <point x="205.65" y="1830.36" type="line"/>
+      <point x="248.35" y="1981.64" type="line"/>
+      <point x="923.91" y="1798.49" type="line"/>
+      <point x="886.09" y="1665.51" type="line"/>
+    </contour>
+  </outline>
+</glyph>

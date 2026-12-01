@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="summation" format="2">
+  <advance width="1196"/>
+  <unicode hex="2211"/>
+  <outline>
+    <contour>
+      <point x="1083.0" y="-291.0" type="line"/>
+      <point x="66.0" y="-291.0" type="line"/>
+      <point x="66.0" y="-174.0" type="line"/>
+      <point x="533.0" y="518.0" type="line"/>
+      <point x="66.0" y="1209.0" type="line"/>
+      <point x="66.0" y="1325.0" type="line"/>
+      <point x="1083.0" y="1325.0" type="line"/>
+      <point x="1083.0" y="1108.0" type="line"/>
+      <point x="404.0" y="1108.0" type="line"/>
+      <point x="806.0" y="518.0" type="line"/>
+      <point x="404.0" y="-73.0" type="line"/>
+      <point x="1083.0" y="-73.0" type="line"/>
+    </contour>
+  </outline>
+</glyph>
