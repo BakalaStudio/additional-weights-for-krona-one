@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ccaron" format="2">
+  <advance width="1872"/>
+  <unicode hex="010C"/>
+  <outline>
+    <component base="C"/>
+    <component base="caron.cap" xOffset="401"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.krona.componentFlags</key>
+      <array>
+        <integer>516</integer>
+        <integer>4</integer>
+      </array>
+    </dict>
+  </lib>
+</glyph>

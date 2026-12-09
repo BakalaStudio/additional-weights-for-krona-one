@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<glyph name="Sacute" format="2">
+  <advance width="2053" />
+  <unicode hex="015A" />
+  <outline>
+    <component base="S" xOffset="0" />
+    <component base="acute.cap" xOffset="355" />
+  </outline>
+  <lib>
+    <dict>
+      <key>org.krona.componentFlags</key>
+      <array>
+        <integer>516</integer>
+        <integer>4</integer>
+      </array>
+    </dict>
+  </lib>
+</glyph>

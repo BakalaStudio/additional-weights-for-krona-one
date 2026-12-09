@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ncommaaccent" format="2">
+  <advance width="1717"/>
+  <unicode hex="0146"/>
+  <outline>
+    <component base="n"/>
+    <component base="commaaccent" xOffset="466"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.krona.componentFlags</key>
+      <array>
+        <integer>516</integer>
+        <integer>4</integer>
+      </array>
+    </dict>
+  </lib>
+</glyph>

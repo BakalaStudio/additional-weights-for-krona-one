@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ydieresis" format="2">
+  <advance width="1688"/>
+  <unicode hex="00FF"/>
+  <outline>
+    <component base="y"/>
+    <component base="dieresis" xOffset="218"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.krona.componentFlags</key>
+      <array>
+        <integer>516</integer>
+        <integer>4</integer>
+      </array>
+    </dict>
+  </lib>
+</glyph>

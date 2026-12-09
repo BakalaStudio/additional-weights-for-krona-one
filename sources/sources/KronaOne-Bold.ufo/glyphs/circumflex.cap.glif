@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<glyph name="circumflex.cap" format="2">
+  <advance width="1334" />
+  <outline>
+    <contour>
+      <point x="201" y="1837" type="line" />
+      <point x="665" y="2047" type="line" />
+      <point x="1129" y="1837" type="line" />
+      <point x="1006" y="1595" type="line" />
+      <point x="665" y="1755" type="line" />
+      <point x="324" y="1595" type="line" />
+    </contour>
+  </outline>
+</glyph>

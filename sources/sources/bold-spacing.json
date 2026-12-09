@@ -1,0 +1,29 @@
+[
+  {
+    "delta": 18,
+    "protect_after": {
+      "I": [],
+      "Iacute": [],
+      "Ibreve": [],
+      "Icircumflex": [],
+      "Idieresis": [
+        "Idieresis"
+      ],
+      "Idotaccent": [],
+      "Igrave": [],
+      "Imacron": [],
+      "Itilde": []
+    }
+  },
+  {
+    "delta": 16,
+    "protect_after": {
+      "dotlessi": [],
+      "ibreve": [],
+      "icircumflex": [],
+      "idieresis": [
+        "Itilde"
+      ]
+    }
+  }
+]

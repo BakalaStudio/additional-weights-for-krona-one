@@ -1,0 +1,2 @@
+964a8211daabaf133df6bf6c22515433f91d7dba2a3b48ae4184ae0592580b58  ttf/KronaOne-Variable.ttf
+858ba7a14a781d88dc382261efcff0e7d45b9977a003765fda1fbda48ceb45d8  woff2/KronaOne-Variable.woff2

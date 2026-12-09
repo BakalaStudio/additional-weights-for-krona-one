@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='utf-8'?>
+<glyph name="quotedblright" format="2">
+  <advance width="1477" />
+  <unicode hex="201D" />
+  <outline>
+    <contour>
+      <point x="999" y="1616" type="qcurve" />
+      <point x="1045" y="1616" />
+      <point x="1120" y="1587" />
+      <point x="1173" y="1533" />
+      <point x="1205" y="1452" />
+      <point x="1205" y="1404" type="qcurve" />
+      <point x="1205" y="1294" />
+      <point x="1055" y="1090" />
+      <point x="907" y="1010" type="qcurve" />
+      <point x="814" y="1144" type="line" />
+      <point x="851" y="1163" />
+      <point x="913" y="1204" />
+      <point x="956" y="1246" />
+      <point x="989" y="1290" />
+      <point x="998" y="1312" type="qcurve" />
+      <point x="957" y="1312" />
+      <point x="888" y="1337" />
+      <point x="840" y="1379" />
+      <point x="815" y="1434" />
+      <point x="815" y="1464" type="qcurve" />
+      <point x="815" y="1496" />
+      <point x="840" y="1549" />
+      <point x="888" y="1591" />
+      <point x="958" y="1616" />
+    </contour>
+    <contour>
+      <point x="455" y="1616" type="qcurve" />
+      <point x="501" y="1616" />
+      <point x="576" y="1587" />
+      <point x="629" y="1533" />
+      <point x="661" y="1452" />
+      <point x="661" y="1404" type="qcurve" />
+      <point x="661" y="1294" />
+      <point x="511" y="1090" />
+      <point x="363" y="1010" type="qcurve" />
+      <point x="270" y="1144" type="line" />
+      <point x="307" y="1163" />
+      <point x="369" y="1204" />
+      <point x="412" y="1246" />
+      <point x="445" y="1290" />
+      <point x="454" y="1312" type="qcurve" />
+      <point x="413" y="1312" />
+      <point x="344" y="1337" />
+      <point x="296" y="1379" />
+      <point x="271" y="1434" />
+      <point x="271" y="1464" type="qcurve" />
+      <point x="271" y="1496" />
+      <point x="296" y="1549" />
+      <point x="344" y="1591" />
+      <point x="414" y="1616" />
+    </contour>
+  </outline>
+</glyph>

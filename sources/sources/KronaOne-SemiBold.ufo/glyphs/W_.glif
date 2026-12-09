@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="W" format="2">
+  <advance width="2554"/>
+  <unicode hex="0057"/>
+  <outline>
+    <contour>
+      <point x="20" y="1563" type="line"/>
+      <point x="366" y="1563" type="line"/>
+      <point x="790" y="554" type="line"/>
+      <point x="888" y="310" type="line"/>
+      <point x="965" y="554" type="line"/>
+      <point x="1121" y="922" type="line"/>
+      <point x="840" y="1563" type="line"/>
+      <point x="1166" y="1563" type="line"/>
+      <point x="1281" y="1258" type="line"/>
+      <point x="1388" y="1563" type="line"/>
+      <point x="1714" y="1563" type="line"/>
+      <point x="1433" y="922" type="line"/>
+      <point x="1592" y="546" type="line"/>
+      <point x="1688" y="310" type="line"/>
+      <point x="1762" y="550" type="line"/>
+      <point x="2188" y="1563" type="line"/>
+      <point x="2534" y="1563" type="line"/>
+      <point x="1844" y="0" type="line"/>
+      <point x="1530" y="0" type="line"/>
+      <point x="1391" y="310" type="line"/>
+      <point x="1278" y="611" type="line"/>
+      <point x="1165" y="310" type="line"/>
+      <point x="1024" y="0" type="line"/>
+      <point x="710" y="0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

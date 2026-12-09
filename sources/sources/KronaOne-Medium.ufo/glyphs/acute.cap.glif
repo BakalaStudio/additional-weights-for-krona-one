@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<glyph name="acute.cap" format="2">
+  <advance width="1244" />
+  <outline>
+    <contour>
+      <point x="305" y="1827" type="line" />
+      <point x="980" y="2014" type="line" />
+      <point x="1040" y="1798" type="line" />
+      <point x="359" y="1637" type="line" />
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="guillemotright" format="2">
+  <advance width="2047"/>
+  <unicode hex="00BB"/>
+  <outline>
+    <component base="guilsinglleft" xScale="-0.99993896484375" xOffset="1212"/>
+    <component base="guilsinglleft" xScale="-0.99993896484375" xOffset="2042"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.krona.componentFlags</key>
+      <array>
+        <integer>4</integer>
+        <integer>4</integer>
+      </array>
+    </dict>
+  </lib>
+</glyph>

@@ -1,17 +1,31 @@
-# Editable sources
+# Building Krona One 1.030
 
-These four UFO packages contain the additional weights used in the v0.947 test fonts. Open a whole `.ufo` folder in an editor that supports the Unified Font Object format to inspect or edit its glyph outlines, components and advance widths. Each package contains 424 glyphs.
+Open [KronaOne.designspace](sources/KronaOne.designspace) in a compatible editor. The five UFO masters each contain 424 glyphs. Keep the directory structure intact so the relative paths resolve.
 
-| Study weight | Style | Editable source |
-| --- | --- | --- |
-| 300 | Light | [GlyphWeightS1-Light.ufo](GlyphWeightS1-Light.ufo) |
-| 400 | Regular | [GlyphWeightS1-Regular.ufo](GlyphWeightS1-Regular.ufo) |
-| 500 | Medium | [GlyphWeightS1-Medium.ufo](GlyphWeightS1-Medium.ufo) |
-| 600 | Original drawing | [Upstream Krona One Regular](https://github.com/google/fonts/tree/main/ofl/kronaone) |
-| 700 | Bold | [GlyphWeightS1-Bold.ufo](GlyphWeightS1-Bold.ufo) |
+| Weight | Master |
+| --- | --- |
+| 300 | [Light](sources/KronaOne-Light.ufo/) |
+| 400 | [Regular](sources/KronaOne-Regular.ufo/) |
+| 500 | [Medium](sources/KronaOne-Medium.ufo/) |
+| 600 | [SemiBold](sources/KronaOne-SemiBold.ufo/) |
+| 700 | [Bold](sources/KronaOne-Bold.ufo/) |
 
-Yvonne Schüttler designed the original Krona One Regular, with spacing and mastering by Eben Sorkin. The same drawing appears at 600 in this study. Ma Rui designed the four additional weights. The UFOs carry the working family name **GlyphWeight S1** and the revision of the last edit to each weight. The v0.947 test fonts use **Kronb** as their installation name.
+Run these commands from this directory. The reference environment uses Python 3.9.6 and fontTools 4.60.2.
 
-These packages preserve editable outlines. The published binaries also draw on frozen font inputs for OpenType layout and other tables. The repository does not yet include a standalone build that reproduces v0.947 from these UFOs alone.
+```sh
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python build.py
+shasum -a 256 KronaOne-Variable.ttf
+```
 
-[License](../OFL.txt) · [Character sheets](../specimens/README.md)
+Compare the result with the TTF entry in [SHA256SUMS.txt](../SHA256SUMS.txt). The build reads the UFO outlines, custom component flags and sidebearings, the table template, kerning feature file and spacing data. Keep those files together when editing.
+
+To create the web font from the same TTF, install Brotli in the virtual environment and run the following commands.
+
+```sh
+.venv/bin/python -m pip install Brotli==1.2.1
+.venv/bin/python -c "from fontTools.ttLib import TTFont; f=TTFont('KronaOne-Variable.ttf',recalcTimestamp=False); f.flavor='woff2'; f.save('KronaOne-Variable.woff2')"
+```
+
+[Project overview](../README.md) · [License](../OFL.txt)

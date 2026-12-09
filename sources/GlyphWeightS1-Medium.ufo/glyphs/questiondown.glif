@@ -1,8 +1,0 @@
-<?xml version='1.0' encoding='UTF-8'?>
-<glyph name="questiondown" format="2">
-  <advance width="1710"/>
-  <unicode hex="00BF"/>
-  <outline>
-    <component base="question" xScale="-0.99993896484375" yScale="-0.99993896484375" xOffset="1710" yOffset="1180"/>
-  </outline>
-</glyph>

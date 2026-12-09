@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<glyph name="dotlessj" format="2">
+  <advance width="683" />
+  <unicode hex="0237" />
+  <outline>
+    <contour>
+      <point x="193" y="1180" type="line" />
+      <point x="489" y="1180" type="line" />
+      <point x="489" y="177" type="line" />
+      <point x="489" y="89" />
+      <point x="474" y="-54" />
+      <point x="439" y="-176" />
+      <point x="380" y="-282" />
+      <point x="292" y="-380" />
+      <point x="170" y="-477" />
+      <point x="90" y="-530" type="qcurve" />
+      <point x="-19" y="-279" type="line" />
+      <point x="43" y="-233" />
+      <point x="125" y="-143" />
+      <point x="173" y="-45" />
+      <point x="193" y="67" />
+      <point x="193" y="134" type="qcurve" />
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<glyph name="caronvertical" format="2">
+  <advance width="497" />
+  <outline>
+    <contour>
+      <point x="207" y="1689" type="line" />
+      <point x="403" y="1664" type="line" />
+      <point x="304" y="1097" type="line" />
+      <point x="131" y="1121" type="line" />
+    </contour>
+  </outline>
+</glyph>

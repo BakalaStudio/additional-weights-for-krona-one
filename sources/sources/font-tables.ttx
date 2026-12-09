@@ -1,0 +1,2121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ttFont sfntVersion="\x00\x01\x00\x00" ttLibVersion="4.60">
+
+  <GlyphOrder>
+    <!-- The 'id' attribute is only for humans; it is ignored when parsed. -->
+    <GlyphID id="0" name=".notdef"/>
+    <GlyphID id="1" name=".null"/>
+    <GlyphID id="2" name="nonmarkingreturn"/>
+    <GlyphID id="3" name="space"/>
+    <GlyphID id="4" name="E"/>
+    <GlyphID id="5" name="I"/>
+    <GlyphID id="6" name="N"/>
+    <GlyphID id="7" name="S"/>
+    <GlyphID id="8" name="O"/>
+    <GlyphID id="9" name="a"/>
+    <GlyphID id="10" name="d"/>
+    <GlyphID id="11" name="h"/>
+    <GlyphID id="12" name="e"/>
+    <GlyphID id="13" name="s"/>
+    <GlyphID id="14" name="i"/>
+    <GlyphID id="15" name="o"/>
+    <GlyphID id="16" name="n"/>
+    <GlyphID id="17" name="H"/>
+    <GlyphID id="18" name="D"/>
+    <GlyphID id="19" name="j"/>
+    <GlyphID id="20" name="b"/>
+    <GlyphID id="21" name="r"/>
+    <GlyphID id="22" name="t"/>
+    <GlyphID id="23" name="l"/>
+    <GlyphID id="24" name="g"/>
+    <GlyphID id="25" name="k"/>
+    <GlyphID id="26" name="m"/>
+    <GlyphID id="27" name="f"/>
+    <GlyphID id="28" name="c"/>
+    <GlyphID id="29" name="p"/>
+    <GlyphID id="30" name="q"/>
+    <GlyphID id="31" name="u"/>
+    <GlyphID id="32" name="v"/>
+    <GlyphID id="33" name="w"/>
+    <GlyphID id="34" name="x"/>
+    <GlyphID id="35" name="z"/>
+    <GlyphID id="36" name="y"/>
+    <GlyphID id="37" name="F"/>
+    <GlyphID id="38" name="L"/>
+    <GlyphID id="39" name="T"/>
+    <GlyphID id="40" name="B"/>
+    <GlyphID id="41" name="J"/>
+    <GlyphID id="42" name="P"/>
+    <GlyphID id="43" name="K"/>
+    <GlyphID id="44" name="M"/>
+    <GlyphID id="45" name="R"/>
+    <GlyphID id="46" name="Q"/>
+    <GlyphID id="47" name="C"/>
+    <GlyphID id="48" name="G"/>
+    <GlyphID id="49" name="Z"/>
+    <GlyphID id="50" name="V"/>
+    <GlyphID id="51" name="W"/>
+    <GlyphID id="52" name="X"/>
+    <GlyphID id="53" name="U"/>
+    <GlyphID id="54" name="hyphen"/>
+    <GlyphID id="55" name="colon"/>
+    <GlyphID id="56" name="comma"/>
+    <GlyphID id="57" name="Y"/>
+    <GlyphID id="58" name="period"/>
+    <GlyphID id="59" name="one"/>
+    <GlyphID id="60" name="two"/>
+    <GlyphID id="61" name="four"/>
+    <GlyphID id="62" name="seven"/>
+    <GlyphID id="63" name="nine"/>
+    <GlyphID id="64" name="six"/>
+    <GlyphID id="65" name="three"/>
+    <GlyphID id="66" name="five"/>
+    <GlyphID id="67" name="eight"/>
+    <GlyphID id="68" name="zero"/>
+    <GlyphID id="69" name="semicolon"/>
+    <GlyphID id="70" name="periodcentered"/>
+    <GlyphID id="71" name="exclam"/>
+    <GlyphID id="72" name="question"/>
+    <GlyphID id="73" name="exclamdown"/>
+    <GlyphID id="74" name="questiondown"/>
+    <GlyphID id="75" name="asterisk"/>
+    <GlyphID id="76" name="bullet"/>
+    <GlyphID id="77" name="ampersand"/>
+    <GlyphID id="78" name="guilsinglleft"/>
+    <GlyphID id="79" name="guilsinglright"/>
+    <GlyphID id="80" name="guillemotleft"/>
+    <GlyphID id="81" name="guillemotright"/>
+    <GlyphID id="82" name="slash"/>
+    <GlyphID id="83" name="backslash"/>
+    <GlyphID id="84" name="bar"/>
+    <GlyphID id="85" name="brokenbar"/>
+    <GlyphID id="86" name="parenleft"/>
+    <GlyphID id="87" name="parenright"/>
+    <GlyphID id="88" name="bracketleft"/>
+    <GlyphID id="89" name="bracketright"/>
+    <GlyphID id="90" name="paragraph"/>
+    <GlyphID id="91" name="endash"/>
+    <GlyphID id="92" name="emdash"/>
+    <GlyphID id="93" name="quoteleft"/>
+    <GlyphID id="94" name="quoteright"/>
+    <GlyphID id="95" name="quotedblleft"/>
+    <GlyphID id="96" name="quotedblright"/>
+    <GlyphID id="97" name="quotesingle"/>
+    <GlyphID id="98" name="quotesinglbase"/>
+    <GlyphID id="99" name="quotedbl"/>
+    <GlyphID id="100" name="braceleft"/>
+    <GlyphID id="101" name="braceright"/>
+    <GlyphID id="102" name="quotedblbase"/>
+    <GlyphID id="103" name="at"/>
+    <GlyphID id="104" name="copyright"/>
+    <GlyphID id="105" name="registered"/>
+    <GlyphID id="106" name="mu"/>
+    <GlyphID id="107" name="ordfeminine"/>
+    <GlyphID id="108" name="ordmasculine"/>
+    <GlyphID id="109" name="degree"/>
+    <GlyphID id="110" name="less"/>
+    <GlyphID id="111" name="greater"/>
+    <GlyphID id="112" name="plus"/>
+    <GlyphID id="113" name="plusminus"/>
+    <GlyphID id="114" name="equal"/>
+    <GlyphID id="115" name="multiply"/>
+    <GlyphID id="116" name="divide"/>
+    <GlyphID id="117" name="percent"/>
+    <GlyphID id="118" name="acute"/>
+    <GlyphID id="119" name="grave"/>
+    <GlyphID id="120" name="section"/>
+    <GlyphID id="121" name="tilde"/>
+    <GlyphID id="122" name="macron"/>
+    <GlyphID id="123" name="cedilla"/>
+    <GlyphID id="124" name="dieresis"/>
+    <GlyphID id="125" name="yen"/>
+    <GlyphID id="126" name="sterling"/>
+    <GlyphID id="127" name="dollar"/>
+    <GlyphID id="128" name="currency"/>
+    <GlyphID id="129" name="cent"/>
+    <GlyphID id="130" name="numbersign"/>
+    <GlyphID id="131" name="logicalnot"/>
+    <GlyphID id="132" name="asciitilde"/>
+    <GlyphID id="133" name="asciicircum"/>
+    <GlyphID id="134" name="underscore"/>
+    <GlyphID id="135" name="onesuperior"/>
+    <GlyphID id="136" name="twosuperior"/>
+    <GlyphID id="137" name="threesuperior"/>
+    <GlyphID id="138" name="onequarter"/>
+    <GlyphID id="139" name="onehalf"/>
+    <GlyphID id="140" name="threequarters"/>
+    <GlyphID id="141" name="dotlessi"/>
+    <GlyphID id="142" name="eth"/>
+    <GlyphID id="143" name="thorn"/>
+    <GlyphID id="144" name="hbar"/>
+    <GlyphID id="145" name="Eth"/>
+    <GlyphID id="146" name="Thorn"/>
+    <GlyphID id="147" name="dotlessj"/>
+    <GlyphID id="148" name="commaaccent"/>
+    <GlyphID id="149" name="ring"/>
+    <GlyphID id="150" name="grave.cap"/>
+    <GlyphID id="151" name="acute.cap"/>
+    <GlyphID id="152" name="Lslash"/>
+    <GlyphID id="153" name="lslash"/>
+    <GlyphID id="154" name="dieresis.cap"/>
+    <GlyphID id="155" name="AE"/>
+    <GlyphID id="156" name="dotaccent"/>
+    <GlyphID id="157" name="Oslash"/>
+    <GlyphID id="158" name="germandbls"/>
+    <GlyphID id="159" name="OE"/>
+    <GlyphID id="160" name="oe"/>
+    <GlyphID id="161" name="ae"/>
+    <GlyphID id="162" name="Euro"/>
+    <GlyphID id="163" name="oslash"/>
+    <GlyphID id="164" name="ring.cap"/>
+    <GlyphID id="165" name="tilde.cap"/>
+    <GlyphID id="166" name="ellipsis"/>
+    <GlyphID id="167" name="trademark"/>
+    <GlyphID id="168" name="perthousand"/>
+    <GlyphID id="169" name="florin"/>
+    <GlyphID id="170" name="dagger"/>
+    <GlyphID id="171" name="daggerdbl"/>
+    <GlyphID id="172" name="lozenge"/>
+    <GlyphID id="173" name="Ccedilla"/>
+    <GlyphID id="174" name="kgreenlandic"/>
+    <GlyphID id="175" name="dotaccent.cap"/>
+    <GlyphID id="176" name="ldot"/>
+    <GlyphID id="177" name="nonbreakingspace"/>
+    <GlyphID id="178" name="A"/>
+    <GlyphID id="179" name="uni0001"/>
+    <GlyphID id="180" name="uni0002"/>
+    <GlyphID id="181" name="uni0003"/>
+    <GlyphID id="182" name="uni0004"/>
+    <GlyphID id="183" name="uni0005"/>
+    <GlyphID id="184" name="uni0006"/>
+    <GlyphID id="185" name="uni0007"/>
+    <GlyphID id="186" name="uni0008"/>
+    <GlyphID id="187" name="uni0009"/>
+    <GlyphID id="188" name="uni0010"/>
+    <GlyphID id="189" name="uni0011"/>
+    <GlyphID id="190" name="uni0012"/>
+    <GlyphID id="191" name="uni0013"/>
+    <GlyphID id="192" name="uni0014"/>
+    <GlyphID id="193" name="uni0015"/>
+    <GlyphID id="194" name="uni0016"/>
+    <GlyphID id="195" name="uni0017"/>
+    <GlyphID id="196" name="uni0018"/>
+    <GlyphID id="197" name="uni0019"/>
+    <GlyphID id="198" name="uni00AD"/>
+    <GlyphID id="199" name="eogonek"/>
+    <GlyphID id="200" name="ogonek"/>
+    <GlyphID id="201" name="aogonek"/>
+    <GlyphID id="202" name="Aogonek"/>
+    <GlyphID id="203" name="Eogonek"/>
+    <GlyphID id="204" name="caronvertical"/>
+    <GlyphID id="205" name="dcaron"/>
+    <GlyphID id="206" name="lcaron"/>
+    <GlyphID id="207" name="Lcaron"/>
+    <GlyphID id="208" name="tcaron"/>
+    <GlyphID id="209" name="iogonek"/>
+    <GlyphID id="210" name="Iogonek"/>
+    <GlyphID id="211" name="uogonek"/>
+    <GlyphID id="212" name="Uogonek"/>
+    <GlyphID id="213" name="Dcroat"/>
+    <GlyphID id="214" name="dcroat"/>
+    <GlyphID id="215" name="lacute"/>
+    <GlyphID id="216" name="tbar"/>
+    <GlyphID id="217" name="Tbar"/>
+    <GlyphID id="218" name="Hbar"/>
+    <GlyphID id="219" name="Lacute"/>
+    <GlyphID id="220" name="macron.cap"/>
+    <GlyphID id="221" name="Eng"/>
+    <GlyphID id="222" name="eng"/>
+    <GlyphID id="223" name="circumflex"/>
+    <GlyphID id="224" name="caron"/>
+    <GlyphID id="225" name="circumflex.cap"/>
+    <GlyphID id="226" name="caron.cap"/>
+    <GlyphID id="227" name="hungarumlaut"/>
+    <GlyphID id="228" name="breve"/>
+    <GlyphID id="229" name="hungarumlaut.cap"/>
+    <GlyphID id="230" name="breve.cap"/>
+    <GlyphID id="231" name="hcircumflex"/>
+    <GlyphID id="232" name="notequal"/>
+    <GlyphID id="233" name="Agrave"/>
+    <GlyphID id="234" name="Aacute"/>
+    <GlyphID id="235" name="Acircumflex"/>
+    <GlyphID id="236" name="Atilde"/>
+    <GlyphID id="237" name="Adieresis"/>
+    <GlyphID id="238" name="Amacron"/>
+    <GlyphID id="239" name="Abreve"/>
+    <GlyphID id="240" name="Aring"/>
+    <GlyphID id="241" name="Cacute"/>
+    <GlyphID id="242" name="Ccircumflex"/>
+    <GlyphID id="243" name="Ccaron"/>
+    <GlyphID id="244" name="Cdotaccent"/>
+    <GlyphID id="245" name="Dcaron"/>
+    <GlyphID id="246" name="Egrave"/>
+    <GlyphID id="247" name="Eacute"/>
+    <GlyphID id="248" name="Ecircumflex"/>
+    <GlyphID id="249" name="Ecaron"/>
+    <GlyphID id="250" name="Edieresis"/>
+    <GlyphID id="251" name="Emacron"/>
+    <GlyphID id="252" name="Ebreve"/>
+    <GlyphID id="253" name="Edotaccent"/>
+    <GlyphID id="254" name="Gcircumflex"/>
+    <GlyphID id="255" name="Gbreve"/>
+    <GlyphID id="256" name="Gcommaaccent"/>
+    <GlyphID id="257" name="Gdotaccent"/>
+    <GlyphID id="258" name="Hcircumflex"/>
+    <GlyphID id="259" name="Igrave"/>
+    <GlyphID id="260" name="Iacute"/>
+    <GlyphID id="261" name="Icircumflex"/>
+    <GlyphID id="262" name="Itilde"/>
+    <GlyphID id="263" name="Idieresis"/>
+    <GlyphID id="264" name="Imacron"/>
+    <GlyphID id="265" name="Ibreve"/>
+    <GlyphID id="266" name="Idotaccent"/>
+    <GlyphID id="267" name="IJ"/>
+    <GlyphID id="268" name="Jcircumflex"/>
+    <GlyphID id="269" name="Kcommaaccent"/>
+    <GlyphID id="270" name="Lcommaaccent"/>
+    <GlyphID id="271" name="Nacute"/>
+    <GlyphID id="272" name="Ncaron"/>
+    <GlyphID id="273" name="Ntilde"/>
+    <GlyphID id="274" name="Ncommaaccent"/>
+    <GlyphID id="275" name="Ograve"/>
+    <GlyphID id="276" name="Oacute"/>
+    <GlyphID id="277" name="Ocircumflex"/>
+    <GlyphID id="278" name="Otilde"/>
+    <GlyphID id="279" name="Odieresis"/>
+    <GlyphID id="280" name="Omacron"/>
+    <GlyphID id="281" name="Obreve"/>
+    <GlyphID id="282" name="Racute"/>
+    <GlyphID id="283" name="Rcaron"/>
+    <GlyphID id="284" name="Rcommaaccent"/>
+    <GlyphID id="285" name="Sacute"/>
+    <GlyphID id="286" name="Scircumflex"/>
+    <GlyphID id="287" name="Scaron"/>
+    <GlyphID id="288" name="Scedilla"/>
+    <GlyphID id="289" name="Scommaaccent"/>
+    <GlyphID id="290" name="Tcaron"/>
+    <GlyphID id="291" name="Tcommaaccent"/>
+    <GlyphID id="292" name="Ugrave"/>
+    <GlyphID id="293" name="Uacute"/>
+    <GlyphID id="294" name="Ucircumflex"/>
+    <GlyphID id="295" name="Utilde"/>
+    <GlyphID id="296" name="Udieresis"/>
+    <GlyphID id="297" name="Umacron"/>
+    <GlyphID id="298" name="Ubreve"/>
+    <GlyphID id="299" name="Uring"/>
+    <GlyphID id="300" name="Uhungarumlaut"/>
+    <GlyphID id="301" name="Ohungarumlaut"/>
+    <GlyphID id="302" name="Wgrave"/>
+    <GlyphID id="303" name="Wacute"/>
+    <GlyphID id="304" name="Wcircumflex"/>
+    <GlyphID id="305" name="Wdieresis"/>
+    <GlyphID id="306" name="Ygrave"/>
+    <GlyphID id="307" name="Yacute"/>
+    <GlyphID id="308" name="Ycircumflex"/>
+    <GlyphID id="309" name="Ydieresis"/>
+    <GlyphID id="310" name="Zacute"/>
+    <GlyphID id="311" name="Zcaron"/>
+    <GlyphID id="312" name="Zdotaccent"/>
+    <GlyphID id="313" name="agrave"/>
+    <GlyphID id="314" name="aacute"/>
+    <GlyphID id="315" name="acircumflex"/>
+    <GlyphID id="316" name="atilde"/>
+    <GlyphID id="317" name="adieresis"/>
+    <GlyphID id="318" name="amacron"/>
+    <GlyphID id="319" name="abreve"/>
+    <GlyphID id="320" name="aring"/>
+    <GlyphID id="321" name="cacute"/>
+    <GlyphID id="322" name="ccircumflex"/>
+    <GlyphID id="323" name="ccaron"/>
+    <GlyphID id="324" name="cdotaccent"/>
+    <GlyphID id="325" name="ccedilla"/>
+    <GlyphID id="326" name="aeacute"/>
+    <GlyphID id="327" name="egrave"/>
+    <GlyphID id="328" name="eacute"/>
+    <GlyphID id="329" name="ecircumflex"/>
+    <GlyphID id="330" name="ecaron"/>
+    <GlyphID id="331" name="edieresis"/>
+    <GlyphID id="332" name="emacron"/>
+    <GlyphID id="333" name="ebreve"/>
+    <GlyphID id="334" name="edotaccent"/>
+    <GlyphID id="335" name="gcircumflex"/>
+    <GlyphID id="336" name="gbreve"/>
+    <GlyphID id="337" name="gdotaccent"/>
+    <GlyphID id="338" name="gcommaaccent"/>
+    <GlyphID id="339" name="igrave"/>
+    <GlyphID id="340" name="iacute"/>
+    <GlyphID id="341" name="icircumflex"/>
+    <GlyphID id="342" name="itilde"/>
+    <GlyphID id="343" name="idieresis"/>
+    <GlyphID id="344" name="imacron"/>
+    <GlyphID id="345" name="ibreve"/>
+    <GlyphID id="346" name="ygrave"/>
+    <GlyphID id="347" name="yacute"/>
+    <GlyphID id="348" name="ycircumflex"/>
+    <GlyphID id="349" name="ydieresis"/>
+    <GlyphID id="350" name="wgrave"/>
+    <GlyphID id="351" name="wacute"/>
+    <GlyphID id="352" name="wcircumflex"/>
+    <GlyphID id="353" name="wdieresis"/>
+    <GlyphID id="354" name="ugrave"/>
+    <GlyphID id="355" name="uacute"/>
+    <GlyphID id="356" name="ucircumflex"/>
+    <GlyphID id="357" name="utilde"/>
+    <GlyphID id="358" name="udieresis"/>
+    <GlyphID id="359" name="umacron"/>
+    <GlyphID id="360" name="ubreve"/>
+    <GlyphID id="361" name="uring"/>
+    <GlyphID id="362" name="tcommaaccent"/>
+    <GlyphID id="363" name="scommaaccent"/>
+    <GlyphID id="364" name="scedilla"/>
+    <GlyphID id="365" name="sacute"/>
+    <GlyphID id="366" name="scircumflex"/>
+    <GlyphID id="367" name="scaron"/>
+    <GlyphID id="368" name="rcaron"/>
+    <GlyphID id="369" name="racute"/>
+    <GlyphID id="370" name="rcommaaccent"/>
+    <GlyphID id="371" name="ff"/>
+    <GlyphID id="372" name="fi"/>
+    <GlyphID id="373" name="fl"/>
+    <GlyphID id="374" name="zacute"/>
+    <GlyphID id="375" name="zcaron"/>
+    <GlyphID id="376" name="zdotaccent"/>
+    <GlyphID id="377" name="ograve"/>
+    <GlyphID id="378" name="oacute"/>
+    <GlyphID id="379" name="ocircumflex"/>
+    <GlyphID id="380" name="otilde"/>
+    <GlyphID id="381" name="odieresis"/>
+    <GlyphID id="382" name="omacron"/>
+    <GlyphID id="383" name="obreve"/>
+    <GlyphID id="384" name="nacute"/>
+    <GlyphID id="385" name="ncaron"/>
+    <GlyphID id="386" name="ntilde"/>
+    <GlyphID id="387" name="kcommaaccent"/>
+    <GlyphID id="388" name="jcircumflex"/>
+    <GlyphID id="389" name="ij"/>
+    <GlyphID id="390" name="ncommaaccent"/>
+    <GlyphID id="391" name="lcommaaccent"/>
+    <GlyphID id="392" name="uni1E61"/>
+    <GlyphID id="393" name="uni1E60"/>
+    <GlyphID id="394" name="uni1E57"/>
+    <GlyphID id="395" name="uni1E56"/>
+    <GlyphID id="396" name="uni1E41"/>
+    <GlyphID id="397" name="uni1E40"/>
+    <GlyphID id="398" name="uni1E1E"/>
+    <GlyphID id="399" name="uni1E0B"/>
+    <GlyphID id="400" name="uni1E0A"/>
+    <GlyphID id="401" name="uni1E03"/>
+    <GlyphID id="402" name="uni1E02"/>
+    <GlyphID id="403" name="uni1E1F"/>
+    <GlyphID id="404" name="uni1E6A"/>
+    <GlyphID id="405" name="uni1E6B"/>
+    <GlyphID id="406" name="ohungarumlaut"/>
+    <GlyphID id="407" name="uhungarumlaut"/>
+    <GlyphID id="408" name="Ldot"/>
+    <GlyphID id="409" name="minus"/>
+    <GlyphID id="410" name="infinity"/>
+    <GlyphID id="411" name="lessequal"/>
+    <GlyphID id="412" name="greaterequal"/>
+    <GlyphID id="413" name="partialdiff"/>
+    <GlyphID id="414" name="summation"/>
+    <GlyphID id="415" name="product"/>
+    <GlyphID id="416" name="pi"/>
+    <GlyphID id="417" name="integral"/>
+    <GlyphID id="418" name="Omega"/>
+    <GlyphID id="419" name="radical"/>
+    <GlyphID id="420" name="approxequal"/>
+    <GlyphID id="421" name="Delta"/>
+    <GlyphID id="422" name="fraction"/>
+    <GlyphID id="423" name="AEacute"/>
+  </GlyphOrder>
+
+  <head>
+    <!-- Most of this table will be recalculated by the compiler -->
+    <tableVersion value="1.0"/>
+    <fontRevision value="1.030"/>
+    <checkSumAdjustment value="0x60a39e94"/>
+    <magicNumber value="0x5f0f3cf5"/>
+    <flags value="00000000 00001001"/>
+    <unitsPerEm value="2048"/>
+    <created value="Fri Feb 17 20:49:00 2012"/>
+    <modified value="Fri Feb 17 18:51:21 2012"/>
+    <xMin value="-112"/>
+    <yMin value="-530"/>
+    <xMax value="2953"/>
+    <yMax value="2030"/>
+    <macStyle value="00000000 00000000"/>
+    <lowestRecPPEM value="9"/>
+    <fontDirectionHint value="2"/>
+    <indexToLocFormat value="0"/>
+    <glyphDataFormat value="0"/>
+  </head>
+
+  <hhea>
+    <tableVersion value="0x00010000"/>
+    <ascent value="2030"/>
+    <descent value="-530"/>
+    <lineGap value="0"/>
+    <advanceWidthMax value="3083"/>
+    <minLeftSideBearing value="-112"/>
+    <minRightSideBearing value="-509"/>
+    <xMaxExtent value="2953"/>
+    <caretSlopeRise value="1"/>
+    <caretSlopeRun value="0"/>
+    <caretOffset value="0"/>
+    <reserved0 value="0"/>
+    <reserved1 value="0"/>
+    <reserved2 value="0"/>
+    <reserved3 value="0"/>
+    <metricDataFormat value="0"/>
+    <numberOfHMetrics value="424"/>
+  </hhea>
+
+  <maxp>
+    <!-- Most of this table will be recalculated by the compiler -->
+    <tableVersion value="0x10000"/>
+    <numGlyphs value="424"/>
+    <maxPoints value="725"/>
+    <maxContours value="7"/>
+    <maxCompositePoints value="548"/>
+    <maxCompositeContours value="4"/>
+    <maxZones value="1"/>
+    <maxTwilightPoints value="0"/>
+    <maxStorage value="0"/>
+    <maxFunctionDefs value="0"/>
+    <maxInstructionDefs value="0"/>
+    <maxStackElements value="0"/>
+    <maxSizeOfInstructions value="0"/>
+    <maxComponentElements value="3"/>
+    <maxComponentDepth value="1"/>
+  </maxp>
+
+  <OS_2>
+    <!-- The fields 'usFirstCharIndex' and 'usLastCharIndex'
+         will be recalculated by the compiler -->
+    <version value="3"/>
+    <xAvgCharWidth value="1579"/>
+    <usWeightClass value="400"/>
+    <usWidthClass value="5"/>
+    <fsType value="00000000 00000000"/>
+    <ySubscriptXSize value="1434"/>
+    <ySubscriptYSize value="1331"/>
+    <ySubscriptXOffset value="0"/>
+    <ySubscriptYOffset value="287"/>
+    <ySuperscriptXSize value="1434"/>
+    <ySuperscriptYSize value="1331"/>
+    <ySuperscriptXOffset value="0"/>
+    <ySuperscriptYOffset value="977"/>
+    <yStrikeoutSize value="102"/>
+    <yStrikeoutPosition value="512"/>
+    <sFamilyClass value="0"/>
+    <panose>
+      <bFamilyType value="2"/>
+      <bSerifStyle value="1"/>
+      <bWeight value="6"/>
+      <bProportion value="5"/>
+      <bContrast value="3"/>
+      <bStrokeVariation value="5"/>
+      <bArmStyle value="0"/>
+      <bLetterForm value="6"/>
+      <bMidline value="0"/>
+      <bXHeight value="4"/>
+    </panose>
+    <ulUnicodeRange1 value="10100000 00000000 00000000 10101111"/>
+    <ulUnicodeRange2 value="01010000 00000000 00100000 01001010"/>
+    <ulUnicodeRange3 value="00000000 00000000 00000000 00000000"/>
+    <ulUnicodeRange4 value="00000000 00000000 00000000 00000000"/>
+    <achVendID value="STC "/>
+    <fsSelection value="00000000 01000000"/>
+    <usFirstCharIndex value="1"/>
+    <usLastCharIndex value="64258"/>
+    <sTypoAscender value="2030"/>
+    <sTypoDescender value="-530"/>
+    <sTypoLineGap value="0"/>
+    <usWinAscent value="2030"/>
+    <usWinDescent value="530"/>
+    <ulCodePageRange1 value="00100000 00000000 00000000 10010011"/>
+    <ulCodePageRange2 value="00000000 00000000 00000000 00000000"/>
+    <sxHeight value="1180"/>
+    <sCapHeight value="1563"/>
+    <usDefaultChar value="0"/>
+    <usBreakChar value="32"/>
+    <usMaxContext value="2"/>
+  </OS_2>
+
+  <cmap>
+    <tableVersion version="0"/>
+    <cmap_format_4 platformID="0" platEncID="3" language="0">
+      <map code="0x1" name="uni0001"/><!-- ???? -->
+      <map code="0x2" name="uni0002"/><!-- ???? -->
+      <map code="0x3" name="uni0003"/><!-- ???? -->
+      <map code="0x4" name="uni0004"/><!-- ???? -->
+      <map code="0x5" name="uni0005"/><!-- ???? -->
+      <map code="0x6" name="uni0006"/><!-- ???? -->
+      <map code="0x7" name="uni0007"/><!-- ???? -->
+      <map code="0x8" name="uni0008"/><!-- ???? -->
+      <map code="0x9" name="uni0009"/><!-- ???? -->
+      <map code="0x10" name="uni0010"/><!-- ???? -->
+      <map code="0x11" name="uni0011"/><!-- ???? -->
+      <map code="0x12" name="uni0012"/><!-- ???? -->
+      <map code="0x13" name="uni0013"/><!-- ???? -->
+      <map code="0x14" name="uni0014"/><!-- ???? -->
+      <map code="0x15" name="uni0015"/><!-- ???? -->
+      <map code="0x16" name="uni0016"/><!-- ???? -->
+      <map code="0x17" name="uni0017"/><!-- ???? -->
+      <map code="0x18" name="uni0018"/><!-- ???? -->
+      <map code="0x19" name="uni0019"/><!-- ???? -->
+      <map code="0x20" name="space"/><!-- SPACE -->
+      <map code="0x21" name="exclam"/><!-- EXCLAMATION MARK -->
+      <map code="0x22" name="quotedbl"/><!-- QUOTATION MARK -->
+      <map code="0x23" name="numbersign"/><!-- NUMBER SIGN -->
+      <map code="0x24" name="dollar"/><!-- DOLLAR SIGN -->
+      <map code="0x25" name="percent"/><!-- PERCENT SIGN -->
+      <map code="0x26" name="ampersand"/><!-- AMPERSAND -->
+      <map code="0x27" name="quotesingle"/><!-- APOSTROPHE -->
+      <map code="0x28" name="parenleft"/><!-- LEFT PARENTHESIS -->
+      <map code="0x29" name="parenright"/><!-- RIGHT PARENTHESIS -->
+      <map code="0x2a" name="asterisk"/><!-- ASTERISK -->
+      <map code="0x2b" name="plus"/><!-- PLUS SIGN -->
+      <map code="0x2c" name="comma"/><!-- COMMA -->
+      <map code="0x2d" name="hyphen"/><!-- HYPHEN-MINUS -->
+      <map code="0x2e" name="period"/><!-- FULL STOP -->
+      <map code="0x2f" name="slash"/><!-- SOLIDUS -->
+      <map code="0x30" name="zero"/><!-- DIGIT ZERO -->
+      <map code="0x31" name="one"/><!-- DIGIT ONE -->
+      <map code="0x32" name="two"/><!-- DIGIT TWO -->
+      <map code="0x33" name="three"/><!-- DIGIT THREE -->
+      <map code="0x34" name="four"/><!-- DIGIT FOUR -->
+      <map code="0x35" name="five"/><!-- DIGIT FIVE -->
+      <map code="0x36" name="six"/><!-- DIGIT SIX -->
+      <map code="0x37" name="seven"/><!-- DIGIT SEVEN -->
+      <map code="0x38" name="eight"/><!-- DIGIT EIGHT -->
+      <map code="0x39" name="nine"/><!-- DIGIT NINE -->
+      <map code="0x3a" name="colon"/><!-- COLON -->
+      <map code="0x3b" name="semicolon"/><!-- SEMICOLON -->
+      <map code="0x3c" name="less"/><!-- LESS-THAN SIGN -->
+      <map code="0x3d" name="equal"/><!-- EQUALS SIGN -->
+      <map code="0x3e" name="greater"/><!-- GREATER-THAN SIGN -->
+      <map code="0x3f" name="question"/><!-- QUESTION MARK -->
+      <map code="0x40" name="at"/><!-- COMMERCIAL AT -->
+      <map code="0x41" name="A"/><!-- LATIN CAPITAL LETTER A -->
+      <map code="0x42" name="B"/><!-- LATIN CAPITAL LETTER B -->
+      <map code="0x43" name="C"/><!-- LATIN CAPITAL LETTER C -->
+      <map code="0x44" name="D"/><!-- LATIN CAPITAL LETTER D -->
+      <map code="0x45" name="E"/><!-- LATIN CAPITAL LETTER E -->
+      <map code="0x46" name="F"/><!-- LATIN CAPITAL LETTER F -->
+      <map code="0x47" name="G"/><!-- LATIN CAPITAL LETTER G -->
+      <map code="0x48" name="H"/><!-- LATIN CAPITAL LETTER H -->
+      <map code="0x49" name="I"/><!-- LATIN CAPITAL LETTER I -->
+      <map code="0x4a" name="J"/><!-- LATIN CAPITAL LETTER J -->
+      <map code="0x4b" name="K"/><!-- LATIN CAPITAL LETTER K -->
+      <map code="0x4c" name="L"/><!-- LATIN CAPITAL LETTER L -->
+      <map code="0x4d" name="M"/><!-- LATIN CAPITAL LETTER M -->
+      <map code="0x4e" name="N"/><!-- LATIN CAPITAL LETTER N -->
+      <map code="0x4f" name="O"/><!-- LATIN CAPITAL LETTER O -->
+      <map code="0x50" name="P"/><!-- LATIN CAPITAL LETTER P -->
+      <map code="0x51" name="Q"/><!-- LATIN CAPITAL LETTER Q -->
+      <map code="0x52" name="R"/><!-- LATIN CAPITAL LETTER R -->
+      <map code="0x53" name="S"/><!-- LATIN CAPITAL LETTER S -->
+      <map code="0x54" name="T"/><!-- LATIN CAPITAL LETTER T -->
+      <map code="0x55" name="U"/><!-- LATIN CAPITAL LETTER U -->
+      <map code="0x56" name="V"/><!-- LATIN CAPITAL LETTER V -->
+      <map code="0x57" name="W"/><!-- LATIN CAPITAL LETTER W -->
+      <map code="0x58" name="X"/><!-- LATIN CAPITAL LETTER X -->
+      <map code="0x59" name="Y"/><!-- LATIN CAPITAL LETTER Y -->
+      <map code="0x5a" name="Z"/><!-- LATIN CAPITAL LETTER Z -->
+      <map code="0x5b" name="bracketleft"/><!-- LEFT SQUARE BRACKET -->
+      <map code="0x5c" name="backslash"/><!-- REVERSE SOLIDUS -->
+      <map code="0x5d" name="bracketright"/><!-- RIGHT SQUARE BRACKET -->
+      <map code="0x5e" name="asciicircum"/><!-- CIRCUMFLEX ACCENT -->
+      <map code="0x5f" name="underscore"/><!-- LOW LINE -->
+      <map code="0x60" name="grave"/><!-- GRAVE ACCENT -->
+      <map code="0x61" name="a"/><!-- LATIN SMALL LETTER A -->
+      <map code="0x62" name="b"/><!-- LATIN SMALL LETTER B -->
+      <map code="0x63" name="c"/><!-- LATIN SMALL LETTER C -->
+      <map code="0x64" name="d"/><!-- LATIN SMALL LETTER D -->
+      <map code="0x65" name="e"/><!-- LATIN SMALL LETTER E -->
+      <map code="0x66" name="f"/><!-- LATIN SMALL LETTER F -->
+      <map code="0x67" name="g"/><!-- LATIN SMALL LETTER G -->
+      <map code="0x68" name="h"/><!-- LATIN SMALL LETTER H -->
+      <map code="0x69" name="i"/><!-- LATIN SMALL LETTER I -->
+      <map code="0x6a" name="j"/><!-- LATIN SMALL LETTER J -->
+      <map code="0x6b" name="k"/><!-- LATIN SMALL LETTER K -->
+      <map code="0x6c" name="l"/><!-- LATIN SMALL LETTER L -->
+      <map code="0x6d" name="m"/><!-- LATIN SMALL LETTER M -->
+      <map code="0x6e" name="n"/><!-- LATIN SMALL LETTER N -->
+      <map code="0x6f" name="o"/><!-- LATIN SMALL LETTER O -->
+      <map code="0x70" name="p"/><!-- LATIN SMALL LETTER P -->
+      <map code="0x71" name="q"/><!-- LATIN SMALL LETTER Q -->
+      <map code="0x72" name="r"/><!-- LATIN SMALL LETTER R -->
+      <map code="0x73" name="s"/><!-- LATIN SMALL LETTER S -->
+      <map code="0x74" name="t"/><!-- LATIN SMALL LETTER T -->
+      <map code="0x75" name="u"/><!-- LATIN SMALL LETTER U -->
+      <map code="0x76" name="v"/><!-- LATIN SMALL LETTER V -->
+      <map code="0x77" name="w"/><!-- LATIN SMALL LETTER W -->
+      <map code="0x78" name="x"/><!-- LATIN SMALL LETTER X -->
+      <map code="0x79" name="y"/><!-- LATIN SMALL LETTER Y -->
+      <map code="0x7a" name="z"/><!-- LATIN SMALL LETTER Z -->
+      <map code="0x7b" name="braceleft"/><!-- LEFT CURLY BRACKET -->
+      <map code="0x7c" name="bar"/><!-- VERTICAL LINE -->
+      <map code="0x7d" name="braceright"/><!-- RIGHT CURLY BRACKET -->
+      <map code="0x7e" name="asciitilde"/><!-- TILDE -->
+      <map code="0xa0" name="nonbreakingspace"/><!-- NO-BREAK SPACE -->
+      <map code="0xa1" name="exclamdown"/><!-- INVERTED EXCLAMATION MARK -->
+      <map code="0xa2" name="cent"/><!-- CENT SIGN -->
+      <map code="0xa3" name="sterling"/><!-- POUND SIGN -->
+      <map code="0xa4" name="currency"/><!-- CURRENCY SIGN -->
+      <map code="0xa5" name="yen"/><!-- YEN SIGN -->
+      <map code="0xa6" name="brokenbar"/><!-- BROKEN BAR -->
+      <map code="0xa7" name="section"/><!-- SECTION SIGN -->
+      <map code="0xa8" name="dieresis"/><!-- DIAERESIS -->
+      <map code="0xa9" name="copyright"/><!-- COPYRIGHT SIGN -->
+      <map code="0xaa" name="ordfeminine"/><!-- FEMININE ORDINAL INDICATOR -->
+      <map code="0xab" name="guillemotleft"/><!-- LEFT-POINTING DOUBLE ANGLE QUOTATION MARK -->
+      <map code="0xac" name="logicalnot"/><!-- NOT SIGN -->
+      <map code="0xad" name="uni00AD"/><!-- SOFT HYPHEN -->
+      <map code="0xae" name="registered"/><!-- REGISTERED SIGN -->
+      <map code="0xaf" name="macron"/><!-- MACRON -->
+      <map code="0xb0" name="degree"/><!-- DEGREE SIGN -->
+      <map code="0xb1" name="plusminus"/><!-- PLUS-MINUS SIGN -->
+      <map code="0xb2" name="twosuperior"/><!-- SUPERSCRIPT TWO -->
+      <map code="0xb3" name="threesuperior"/><!-- SUPERSCRIPT THREE -->
+      <map code="0xb4" name="acute"/><!-- ACUTE ACCENT -->
+      <map code="0xb5" name="mu"/><!-- MICRO SIGN -->
+      <map code="0xb6" name="paragraph"/><!-- PILCROW SIGN -->
+      <map code="0xb7" name="periodcentered"/><!-- MIDDLE DOT -->
+      <map code="0xb8" name="cedilla"/><!-- CEDILLA -->
+      <map code="0xb9" name="onesuperior"/><!-- SUPERSCRIPT ONE -->
+      <map code="0xba" name="ordmasculine"/><!-- MASCULINE ORDINAL INDICATOR -->
+      <map code="0xbb" name="guillemotright"/><!-- RIGHT-POINTING DOUBLE ANGLE QUOTATION MARK -->
+      <map code="0xbc" name="onequarter"/><!-- VULGAR FRACTION ONE QUARTER -->
+      <map code="0xbd" name="onehalf"/><!-- VULGAR FRACTION ONE HALF -->
+      <map code="0xbe" name="threequarters"/><!-- VULGAR FRACTION THREE QUARTERS -->
+      <map code="0xbf" name="questiondown"/><!-- INVERTED QUESTION MARK -->
+      <map code="0xc0" name="Agrave"/><!-- LATIN CAPITAL LETTER A WITH GRAVE -->
+      <map code="0xc1" name="Aacute"/><!-- LATIN CAPITAL LETTER A WITH ACUTE -->
+      <map code="0xc2" name="Acircumflex"/><!-- LATIN CAPITAL LETTER A WITH CIRCUMFLEX -->
+      <map code="0xc3" name="Atilde"/><!-- LATIN CAPITAL LETTER A WITH TILDE -->
+      <map code="0xc4" name="Adieresis"/><!-- LATIN CAPITAL LETTER A WITH DIAERESIS -->
+      <map code="0xc5" name="Aring"/><!-- LATIN CAPITAL LETTER A WITH RING ABOVE -->
+      <map code="0xc6" name="AE"/><!-- LATIN CAPITAL LETTER AE -->
+      <map code="0xc7" name="Ccedilla"/><!-- LATIN CAPITAL LETTER C WITH CEDILLA -->
+      <map code="0xc8" name="Egrave"/><!-- LATIN CAPITAL LETTER E WITH GRAVE -->
+      <map code="0xc9" name="Eacute"/><!-- LATIN CAPITAL LETTER E WITH ACUTE -->
+      <map code="0xca" name="Ecircumflex"/><!-- LATIN CAPITAL LETTER E WITH CIRCUMFLEX -->
+      <map code="0xcb" name="Edieresis"/><!-- LATIN CAPITAL LETTER E WITH DIAERESIS -->
+      <map code="0xcc" name="Igrave"/><!-- LATIN CAPITAL LETTER I WITH GRAVE -->
+      <map code="0xcd" name="Iacute"/><!-- LATIN CAPITAL LETTER I WITH ACUTE -->
+      <map code="0xce" name="Icircumflex"/><!-- LATIN CAPITAL LETTER I WITH CIRCUMFLEX -->
+      <map code="0xcf" name="Idieresis"/><!-- LATIN CAPITAL LETTER I WITH DIAERESIS -->
+      <map code="0xd0" name="Eth"/><!-- LATIN CAPITAL LETTER ETH -->
+      <map code="0xd1" name="Ntilde"/><!-- LATIN CAPITAL LETTER N WITH TILDE -->
+      <map code="0xd2" name="Ograve"/><!-- LATIN CAPITAL LETTER O WITH GRAVE -->
+      <map code="0xd3" name="Oacute"/><!-- LATIN CAPITAL LETTER O WITH ACUTE -->
+      <map code="0xd4" name="Ocircumflex"/><!-- LATIN CAPITAL LETTER O WITH CIRCUMFLEX -->
+      <map code="0xd5" name="Otilde"/><!-- LATIN CAPITAL LETTER O WITH TILDE -->
+      <map code="0xd6" name="Odieresis"/><!-- LATIN CAPITAL LETTER O WITH DIAERESIS -->
+      <map code="0xd7" name="multiply"/><!-- MULTIPLICATION SIGN -->
+      <map code="0xd8" name="Oslash"/><!-- LATIN CAPITAL LETTER O WITH STROKE -->
+      <map code="0xd9" name="Ugrave"/><!-- LATIN CAPITAL LETTER U WITH GRAVE -->
+      <map code="0xda" name="Uacute"/><!-- LATIN CAPITAL LETTER U WITH ACUTE -->
+      <map code="0xdb" name="Ucircumflex"/><!-- LATIN CAPITAL LETTER U WITH CIRCUMFLEX -->
+      <map code="0xdc" name="Udieresis"/><!-- LATIN CAPITAL LETTER U WITH DIAERESIS -->
+      <map code="0xdd" name="Yacute"/><!-- LATIN CAPITAL LETTER Y WITH ACUTE -->
+      <map code="0xde" name="Thorn"/><!-- LATIN CAPITAL LETTER THORN -->
+      <map code="0xdf" name="germandbls"/><!-- LATIN SMALL LETTER SHARP S -->
+      <map code="0xe0" name="agrave"/><!-- LATIN SMALL LETTER A WITH GRAVE -->
+      <map code="0xe1" name="aacute"/><!-- LATIN SMALL LETTER A WITH ACUTE -->
+      <map code="0xe2" name="acircumflex"/><!-- LATIN SMALL LETTER A WITH CIRCUMFLEX -->
+      <map code="0xe3" name="atilde"/><!-- LATIN SMALL LETTER A WITH TILDE -->
+      <map code="0xe4" name="adieresis"/><!-- LATIN SMALL LETTER A WITH DIAERESIS -->
+      <map code="0xe5" name="aring"/><!-- LATIN SMALL LETTER A WITH RING ABOVE -->
+      <map code="0xe6" name="ae"/><!-- LATIN SMALL LETTER AE -->
+      <map code="0xe7" name="ccedilla"/><!-- LATIN SMALL LETTER C WITH CEDILLA -->
+      <map code="0xe8" name="egrave"/><!-- LATIN SMALL LETTER E WITH GRAVE -->
+      <map code="0xe9" name="eacute"/><!-- LATIN SMALL LETTER E WITH ACUTE -->
+      <map code="0xea" name="ecircumflex"/><!-- LATIN SMALL LETTER E WITH CIRCUMFLEX -->
+      <map code="0xeb" name="edieresis"/><!-- LATIN SMALL LETTER E WITH DIAERESIS -->
+      <map code="0xec" name="igrave"/><!-- LATIN SMALL LETTER I WITH GRAVE -->
+      <map code="0xed" name="iacute"/><!-- LATIN SMALL LETTER I WITH ACUTE -->
+      <map code="0xee" name="icircumflex"/><!-- LATIN SMALL LETTER I WITH CIRCUMFLEX -->
+      <map code="0xef" name="idieresis"/><!-- LATIN SMALL LETTER I WITH DIAERESIS -->
+      <map code="0xf0" name="eth"/><!-- LATIN SMALL LETTER ETH -->
+      <map code="0xf1" name="ntilde"/><!-- LATIN SMALL LETTER N WITH TILDE -->
+      <map code="0xf2" name="ograve"/><!-- LATIN SMALL LETTER O WITH GRAVE -->
+      <map code="0xf3" name="oacute"/><!-- LATIN SMALL LETTER O WITH ACUTE -->
+      <map code="0xf4" name="ocircumflex"/><!-- LATIN SMALL LETTER O WITH CIRCUMFLEX -->
+      <map code="0xf5" name="otilde"/><!-- LATIN SMALL LETTER O WITH TILDE -->
+      <map code="0xf6" name="odieresis"/><!-- LATIN SMALL LETTER O WITH DIAERESIS -->
+      <map code="0xf7" name="divide"/><!-- DIVISION SIGN -->
+      <map code="0xf8" name="oslash"/><!-- LATIN SMALL LETTER O WITH STROKE -->
+      <map code="0xf9" name="ugrave"/><!-- LATIN SMALL LETTER U WITH GRAVE -->
+      <map code="0xfa" name="uacute"/><!-- LATIN SMALL LETTER U WITH ACUTE -->
+      <map code="0xfb" name="ucircumflex"/><!-- LATIN SMALL LETTER U WITH CIRCUMFLEX -->
+      <map code="0xfc" name="udieresis"/><!-- LATIN SMALL LETTER U WITH DIAERESIS -->
+      <map code="0xfd" name="yacute"/><!-- LATIN SMALL LETTER Y WITH ACUTE -->
+      <map code="0xfe" name="thorn"/><!-- LATIN SMALL LETTER THORN -->
+      <map code="0xff" name="ydieresis"/><!-- LATIN SMALL LETTER Y WITH DIAERESIS -->
+      <map code="0x100" name="Amacron"/><!-- LATIN CAPITAL LETTER A WITH MACRON -->
+      <map code="0x101" name="amacron"/><!-- LATIN SMALL LETTER A WITH MACRON -->
+      <map code="0x102" name="Abreve"/><!-- LATIN CAPITAL LETTER A WITH BREVE -->
+      <map code="0x103" name="abreve"/><!-- LATIN SMALL LETTER A WITH BREVE -->
+      <map code="0x104" name="Aogonek"/><!-- LATIN CAPITAL LETTER A WITH OGONEK -->
+      <map code="0x105" name="aogonek"/><!-- LATIN SMALL LETTER A WITH OGONEK -->
+      <map code="0x106" name="Cacute"/><!-- LATIN CAPITAL LETTER C WITH ACUTE -->
+      <map code="0x107" name="cacute"/><!-- LATIN SMALL LETTER C WITH ACUTE -->
+      <map code="0x108" name="Ccircumflex"/><!-- LATIN CAPITAL LETTER C WITH CIRCUMFLEX -->
+      <map code="0x109" name="ccircumflex"/><!-- LATIN SMALL LETTER C WITH CIRCUMFLEX -->
+      <map code="0x10a" name="Cdotaccent"/><!-- LATIN CAPITAL LETTER C WITH DOT ABOVE -->
+      <map code="0x10b" name="cdotaccent"/><!-- LATIN SMALL LETTER C WITH DOT ABOVE -->
+      <map code="0x10c" name="Ccaron"/><!-- LATIN CAPITAL LETTER C WITH CARON -->
+      <map code="0x10d" name="ccaron"/><!-- LATIN SMALL LETTER C WITH CARON -->
+      <map code="0x10e" name="Dcaron"/><!-- LATIN CAPITAL LETTER D WITH CARON -->
+      <map code="0x10f" name="dcaron"/><!-- LATIN SMALL LETTER D WITH CARON -->
+      <map code="0x110" name="Dcroat"/><!-- LATIN CAPITAL LETTER D WITH STROKE -->
+      <map code="0x111" name="dcroat"/><!-- LATIN SMALL LETTER D WITH STROKE -->
+      <map code="0x112" name="Emacron"/><!-- LATIN CAPITAL LETTER E WITH MACRON -->
+      <map code="0x113" name="emacron"/><!-- LATIN SMALL LETTER E WITH MACRON -->
+      <map code="0x114" name="Ebreve"/><!-- LATIN CAPITAL LETTER E WITH BREVE -->
+      <map code="0x115" name="ebreve"/><!-- LATIN SMALL LETTER E WITH BREVE -->
+      <map code="0x116" name="Edotaccent"/><!-- LATIN CAPITAL LETTER E WITH DOT ABOVE -->
+      <map code="0x117" name="edotaccent"/><!-- LATIN SMALL LETTER E WITH DOT ABOVE -->
+      <map code="0x118" name="Eogonek"/><!-- LATIN CAPITAL LETTER E WITH OGONEK -->
+      <map code="0x119" name="eogonek"/><!-- LATIN SMALL LETTER E WITH OGONEK -->
+      <map code="0x11a" name="Ecaron"/><!-- LATIN CAPITAL LETTER E WITH CARON -->
+      <map code="0x11b" name="ecaron"/><!-- LATIN SMALL LETTER E WITH CARON -->
+      <map code="0x11c" name="Gcircumflex"/><!-- LATIN CAPITAL LETTER G WITH CIRCUMFLEX -->
+      <map code="0x11d" name="gcircumflex"/><!-- LATIN SMALL LETTER G WITH CIRCUMFLEX -->
+      <map code="0x11e" name="Gbreve"/><!-- LATIN CAPITAL LETTER G WITH BREVE -->
+      <map code="0x11f" name="gbreve"/><!-- LATIN SMALL LETTER G WITH BREVE -->
+      <map code="0x120" name="Gdotaccent"/><!-- LATIN CAPITAL LETTER G WITH DOT ABOVE -->
+      <map code="0x121" name="gdotaccent"/><!-- LATIN SMALL LETTER G WITH DOT ABOVE -->
+      <map code="0x122" name="Gcommaaccent"/><!-- LATIN CAPITAL LETTER G WITH CEDILLA -->
+      <map code="0x123" name="gcommaaccent"/><!-- LATIN SMALL LETTER G WITH CEDILLA -->
+      <map code="0x124" name="Hcircumflex"/><!-- LATIN CAPITAL LETTER H WITH CIRCUMFLEX -->
+      <map code="0x125" name="hcircumflex"/><!-- LATIN SMALL LETTER H WITH CIRCUMFLEX -->
+      <map code="0x126" name="Hbar"/><!-- LATIN CAPITAL LETTER H WITH STROKE -->
+      <map code="0x127" name="hbar"/><!-- LATIN SMALL LETTER H WITH STROKE -->
+      <map code="0x128" name="Itilde"/><!-- LATIN CAPITAL LETTER I WITH TILDE -->
+      <map code="0x129" name="itilde"/><!-- LATIN SMALL LETTER I WITH TILDE -->
+      <map code="0x12a" name="Imacron"/><!-- LATIN CAPITAL LETTER I WITH MACRON -->
+      <map code="0x12b" name="imacron"/><!-- LATIN SMALL LETTER I WITH MACRON -->
+      <map code="0x12c" name="Ibreve"/><!-- LATIN CAPITAL LETTER I WITH BREVE -->
+      <map code="0x12d" name="ibreve"/><!-- LATIN SMALL LETTER I WITH BREVE -->
+      <map code="0x12e" name="Iogonek"/><!-- LATIN CAPITAL LETTER I WITH OGONEK -->
+      <map code="0x12f" name="iogonek"/><!-- LATIN SMALL LETTER I WITH OGONEK -->
+      <map code="0x130" name="Idotaccent"/><!-- LATIN CAPITAL LETTER I WITH DOT ABOVE -->
+      <map code="0x131" name="dotlessi"/><!-- LATIN SMALL LETTER DOTLESS I -->
+      <map code="0x132" name="IJ"/><!-- LATIN CAPITAL LIGATURE IJ -->
+      <map code="0x133" name="ij"/><!-- LATIN SMALL LIGATURE IJ -->
+      <map code="0x134" name="Jcircumflex"/><!-- LATIN CAPITAL LETTER J WITH CIRCUMFLEX -->
+      <map code="0x135" name="jcircumflex"/><!-- LATIN SMALL LETTER J WITH CIRCUMFLEX -->
+      <map code="0x136" name="Kcommaaccent"/><!-- LATIN CAPITAL LETTER K WITH CEDILLA -->
+      <map code="0x137" name="kcommaaccent"/><!-- LATIN SMALL LETTER K WITH CEDILLA -->
+      <map code="0x138" name="kgreenlandic"/><!-- LATIN SMALL LETTER KRA -->
+      <map code="0x139" name="Lacute"/><!-- LATIN CAPITAL LETTER L WITH ACUTE -->
+      <map code="0x13a" name="lacute"/><!-- LATIN SMALL LETTER L WITH ACUTE -->
+      <map code="0x13b" name="Lcommaaccent"/><!-- LATIN CAPITAL LETTER L WITH CEDILLA -->
+      <map code="0x13c" name="lcommaaccent"/><!-- LATIN SMALL LETTER L WITH CEDILLA -->
+      <map code="0x13d" name="Lcaron"/><!-- LATIN CAPITAL LETTER L WITH CARON -->
+      <map code="0x13e" name="lcaron"/><!-- LATIN SMALL LETTER L WITH CARON -->
+      <map code="0x13f" name="Ldot"/><!-- LATIN CAPITAL LETTER L WITH MIDDLE DOT -->
+      <map code="0x140" name="ldot"/><!-- LATIN SMALL LETTER L WITH MIDDLE DOT -->
+      <map code="0x141" name="Lslash"/><!-- LATIN CAPITAL LETTER L WITH STROKE -->
+      <map code="0x142" name="lslash"/><!-- LATIN SMALL LETTER L WITH STROKE -->
+      <map code="0x143" name="Nacute"/><!-- LATIN CAPITAL LETTER N WITH ACUTE -->
+      <map code="0x144" name="nacute"/><!-- LATIN SMALL LETTER N WITH ACUTE -->
+      <map code="0x145" name="Ncommaaccent"/><!-- LATIN CAPITAL LETTER N WITH CEDILLA -->
+      <map code="0x146" name="ncommaaccent"/><!-- LATIN SMALL LETTER N WITH CEDILLA -->
+      <map code="0x147" name="Ncaron"/><!-- LATIN CAPITAL LETTER N WITH CARON -->
+      <map code="0x148" name="ncaron"/><!-- LATIN SMALL LETTER N WITH CARON -->
+      <map code="0x14a" name="Eng"/><!-- LATIN CAPITAL LETTER ENG -->
+      <map code="0x14b" name="eng"/><!-- LATIN SMALL LETTER ENG -->
+      <map code="0x14c" name="Omacron"/><!-- LATIN CAPITAL LETTER O WITH MACRON -->
+      <map code="0x14d" name="omacron"/><!-- LATIN SMALL LETTER O WITH MACRON -->
+      <map code="0x14e" name="Obreve"/><!-- LATIN CAPITAL LETTER O WITH BREVE -->
+      <map code="0x14f" name="obreve"/><!-- LATIN SMALL LETTER O WITH BREVE -->
+      <map code="0x150" name="Ohungarumlaut"/><!-- LATIN CAPITAL LETTER O WITH DOUBLE ACUTE -->
+      <map code="0x151" name="ohungarumlaut"/><!-- LATIN SMALL LETTER O WITH DOUBLE ACUTE -->
+      <map code="0x152" name="OE"/><!-- LATIN CAPITAL LIGATURE OE -->
+      <map code="0x153" name="oe"/><!-- LATIN SMALL LIGATURE OE -->
+      <map code="0x154" name="Racute"/><!-- LATIN CAPITAL LETTER R WITH ACUTE -->
+      <map code="0x155" name="racute"/><!-- LATIN SMALL LETTER R WITH ACUTE -->
+      <map code="0x156" name="Rcommaaccent"/><!-- LATIN CAPITAL LETTER R WITH CEDILLA -->
+      <map code="0x157" name="rcommaaccent"/><!-- LATIN SMALL LETTER R WITH CEDILLA -->
+      <map code="0x158" name="Rcaron"/><!-- LATIN CAPITAL LETTER R WITH CARON -->
+      <map code="0x159" name="rcaron"/><!-- LATIN SMALL LETTER R WITH CARON -->
+      <map code="0x15a" name="Sacute"/><!-- LATIN CAPITAL LETTER S WITH ACUTE -->
+      <map code="0x15b" name="sacute"/><!-- LATIN SMALL LETTER S WITH ACUTE -->
+      <map code="0x15c" name="Scircumflex"/><!-- LATIN CAPITAL LETTER S WITH CIRCUMFLEX -->
+      <map code="0x15d" name="scircumflex"/><!-- LATIN SMALL LETTER S WITH CIRCUMFLEX -->
+      <map code="0x15e" name="Scedilla"/><!-- LATIN CAPITAL LETTER S WITH CEDILLA -->
+      <map code="0x15f" name="scedilla"/><!-- LATIN SMALL LETTER S WITH CEDILLA -->
+      <map code="0x160" name="Scaron"/><!-- LATIN CAPITAL LETTER S WITH CARON -->
+      <map code="0x161" name="scaron"/><!-- LATIN SMALL LETTER S WITH CARON -->
+      <map code="0x162" name="Tcommaaccent"/><!-- LATIN CAPITAL LETTER T WITH CEDILLA -->
+      <map code="0x163" name="tcommaaccent"/><!-- LATIN SMALL LETTER T WITH CEDILLA -->
+      <map code="0x164" name="Tcaron"/><!-- LATIN CAPITAL LETTER T WITH CARON -->
+      <map code="0x165" name="tcaron"/><!-- LATIN SMALL LETTER T WITH CARON -->
+      <map code="0x166" name="Tbar"/><!-- LATIN CAPITAL LETTER T WITH STROKE -->
+      <map code="0x167" name="tbar"/><!-- LATIN SMALL LETTER T WITH STROKE -->
+      <map code="0x168" name="Utilde"/><!-- LATIN CAPITAL LETTER U WITH TILDE -->
+      <map code="0x169" name="utilde"/><!-- LATIN SMALL LETTER U WITH TILDE -->
+      <map code="0x16a" name="Umacron"/><!-- LATIN CAPITAL LETTER U WITH MACRON -->
+      <map code="0x16b" name="umacron"/><!-- LATIN SMALL LETTER U WITH MACRON -->
+      <map code="0x16c" name="Ubreve"/><!-- LATIN CAPITAL LETTER U WITH BREVE -->
+      <map code="0x16d" name="ubreve"/><!-- LATIN SMALL LETTER U WITH BREVE -->
+      <map code="0x16e" name="Uring"/><!-- LATIN CAPITAL LETTER U WITH RING ABOVE -->
+      <map code="0x16f" name="uring"/><!-- LATIN SMALL LETTER U WITH RING ABOVE -->
+      <map code="0x170" name="Uhungarumlaut"/><!-- LATIN CAPITAL LETTER U WITH DOUBLE ACUTE -->
+      <map code="0x171" name="uhungarumlaut"/><!-- LATIN SMALL LETTER U WITH DOUBLE ACUTE -->
+      <map code="0x172" name="Uogonek"/><!-- LATIN CAPITAL LETTER U WITH OGONEK -->
+      <map code="0x173" name="uogonek"/><!-- LATIN SMALL LETTER U WITH OGONEK -->
+      <map code="0x174" name="Wcircumflex"/><!-- LATIN CAPITAL LETTER W WITH CIRCUMFLEX -->
+      <map code="0x175" name="wcircumflex"/><!-- LATIN SMALL LETTER W WITH CIRCUMFLEX -->
+      <map code="0x176" name="Ycircumflex"/><!-- LATIN CAPITAL LETTER Y WITH CIRCUMFLEX -->
+      <map code="0x177" name="ycircumflex"/><!-- LATIN SMALL LETTER Y WITH CIRCUMFLEX -->
+      <map code="0x178" name="Ydieresis"/><!-- LATIN CAPITAL LETTER Y WITH DIAERESIS -->
+      <map code="0x179" name="Zacute"/><!-- LATIN CAPITAL LETTER Z WITH ACUTE -->
+      <map code="0x17a" name="zacute"/><!-- LATIN SMALL LETTER Z WITH ACUTE -->
+      <map code="0x17b" name="Zdotaccent"/><!-- LATIN CAPITAL LETTER Z WITH DOT ABOVE -->
+      <map code="0x17c" name="zdotaccent"/><!-- LATIN SMALL LETTER Z WITH DOT ABOVE -->
+      <map code="0x17d" name="Zcaron"/><!-- LATIN CAPITAL LETTER Z WITH CARON -->
+      <map code="0x17e" name="zcaron"/><!-- LATIN SMALL LETTER Z WITH CARON -->
+      <map code="0x192" name="florin"/><!-- LATIN SMALL LETTER F WITH HOOK -->
+      <map code="0x1fc" name="AEacute"/><!-- LATIN CAPITAL LETTER AE WITH ACUTE -->
+      <map code="0x1fd" name="aeacute"/><!-- LATIN SMALL LETTER AE WITH ACUTE -->
+      <map code="0x218" name="Scommaaccent"/><!-- LATIN CAPITAL LETTER S WITH COMMA BELOW -->
+      <map code="0x219" name="scommaaccent"/><!-- LATIN SMALL LETTER S WITH COMMA BELOW -->
+      <map code="0x237" name="dotlessj"/><!-- LATIN SMALL LETTER DOTLESS J -->
+      <map code="0x2c6" name="circumflex"/><!-- MODIFIER LETTER CIRCUMFLEX ACCENT -->
+      <map code="0x2c7" name="caron"/><!-- CARON -->
+      <map code="0x2d8" name="breve"/><!-- BREVE -->
+      <map code="0x2d9" name="dotaccent"/><!-- DOT ABOVE -->
+      <map code="0x2da" name="ring"/><!-- RING ABOVE -->
+      <map code="0x2db" name="ogonek"/><!-- OGONEK -->
+      <map code="0x2dc" name="tilde"/><!-- SMALL TILDE -->
+      <map code="0x2dd" name="hungarumlaut"/><!-- DOUBLE ACUTE ACCENT -->
+      <map code="0x394" name="Delta"/><!-- GREEK CAPITAL LETTER DELTA -->
+      <map code="0x3a9" name="Omega"/><!-- GREEK CAPITAL LETTER OMEGA -->
+      <map code="0x3c0" name="pi"/><!-- GREEK SMALL LETTER PI -->
+      <map code="0x1e02" name="uni1E02"/><!-- LATIN CAPITAL LETTER B WITH DOT ABOVE -->
+      <map code="0x1e03" name="uni1E03"/><!-- LATIN SMALL LETTER B WITH DOT ABOVE -->
+      <map code="0x1e0a" name="uni1E0A"/><!-- LATIN CAPITAL LETTER D WITH DOT ABOVE -->
+      <map code="0x1e0b" name="uni1E0B"/><!-- LATIN SMALL LETTER D WITH DOT ABOVE -->
+      <map code="0x1e1e" name="uni1E1E"/><!-- LATIN CAPITAL LETTER F WITH DOT ABOVE -->
+      <map code="0x1e1f" name="uni1E1F"/><!-- LATIN SMALL LETTER F WITH DOT ABOVE -->
+      <map code="0x1e40" name="uni1E40"/><!-- LATIN CAPITAL LETTER M WITH DOT ABOVE -->
+      <map code="0x1e41" name="uni1E41"/><!-- LATIN SMALL LETTER M WITH DOT ABOVE -->
+      <map code="0x1e56" name="uni1E56"/><!-- LATIN CAPITAL LETTER P WITH DOT ABOVE -->
+      <map code="0x1e57" name="uni1E57"/><!-- LATIN SMALL LETTER P WITH DOT ABOVE -->
+      <map code="0x1e60" name="uni1E60"/><!-- LATIN CAPITAL LETTER S WITH DOT ABOVE -->
+      <map code="0x1e61" name="uni1E61"/><!-- LATIN SMALL LETTER S WITH DOT ABOVE -->
+      <map code="0x1e6a" name="uni1E6A"/><!-- LATIN CAPITAL LETTER T WITH DOT ABOVE -->
+      <map code="0x1e6b" name="uni1E6B"/><!-- LATIN SMALL LETTER T WITH DOT ABOVE -->
+      <map code="0x1e80" name="Wgrave"/><!-- LATIN CAPITAL LETTER W WITH GRAVE -->
+      <map code="0x1e81" name="wgrave"/><!-- LATIN SMALL LETTER W WITH GRAVE -->
+      <map code="0x1e82" name="Wacute"/><!-- LATIN CAPITAL LETTER W WITH ACUTE -->
+      <map code="0x1e83" name="wacute"/><!-- LATIN SMALL LETTER W WITH ACUTE -->
+      <map code="0x1e84" name="Wdieresis"/><!-- LATIN CAPITAL LETTER W WITH DIAERESIS -->
+      <map code="0x1e85" name="wdieresis"/><!-- LATIN SMALL LETTER W WITH DIAERESIS -->
+      <map code="0x1ef2" name="Ygrave"/><!-- LATIN CAPITAL LETTER Y WITH GRAVE -->
+      <map code="0x1ef3" name="ygrave"/><!-- LATIN SMALL LETTER Y WITH GRAVE -->
+      <map code="0x2013" name="endash"/><!-- EN DASH -->
+      <map code="0x2014" name="emdash"/><!-- EM DASH -->
+      <map code="0x2018" name="quoteleft"/><!-- LEFT SINGLE QUOTATION MARK -->
+      <map code="0x2019" name="quoteright"/><!-- RIGHT SINGLE QUOTATION MARK -->
+      <map code="0x201a" name="quotesinglbase"/><!-- SINGLE LOW-9 QUOTATION MARK -->
+      <map code="0x201c" name="quotedblleft"/><!-- LEFT DOUBLE QUOTATION MARK -->
+      <map code="0x201d" name="quotedblright"/><!-- RIGHT DOUBLE QUOTATION MARK -->
+      <map code="0x201e" name="quotedblbase"/><!-- DOUBLE LOW-9 QUOTATION MARK -->
+      <map code="0x2020" name="dagger"/><!-- DAGGER -->
+      <map code="0x2021" name="daggerdbl"/><!-- DOUBLE DAGGER -->
+      <map code="0x2022" name="bullet"/><!-- BULLET -->
+      <map code="0x2026" name="ellipsis"/><!-- HORIZONTAL ELLIPSIS -->
+      <map code="0x2030" name="perthousand"/><!-- PER MILLE SIGN -->
+      <map code="0x2039" name="guilsinglleft"/><!-- SINGLE LEFT-POINTING ANGLE QUOTATION MARK -->
+      <map code="0x203a" name="guilsinglright"/><!-- SINGLE RIGHT-POINTING ANGLE QUOTATION MARK -->
+      <map code="0x2044" name="fraction"/><!-- FRACTION SLASH -->
+      <map code="0x20ac" name="Euro"/><!-- EURO SIGN -->
+      <map code="0x2122" name="trademark"/><!-- TRADE MARK SIGN -->
+      <map code="0x2126" name="Omega"/><!-- OHM SIGN -->
+      <map code="0x2202" name="partialdiff"/><!-- PARTIAL DIFFERENTIAL -->
+      <map code="0x2206" name="Delta"/><!-- INCREMENT -->
+      <map code="0x220f" name="product"/><!-- N-ARY PRODUCT -->
+      <map code="0x2211" name="summation"/><!-- N-ARY SUMMATION -->
+      <map code="0x2212" name="minus"/><!-- MINUS SIGN -->
+      <map code="0x221a" name="radical"/><!-- SQUARE ROOT -->
+      <map code="0x221e" name="infinity"/><!-- INFINITY -->
+      <map code="0x222b" name="integral"/><!-- INTEGRAL -->
+      <map code="0x2248" name="approxequal"/><!-- ALMOST EQUAL TO -->
+      <map code="0x2260" name="notequal"/><!-- NOT EQUAL TO -->
+      <map code="0x2264" name="lessequal"/><!-- LESS-THAN OR EQUAL TO -->
+      <map code="0x2265" name="greaterequal"/><!-- GREATER-THAN OR EQUAL TO -->
+      <map code="0x25ca" name="lozenge"/><!-- LOZENGE -->
+      <map code="0xf6c3" name="commaaccent"/><!-- ???? -->
+      <map code="0xfb00" name="ff"/><!-- LATIN SMALL LIGATURE FF -->
+      <map code="0xfb01" name="fi"/><!-- LATIN SMALL LIGATURE FI -->
+      <map code="0xfb02" name="fl"/><!-- LATIN SMALL LIGATURE FL -->
+    </cmap_format_4>
+    <cmap_format_6 platformID="1" platEncID="0" language="0">
+      <map code="0x1" name=".null"/>
+      <map code="0x2" name="nonmarkingreturn"/>
+      <map code="0x3" name="space"/>
+      <map code="0x4" name="nonbreakingspace"/>
+      <map code="0x5" name="a"/>
+      <map code="0x6" name="b"/>
+      <map code="0x7" name="c"/>
+      <map code="0x8" name="d"/>
+      <map code="0x9" name="e"/>
+      <map code="0xa" name="f"/>
+      <map code="0xb" name="g"/>
+      <map code="0xc" name="h"/>
+      <map code="0xd" name="i"/>
+      <map code="0xe" name="j"/>
+      <map code="0xf" name="k"/>
+      <map code="0x10" name="l"/>
+      <map code="0x11" name="m"/>
+      <map code="0x12" name="n"/>
+      <map code="0x13" name="o"/>
+      <map code="0x14" name="p"/>
+      <map code="0x15" name="q"/>
+      <map code="0x16" name="r"/>
+      <map code="0x17" name="s"/>
+      <map code="0x18" name="t"/>
+      <map code="0x19" name="u"/>
+      <map code="0x1a" name="v"/>
+      <map code="0x1b" name="w"/>
+      <map code="0x1c" name="x"/>
+      <map code="0x1d" name="y"/>
+      <map code="0x1e" name="z"/>
+      <map code="0x1f" name="A"/>
+      <map code="0x20" name="B"/>
+      <map code="0x21" name="C"/>
+      <map code="0x22" name="D"/>
+      <map code="0x23" name="E"/>
+      <map code="0x24" name="F"/>
+      <map code="0x25" name="G"/>
+      <map code="0x26" name="H"/>
+      <map code="0x27" name="I"/>
+      <map code="0x28" name="J"/>
+      <map code="0x29" name="K"/>
+      <map code="0x2a" name="L"/>
+      <map code="0x2b" name="M"/>
+      <map code="0x2c" name="N"/>
+      <map code="0x2d" name="O"/>
+      <map code="0x2e" name="P"/>
+      <map code="0x2f" name="Q"/>
+      <map code="0x30" name="R"/>
+      <map code="0x31" name="S"/>
+      <map code="0x32" name="T"/>
+      <map code="0x33" name="U"/>
+      <map code="0x34" name="V"/>
+      <map code="0x35" name="W"/>
+      <map code="0x36" name="X"/>
+      <map code="0x37" name="Y"/>
+      <map code="0x38" name="Z"/>
+      <map code="0x39" name="ampersand"/>
+      <map code="0x3a" name="zero"/>
+      <map code="0x3b" name="one"/>
+      <map code="0x3c" name="two"/>
+      <map code="0x3d" name="three"/>
+      <map code="0x3e" name="four"/>
+      <map code="0x3f" name="five"/>
+      <map code="0x40" name="six"/>
+      <map code="0x41" name="seven"/>
+      <map code="0x42" name="eight"/>
+      <map code="0x43" name="nine"/>
+      <map code="0x44" name="period"/>
+      <map code="0x45" name="periodcentered"/>
+      <map code="0x46" name="bullet"/>
+      <map code="0x47" name="comma"/>
+      <map code="0x48" name="colon"/>
+      <map code="0x49" name="semicolon"/>
+      <map code="0x4a" name="exclam"/>
+      <map code="0x4b" name="exclamdown"/>
+      <map code="0x4c" name="question"/>
+      <map code="0x4d" name="questiondown"/>
+      <map code="0x4e" name="quoteleft"/>
+      <map code="0x4f" name="quoteright"/>
+      <map code="0x50" name="quotedblleft"/>
+      <map code="0x51" name="quotedblright"/>
+      <map code="0x52" name="quotesingle"/>
+      <map code="0x53" name="quotesinglbase"/>
+      <map code="0x54" name="quotedbl"/>
+      <map code="0x55" name="quotedblbase"/>
+      <map code="0x56" name="guilsinglleft"/>
+      <map code="0x57" name="guilsinglright"/>
+      <map code="0x58" name="guillemotleft"/>
+      <map code="0x59" name="guillemotright"/>
+      <map code="0x5a" name="onesuperior"/>
+      <map code="0x5b" name="twosuperior"/>
+      <map code="0x5c" name="threesuperior"/>
+      <map code="0x5d" name="onequarter"/>
+      <map code="0x5e" name="onehalf"/>
+      <map code="0x5f" name="threequarters"/>
+      <map code="0x60" name="ordfeminine"/>
+      <map code="0x61" name="ordmasculine"/>
+      <map code="0x62" name="degree"/>
+      <map code="0x63" name="less"/>
+      <map code="0x64" name="greater"/>
+      <map code="0x65" name="plus"/>
+      <map code="0x66" name="plusminus"/>
+      <map code="0x67" name="hyphen"/>
+      <map code="0x68" name="equal"/>
+      <map code="0x69" name="multiply"/>
+      <map code="0x6a" name="divide"/>
+      <map code="0x6b" name="logicalnot"/>
+      <map code="0x6c" name="mu"/>
+      <map code="0x6d" name="percent"/>
+      <map code="0x6e" name="numbersign"/>
+      <map code="0x6f" name="asterisk"/>
+      <map code="0x70" name="endash"/>
+      <map code="0x71" name="emdash"/>
+      <map code="0x72" name="slash"/>
+      <map code="0x73" name="backslash"/>
+      <map code="0x74" name="bar"/>
+      <map code="0x75" name="brokenbar"/>
+      <map code="0x76" name="paragraph"/>
+      <map code="0x77" name="braceleft"/>
+      <map code="0x78" name="braceright"/>
+      <map code="0x79" name="parenleft"/>
+      <map code="0x7a" name="parenright"/>
+      <map code="0x7b" name="bracketleft"/>
+      <map code="0x7c" name="bracketright"/>
+      <map code="0x7d" name="currency"/>
+      <map code="0x7e" name="dollar"/>
+      <map code="0x7f" name="cent"/>
+      <map code="0x80" name="sterling"/>
+      <map code="0x81" name="Euro"/>
+      <map code="0x82" name="yen"/>
+      <map code="0x83" name="at"/>
+      <map code="0x84" name="copyright"/>
+      <map code="0x85" name="registered"/>
+      <map code="0x86" name="asciicircum"/>
+      <map code="0x87" name="underscore"/>
+      <map code="0x88" name="section"/>
+      <map code="0x89" name="acute"/>
+      <map code="0x8a" name="grave"/>
+      <map code="0x8b" name="tilde"/>
+      <map code="0x8c" name="asciitilde"/>
+      <map code="0x8d" name="dieresis"/>
+      <map code="0x8e" name="cedilla"/>
+      <map code="0x8f" name="circumflex"/>
+      <map code="0x90" name="macron"/>
+      <map code="0x91" name="ae"/>
+      <map code="0x92" name="agrave"/>
+      <map code="0x93" name="aacute"/>
+      <map code="0x94" name="acircumflex"/>
+      <map code="0x95" name="adieresis"/>
+      <map code="0x96" name="atilde"/>
+      <map code="0x97" name="aring"/>
+      <map code="0x98" name="ccedilla"/>
+      <map code="0x99" name="egrave"/>
+      <map code="0x9a" name="eacute"/>
+      <map code="0x9b" name="ecircumflex"/>
+      <map code="0x9c" name="edieresis"/>
+      <map code="0x9d" name="hbar"/>
+      <map code="0x9e" name="dotlessi"/>
+      <map code="0x9f" name="itilde"/>
+      <map code="0xa0" name="ij"/>
+      <map code="0xa1" name="igrave"/>
+      <map code="0xa2" name="iacute"/>
+      <map code="0xa3" name="icircumflex"/>
+      <map code="0xa4" name="idieresis"/>
+      <map code="0xa5" name="jcircumflex"/>
+      <map code="0xa6" name="kcommaaccent"/>
+      <map code="0xa7" name="kgreenlandic"/>
+      <map code="0xa8" name="ldot"/>
+      <map code="0xa9" name="lslash"/>
+      <map code="0xaa" name="nacute"/>
+      <map code="0xab" name="ntilde"/>
+      <map code="0xac" name="oe"/>
+      <map code="0xad" name="ograve"/>
+      <map code="0xae" name="oacute"/>
+      <map code="0xaf" name="ocircumflex"/>
+      <map code="0xb0" name="otilde"/>
+      <map code="0xb1" name="odieresis"/>
+      <map code="0xb2" name="oslash"/>
+      <map code="0xb3" name="rcaron"/>
+      <map code="0xb4" name="rcommaaccent"/>
+      <map code="0xb5" name="germandbls"/>
+      <map code="0xb6" name="ugrave"/>
+      <map code="0xb7" name="uacute"/>
+      <map code="0xb8" name="ucircumflex"/>
+      <map code="0xb9" name="udieresis"/>
+      <map code="0xba" name="yacute"/>
+      <map code="0xbb" name="ydieresis"/>
+      <map code="0xbc" name="eth"/>
+      <map code="0xbd" name="thorn"/>
+      <map code="0xbe" name="AE"/>
+      <map code="0xbf" name="Agrave"/>
+      <map code="0xc0" name="Aacute"/>
+      <map code="0xc1" name="Acircumflex"/>
+      <map code="0xc2" name="Atilde"/>
+      <map code="0xc3" name="Adieresis"/>
+      <map code="0xc4" name="Aring"/>
+      <map code="0xc5" name="Ccedilla"/>
+      <map code="0xc6" name="Egrave"/>
+      <map code="0xc7" name="Eacute"/>
+      <map code="0xc8" name="Ecircumflex"/>
+      <map code="0xc9" name="Edieresis"/>
+      <map code="0xca" name="Igrave"/>
+      <map code="0xcb" name="Iacute"/>
+      <map code="0xcc" name="Itilde"/>
+      <map code="0xcd" name="Icircumflex"/>
+      <map code="0xce" name="Idieresis"/>
+      <map code="0xcf" name="IJ"/>
+      <map code="0xd0" name="Jcircumflex"/>
+      <map code="0xd1" name="Lslash"/>
+      <map code="0xd2" name="Nacute"/>
+      <map code="0xd3" name="Ntilde"/>
+      <map code="0xd4" name="OE"/>
+      <map code="0xd5" name="Ograve"/>
+      <map code="0xd6" name="Oacute"/>
+      <map code="0xd7" name="Ocircumflex"/>
+      <map code="0xd8" name="Otilde"/>
+      <map code="0xd9" name="Odieresis"/>
+      <map code="0xda" name="Oslash"/>
+      <map code="0xdb" name="Racute"/>
+      <map code="0xdc" name="Rcaron"/>
+      <map code="0xdd" name="Rcommaaccent"/>
+      <map code="0xde" name="Ugrave"/>
+      <map code="0xdf" name="Uacute"/>
+      <map code="0xe0" name="Ucircumflex"/>
+      <map code="0xe1" name="Udieresis"/>
+      <map code="0xe2" name="Yacute"/>
+      <map code="0xe3" name="Eth"/>
+      <map code="0xe4" name="Thorn"/>
+      <map code="0xe5" name="uni0001"/>
+      <map code="0xe6" name="uni0002"/>
+      <map code="0xe7" name="uni0003"/>
+      <map code="0xe8" name="uni0004"/>
+      <map code="0xe9" name="uni0005"/>
+      <map code="0xea" name="uni0006"/>
+      <map code="0xeb" name="uni0007"/>
+      <map code="0xec" name="uni0008"/>
+      <map code="0xed" name="uni0009"/>
+      <map code="0xee" name="uni0010"/>
+      <map code="0xef" name="uni0011"/>
+      <map code="0xf0" name="uni0012"/>
+      <map code="0xf1" name="uni0013"/>
+      <map code="0xf2" name="uni0014"/>
+      <map code="0xf3" name="uni0015"/>
+      <map code="0xf4" name="uni0016"/>
+      <map code="0xf5" name="uni0017"/>
+      <map code="0xf6" name="uni0018"/>
+      <map code="0xf7" name="uni0019"/>
+      <map code="0xf8" name="uni00AD"/>
+      <map code="0xf9" name="ring"/>
+      <map code="0xfa" name="caron"/>
+      <map code="0xfb" name="commaaccent"/>
+      <map code="0xfc" name="grave.cap"/>
+      <map code="0xfd" name="acute.cap"/>
+      <map code="0xfe" name="circumflex.cap"/>
+      <map code="0xff" name="dieresis.cap"/>
+      <map code="0x100" name="caron.cap"/>
+      <map code="0x101" name="ring.cap"/>
+      <map code="0x102" name="tilde.cap"/>
+      <map code="0x103" name="dotlessj"/>
+      <map code="0x104" name="minus"/>
+      <map code="0x105" name="infinity"/>
+      <map code="0x106" name="lessequal"/>
+      <map code="0x107" name="greaterequal"/>
+      <map code="0x108" name="partialdiff"/>
+      <map code="0x109" name="summation"/>
+      <map code="0x10a" name="product"/>
+      <map code="0x10b" name="pi"/>
+      <map code="0x10c" name="integral"/>
+      <map code="0x10d" name="Omega"/>
+      <map code="0x10e" name="radical"/>
+      <map code="0x10f" name="approxequal"/>
+      <map code="0x110" name="Delta"/>
+      <map code="0x111" name="fraction"/>
+      <map code="0x112" name="dotaccent"/>
+      <map code="0x113" name="ellipsis"/>
+      <map code="0x114" name="trademark"/>
+      <map code="0x115" name="perthousand"/>
+      <map code="0x116" name="florin"/>
+      <map code="0x117" name="dagger"/>
+      <map code="0x118" name="daggerdbl"/>
+      <map code="0x119" name="lozenge"/>
+      <map code="0x11a" name="dotaccent.cap"/>
+      <map code="0x11b" name="eogonek"/>
+      <map code="0x11c" name="ogonek"/>
+      <map code="0x11d" name="aogonek"/>
+      <map code="0x11e" name="Aogonek"/>
+      <map code="0x11f" name="Eogonek"/>
+      <map code="0x120" name="caronvertical"/>
+      <map code="0x121" name="dcaron"/>
+      <map code="0x122" name="lcaron"/>
+      <map code="0x123" name="Lcaron"/>
+      <map code="0x124" name="tcaron"/>
+      <map code="0x125" name="iogonek"/>
+      <map code="0x126" name="Iogonek"/>
+      <map code="0x127" name="uogonek"/>
+      <map code="0x128" name="Uogonek"/>
+      <map code="0x129" name="Dcroat"/>
+      <map code="0x12a" name="dcroat"/>
+      <map code="0x12b" name="lacute"/>
+      <map code="0x12c" name="tbar"/>
+      <map code="0x12d" name="Tbar"/>
+      <map code="0x12e" name="Hbar"/>
+      <map code="0x12f" name="Lacute"/>
+      <map code="0x130" name="macron.cap"/>
+      <map code="0x131" name="Eng"/>
+      <map code="0x132" name="eng"/>
+      <map code="0x133" name="hungarumlaut"/>
+      <map code="0x134" name="breve"/>
+      <map code="0x135" name="hungarumlaut.cap"/>
+      <map code="0x136" name="breve.cap"/>
+      <map code="0x137" name="hcircumflex"/>
+      <map code="0x138" name="notequal"/>
+      <map code="0x139" name="Amacron"/>
+      <map code="0x13a" name="Abreve"/>
+      <map code="0x13b" name="AEacute"/>
+      <map code="0x13c" name="Cacute"/>
+      <map code="0x13d" name="Ccircumflex"/>
+      <map code="0x13e" name="Ccaron"/>
+      <map code="0x13f" name="Cdotaccent"/>
+      <map code="0x140" name="Dcaron"/>
+      <map code="0x141" name="Ecaron"/>
+      <map code="0x142" name="Emacron"/>
+      <map code="0x143" name="Ebreve"/>
+      <map code="0x144" name="Edotaccent"/>
+      <map code="0x145" name="Gcircumflex"/>
+      <map code="0x146" name="Gbreve"/>
+      <map code="0x147" name="Gcommaaccent"/>
+      <map code="0x148" name="Gdotaccent"/>
+      <map code="0x149" name="Hcircumflex"/>
+      <map code="0x14a" name="Imacron"/>
+      <map code="0x14b" name="Ibreve"/>
+      <map code="0x14c" name="Idotaccent"/>
+      <map code="0x14d" name="Kcommaaccent"/>
+      <map code="0x14e" name="Lcommaaccent"/>
+      <map code="0x14f" name="Ncaron"/>
+      <map code="0x150" name="Ncommaaccent"/>
+      <map code="0x151" name="Omacron"/>
+      <map code="0x152" name="Obreve"/>
+      <map code="0x153" name="Sacute"/>
+      <map code="0x154" name="Scircumflex"/>
+      <map code="0x155" name="Scaron"/>
+      <map code="0x156" name="Scedilla"/>
+      <map code="0x157" name="Scommaaccent"/>
+      <map code="0x158" name="Tcaron"/>
+      <map code="0x159" name="Tcommaaccent"/>
+      <map code="0x15a" name="Utilde"/>
+      <map code="0x15b" name="Umacron"/>
+      <map code="0x15c" name="Ubreve"/>
+      <map code="0x15d" name="Uring"/>
+      <map code="0x15e" name="Uhungarumlaut"/>
+      <map code="0x15f" name="Ohungarumlaut"/>
+      <map code="0x160" name="Wgrave"/>
+      <map code="0x161" name="Wacute"/>
+      <map code="0x162" name="Wcircumflex"/>
+      <map code="0x163" name="Wdieresis"/>
+      <map code="0x164" name="Ygrave"/>
+      <map code="0x165" name="Ycircumflex"/>
+      <map code="0x166" name="Ydieresis"/>
+      <map code="0x167" name="Zacute"/>
+      <map code="0x168" name="Zcaron"/>
+      <map code="0x169" name="Zdotaccent"/>
+      <map code="0x16a" name="amacron"/>
+      <map code="0x16b" name="abreve"/>
+      <map code="0x16c" name="cacute"/>
+      <map code="0x16d" name="ccircumflex"/>
+      <map code="0x16e" name="ccaron"/>
+      <map code="0x16f" name="cdotaccent"/>
+      <map code="0x170" name="aeacute"/>
+      <map code="0x171" name="ecaron"/>
+      <map code="0x172" name="emacron"/>
+      <map code="0x173" name="ebreve"/>
+      <map code="0x174" name="edotaccent"/>
+      <map code="0x175" name="gcircumflex"/>
+      <map code="0x176" name="gbreve"/>
+      <map code="0x177" name="gdotaccent"/>
+      <map code="0x178" name="gcommaaccent"/>
+      <map code="0x179" name="imacron"/>
+      <map code="0x17a" name="ibreve"/>
+      <map code="0x17b" name="ygrave"/>
+      <map code="0x17c" name="ycircumflex"/>
+      <map code="0x17d" name="wgrave"/>
+      <map code="0x17e" name="wacute"/>
+      <map code="0x17f" name="wcircumflex"/>
+      <map code="0x180" name="wdieresis"/>
+      <map code="0x181" name="utilde"/>
+      <map code="0x182" name="umacron"/>
+      <map code="0x183" name="ubreve"/>
+      <map code="0x184" name="uring"/>
+      <map code="0x185" name="tcommaaccent"/>
+      <map code="0x186" name="scommaaccent"/>
+      <map code="0x187" name="scedilla"/>
+      <map code="0x188" name="sacute"/>
+      <map code="0x189" name="scircumflex"/>
+      <map code="0x18a" name="scaron"/>
+      <map code="0x18b" name="racute"/>
+      <map code="0x18c" name="ff"/>
+      <map code="0x18d" name="fi"/>
+      <map code="0x18e" name="fl"/>
+      <map code="0x18f" name="zacute"/>
+      <map code="0x190" name="zcaron"/>
+      <map code="0x191" name="zdotaccent"/>
+      <map code="0x192" name="omacron"/>
+      <map code="0x193" name="obreve"/>
+      <map code="0x194" name="ncaron"/>
+      <map code="0x195" name="ncommaaccent"/>
+      <map code="0x196" name="lcommaaccent"/>
+      <map code="0x197" name="uni1E61"/>
+      <map code="0x198" name="uni1E60"/>
+      <map code="0x199" name="uni1E57"/>
+      <map code="0x19a" name="uni1E56"/>
+      <map code="0x19b" name="uni1E41"/>
+      <map code="0x19c" name="uni1E40"/>
+      <map code="0x19d" name="uni1E1E"/>
+      <map code="0x19e" name="uni1E0B"/>
+      <map code="0x19f" name="uni1E0A"/>
+      <map code="0x1a0" name="uni1E03"/>
+      <map code="0x1a1" name="uni1E02"/>
+      <map code="0x1a2" name="uni1E1F"/>
+      <map code="0x1a3" name="uni1E6A"/>
+      <map code="0x1a4" name="uni1E6B"/>
+      <map code="0x1a5" name="ohungarumlaut"/>
+      <map code="0x1a6" name="uhungarumlaut"/>
+      <map code="0x1a7" name="Ldot"/>
+    </cmap_format_6>
+    <cmap_format_4 platformID="3" platEncID="1" language="0">
+      <map code="0x1" name="uni0001"/><!-- ???? -->
+      <map code="0x2" name="uni0002"/><!-- ???? -->
+      <map code="0x3" name="uni0003"/><!-- ???? -->
+      <map code="0x4" name="uni0004"/><!-- ???? -->
+      <map code="0x5" name="uni0005"/><!-- ???? -->
+      <map code="0x6" name="uni0006"/><!-- ???? -->
+      <map code="0x7" name="uni0007"/><!-- ???? -->
+      <map code="0x8" name="uni0008"/><!-- ???? -->
+      <map code="0x9" name="uni0009"/><!-- ???? -->
+      <map code="0x10" name="uni0010"/><!-- ???? -->
+      <map code="0x11" name="uni0011"/><!-- ???? -->
+      <map code="0x12" name="uni0012"/><!-- ???? -->
+      <map code="0x13" name="uni0013"/><!-- ???? -->
+      <map code="0x14" name="uni0014"/><!-- ???? -->
+      <map code="0x15" name="uni0015"/><!-- ???? -->
+      <map code="0x16" name="uni0016"/><!-- ???? -->
+      <map code="0x17" name="uni0017"/><!-- ???? -->
+      <map code="0x18" name="uni0018"/><!-- ???? -->
+      <map code="0x19" name="uni0019"/><!-- ???? -->
+      <map code="0x20" name="space"/><!-- SPACE -->
+      <map code="0x21" name="exclam"/><!-- EXCLAMATION MARK -->
+      <map code="0x22" name="quotedbl"/><!-- QUOTATION MARK -->
+      <map code="0x23" name="numbersign"/><!-- NUMBER SIGN -->
+      <map code="0x24" name="dollar"/><!-- DOLLAR SIGN -->
+      <map code="0x25" name="percent"/><!-- PERCENT SIGN -->
+      <map code="0x26" name="ampersand"/><!-- AMPERSAND -->
+      <map code="0x27" name="quotesingle"/><!-- APOSTROPHE -->
+      <map code="0x28" name="parenleft"/><!-- LEFT PARENTHESIS -->
+      <map code="0x29" name="parenright"/><!-- RIGHT PARENTHESIS -->
+      <map code="0x2a" name="asterisk"/><!-- ASTERISK -->
+      <map code="0x2b" name="plus"/><!-- PLUS SIGN -->
+      <map code="0x2c" name="comma"/><!-- COMMA -->
+      <map code="0x2d" name="hyphen"/><!-- HYPHEN-MINUS -->
+      <map code="0x2e" name="period"/><!-- FULL STOP -->
+      <map code="0x2f" name="slash"/><!-- SOLIDUS -->
+      <map code="0x30" name="zero"/><!-- DIGIT ZERO -->
+      <map code="0x31" name="one"/><!-- DIGIT ONE -->
+      <map code="0x32" name="two"/><!-- DIGIT TWO -->
+      <map code="0x33" name="three"/><!-- DIGIT THREE -->
+      <map code="0x34" name="four"/><!-- DIGIT FOUR -->
+      <map code="0x35" name="five"/><!-- DIGIT FIVE -->
+      <map code="0x36" name="six"/><!-- DIGIT SIX -->
+      <map code="0x37" name="seven"/><!-- DIGIT SEVEN -->
+      <map code="0x38" name="eight"/><!-- DIGIT EIGHT -->
+      <map code="0x39" name="nine"/><!-- DIGIT NINE -->
+      <map code="0x3a" name="colon"/><!-- COLON -->
+      <map code="0x3b" name="semicolon"/><!-- SEMICOLON -->
+      <map code="0x3c" name="less"/><!-- LESS-THAN SIGN -->
+      <map code="0x3d" name="equal"/><!-- EQUALS SIGN -->
+      <map code="0x3e" name="greater"/><!-- GREATER-THAN SIGN -->
+      <map code="0x3f" name="question"/><!-- QUESTION MARK -->
+      <map code="0x40" name="at"/><!-- COMMERCIAL AT -->
+      <map code="0x41" name="A"/><!-- LATIN CAPITAL LETTER A -->
+      <map code="0x42" name="B"/><!-- LATIN CAPITAL LETTER B -->
+      <map code="0x43" name="C"/><!-- LATIN CAPITAL LETTER C -->
+      <map code="0x44" name="D"/><!-- LATIN CAPITAL LETTER D -->
+      <map code="0x45" name="E"/><!-- LATIN CAPITAL LETTER E -->
+      <map code="0x46" name="F"/><!-- LATIN CAPITAL LETTER F -->
+      <map code="0x47" name="G"/><!-- LATIN CAPITAL LETTER G -->
+      <map code="0x48" name="H"/><!-- LATIN CAPITAL LETTER H -->
+      <map code="0x49" name="I"/><!-- LATIN CAPITAL LETTER I -->
+      <map code="0x4a" name="J"/><!-- LATIN CAPITAL LETTER J -->
+      <map code="0x4b" name="K"/><!-- LATIN CAPITAL LETTER K -->
+      <map code="0x4c" name="L"/><!-- LATIN CAPITAL LETTER L -->
+      <map code="0x4d" name="M"/><!-- LATIN CAPITAL LETTER M -->
+      <map code="0x4e" name="N"/><!-- LATIN CAPITAL LETTER N -->
+      <map code="0x4f" name="O"/><!-- LATIN CAPITAL LETTER O -->
+      <map code="0x50" name="P"/><!-- LATIN CAPITAL LETTER P -->
+      <map code="0x51" name="Q"/><!-- LATIN CAPITAL LETTER Q -->
+      <map code="0x52" name="R"/><!-- LATIN CAPITAL LETTER R -->
+      <map code="0x53" name="S"/><!-- LATIN CAPITAL LETTER S -->
+      <map code="0x54" name="T"/><!-- LATIN CAPITAL LETTER T -->
+      <map code="0x55" name="U"/><!-- LATIN CAPITAL LETTER U -->
+      <map code="0x56" name="V"/><!-- LATIN CAPITAL LETTER V -->
+      <map code="0x57" name="W"/><!-- LATIN CAPITAL LETTER W -->
+      <map code="0x58" name="X"/><!-- LATIN CAPITAL LETTER X -->
+      <map code="0x59" name="Y"/><!-- LATIN CAPITAL LETTER Y -->
+      <map code="0x5a" name="Z"/><!-- LATIN CAPITAL LETTER Z -->
+      <map code="0x5b" name="bracketleft"/><!-- LEFT SQUARE BRACKET -->
+      <map code="0x5c" name="backslash"/><!-- REVERSE SOLIDUS -->
+      <map code="0x5d" name="bracketright"/><!-- RIGHT SQUARE BRACKET -->
+      <map code="0x5e" name="asciicircum"/><!-- CIRCUMFLEX ACCENT -->
+      <map code="0x5f" name="underscore"/><!-- LOW LINE -->
+      <map code="0x60" name="grave"/><!-- GRAVE ACCENT -->
+      <map code="0x61" name="a"/><!-- LATIN SMALL LETTER A -->
+      <map code="0x62" name="b"/><!-- LATIN SMALL LETTER B -->
+      <map code="0x63" name="c"/><!-- LATIN SMALL LETTER C -->
+      <map code="0x64" name="d"/><!-- LATIN SMALL LETTER D -->
+      <map code="0x65" name="e"/><!-- LATIN SMALL LETTER E -->
+      <map code="0x66" name="f"/><!-- LATIN SMALL LETTER F -->
+      <map code="0x67" name="g"/><!-- LATIN SMALL LETTER G -->
+      <map code="0x68" name="h"/><!-- LATIN SMALL LETTER H -->
+      <map code="0x69" name="i"/><!-- LATIN SMALL LETTER I -->
+      <map code="0x6a" name="j"/><!-- LATIN SMALL LETTER J -->
+      <map code="0x6b" name="k"/><!-- LATIN SMALL LETTER K -->
+      <map code="0x6c" name="l"/><!-- LATIN SMALL LETTER L -->
+      <map code="0x6d" name="m"/><!-- LATIN SMALL LETTER M -->
+      <map code="0x6e" name="n"/><!-- LATIN SMALL LETTER N -->
+      <map code="0x6f" name="o"/><!-- LATIN SMALL LETTER O -->
+      <map code="0x70" name="p"/><!-- LATIN SMALL LETTER P -->
+      <map code="0x71" name="q"/><!-- LATIN SMALL LETTER Q -->
+      <map code="0x72" name="r"/><!-- LATIN SMALL LETTER R -->
+      <map code="0x73" name="s"/><!-- LATIN SMALL LETTER S -->
+      <map code="0x74" name="t"/><!-- LATIN SMALL LETTER T -->
+      <map code="0x75" name="u"/><!-- LATIN SMALL LETTER U -->
+      <map code="0x76" name="v"/><!-- LATIN SMALL LETTER V -->
+      <map code="0x77" name="w"/><!-- LATIN SMALL LETTER W -->
+      <map code="0x78" name="x"/><!-- LATIN SMALL LETTER X -->
+      <map code="0x79" name="y"/><!-- LATIN SMALL LETTER Y -->
+      <map code="0x7a" name="z"/><!-- LATIN SMALL LETTER Z -->
+      <map code="0x7b" name="braceleft"/><!-- LEFT CURLY BRACKET -->
+      <map code="0x7c" name="bar"/><!-- VERTICAL LINE -->
+      <map code="0x7d" name="braceright"/><!-- RIGHT CURLY BRACKET -->
+      <map code="0x7e" name="asciitilde"/><!-- TILDE -->
+      <map code="0xa0" name="nonbreakingspace"/><!-- NO-BREAK SPACE -->
+      <map code="0xa1" name="exclamdown"/><!-- INVERTED EXCLAMATION MARK -->
+      <map code="0xa2" name="cent"/><!-- CENT SIGN -->
+      <map code="0xa3" name="sterling"/><!-- POUND SIGN -->
+      <map code="0xa4" name="currency"/><!-- CURRENCY SIGN -->
+      <map code="0xa5" name="yen"/><!-- YEN SIGN -->
+      <map code="0xa6" name="brokenbar"/><!-- BROKEN BAR -->
+      <map code="0xa7" name="section"/><!-- SECTION SIGN -->
+      <map code="0xa8" name="dieresis"/><!-- DIAERESIS -->
+      <map code="0xa9" name="copyright"/><!-- COPYRIGHT SIGN -->
+      <map code="0xaa" name="ordfeminine"/><!-- FEMININE ORDINAL INDICATOR -->
+      <map code="0xab" name="guillemotleft"/><!-- LEFT-POINTING DOUBLE ANGLE QUOTATION MARK -->
+      <map code="0xac" name="logicalnot"/><!-- NOT SIGN -->
+      <map code="0xad" name="uni00AD"/><!-- SOFT HYPHEN -->
+      <map code="0xae" name="registered"/><!-- REGISTERED SIGN -->
+      <map code="0xaf" name="macron"/><!-- MACRON -->
+      <map code="0xb0" name="degree"/><!-- DEGREE SIGN -->
+      <map code="0xb1" name="plusminus"/><!-- PLUS-MINUS SIGN -->
+      <map code="0xb2" name="twosuperior"/><!-- SUPERSCRIPT TWO -->
+      <map code="0xb3" name="threesuperior"/><!-- SUPERSCRIPT THREE -->
+      <map code="0xb4" name="acute"/><!-- ACUTE ACCENT -->
+      <map code="0xb5" name="mu"/><!-- MICRO SIGN -->
+      <map code="0xb6" name="paragraph"/><!-- PILCROW SIGN -->
+      <map code="0xb7" name="periodcentered"/><!-- MIDDLE DOT -->
+      <map code="0xb8" name="cedilla"/><!-- CEDILLA -->
+      <map code="0xb9" name="onesuperior"/><!-- SUPERSCRIPT ONE -->
+      <map code="0xba" name="ordmasculine"/><!-- MASCULINE ORDINAL INDICATOR -->
+      <map code="0xbb" name="guillemotright"/><!-- RIGHT-POINTING DOUBLE ANGLE QUOTATION MARK -->
+      <map code="0xbc" name="onequarter"/><!-- VULGAR FRACTION ONE QUARTER -->
+      <map code="0xbd" name="onehalf"/><!-- VULGAR FRACTION ONE HALF -->
+      <map code="0xbe" name="threequarters"/><!-- VULGAR FRACTION THREE QUARTERS -->
+      <map code="0xbf" name="questiondown"/><!-- INVERTED QUESTION MARK -->
+      <map code="0xc0" name="Agrave"/><!-- LATIN CAPITAL LETTER A WITH GRAVE -->
+      <map code="0xc1" name="Aacute"/><!-- LATIN CAPITAL LETTER A WITH ACUTE -->
+      <map code="0xc2" name="Acircumflex"/><!-- LATIN CAPITAL LETTER A WITH CIRCUMFLEX -->
+      <map code="0xc3" name="Atilde"/><!-- LATIN CAPITAL LETTER A WITH TILDE -->
+      <map code="0xc4" name="Adieresis"/><!-- LATIN CAPITAL LETTER A WITH DIAERESIS -->
+      <map code="0xc5" name="Aring"/><!-- LATIN CAPITAL LETTER A WITH RING ABOVE -->
+      <map code="0xc6" name="AE"/><!-- LATIN CAPITAL LETTER AE -->
+      <map code="0xc7" name="Ccedilla"/><!-- LATIN CAPITAL LETTER C WITH CEDILLA -->
+      <map code="0xc8" name="Egrave"/><!-- LATIN CAPITAL LETTER E WITH GRAVE -->
+      <map code="0xc9" name="Eacute"/><!-- LATIN CAPITAL LETTER E WITH ACUTE -->
+      <map code="0xca" name="Ecircumflex"/><!-- LATIN CAPITAL LETTER E WITH CIRCUMFLEX -->
+      <map code="0xcb" name="Edieresis"/><!-- LATIN CAPITAL LETTER E WITH DIAERESIS -->
+      <map code="0xcc" name="Igrave"/><!-- LATIN CAPITAL LETTER I WITH GRAVE -->
+      <map code="0xcd" name="Iacute"/><!-- LATIN CAPITAL LETTER I WITH ACUTE -->
+      <map code="0xce" name="Icircumflex"/><!-- LATIN CAPITAL LETTER I WITH CIRCUMFLEX -->
+      <map code="0xcf" name="Idieresis"/><!-- LATIN CAPITAL LETTER I WITH DIAERESIS -->
+      <map code="0xd0" name="Eth"/><!-- LATIN CAPITAL LETTER ETH -->
+      <map code="0xd1" name="Ntilde"/><!-- LATIN CAPITAL LETTER N WITH TILDE -->
+      <map code="0xd2" name="Ograve"/><!-- LATIN CAPITAL LETTER O WITH GRAVE -->
+      <map code="0xd3" name="Oacute"/><!-- LATIN CAPITAL LETTER O WITH ACUTE -->
+      <map code="0xd4" name="Ocircumflex"/><!-- LATIN CAPITAL LETTER O WITH CIRCUMFLEX -->
+      <map code="0xd5" name="Otilde"/><!-- LATIN CAPITAL LETTER O WITH TILDE -->
+      <map code="0xd6" name="Odieresis"/><!-- LATIN CAPITAL LETTER O WITH DIAERESIS -->
+      <map code="0xd7" name="multiply"/><!-- MULTIPLICATION SIGN -->
+      <map code="0xd8" name="Oslash"/><!-- LATIN CAPITAL LETTER O WITH STROKE -->
+      <map code="0xd9" name="Ugrave"/><!-- LATIN CAPITAL LETTER U WITH GRAVE -->
+      <map code="0xda" name="Uacute"/><!-- LATIN CAPITAL LETTER U WITH ACUTE -->
+      <map code="0xdb" name="Ucircumflex"/><!-- LATIN CAPITAL LETTER U WITH CIRCUMFLEX -->
+      <map code="0xdc" name="Udieresis"/><!-- LATIN CAPITAL LETTER U WITH DIAERESIS -->
+      <map code="0xdd" name="Yacute"/><!-- LATIN CAPITAL LETTER Y WITH ACUTE -->
+      <map code="0xde" name="Thorn"/><!-- LATIN CAPITAL LETTER THORN -->
+      <map code="0xdf" name="germandbls"/><!-- LATIN SMALL LETTER SHARP S -->
+      <map code="0xe0" name="agrave"/><!-- LATIN SMALL LETTER A WITH GRAVE -->
+      <map code="0xe1" name="aacute"/><!-- LATIN SMALL LETTER A WITH ACUTE -->
+      <map code="0xe2" name="acircumflex"/><!-- LATIN SMALL LETTER A WITH CIRCUMFLEX -->
+      <map code="0xe3" name="atilde"/><!-- LATIN SMALL LETTER A WITH TILDE -->
+      <map code="0xe4" name="adieresis"/><!-- LATIN SMALL LETTER A WITH DIAERESIS -->
+      <map code="0xe5" name="aring"/><!-- LATIN SMALL LETTER A WITH RING ABOVE -->
+      <map code="0xe6" name="ae"/><!-- LATIN SMALL LETTER AE -->
+      <map code="0xe7" name="ccedilla"/><!-- LATIN SMALL LETTER C WITH CEDILLA -->
+      <map code="0xe8" name="egrave"/><!-- LATIN SMALL LETTER E WITH GRAVE -->
+      <map code="0xe9" name="eacute"/><!-- LATIN SMALL LETTER E WITH ACUTE -->
+      <map code="0xea" name="ecircumflex"/><!-- LATIN SMALL LETTER E WITH CIRCUMFLEX -->
+      <map code="0xeb" name="edieresis"/><!-- LATIN SMALL LETTER E WITH DIAERESIS -->
+      <map code="0xec" name="igrave"/><!-- LATIN SMALL LETTER I WITH GRAVE -->
+      <map code="0xed" name="iacute"/><!-- LATIN SMALL LETTER I WITH ACUTE -->
+      <map code="0xee" name="icircumflex"/><!-- LATIN SMALL LETTER I WITH CIRCUMFLEX -->
+      <map code="0xef" name="idieresis"/><!-- LATIN SMALL LETTER I WITH DIAERESIS -->
+      <map code="0xf0" name="eth"/><!-- LATIN SMALL LETTER ETH -->
+      <map code="0xf1" name="ntilde"/><!-- LATIN SMALL LETTER N WITH TILDE -->
+      <map code="0xf2" name="ograve"/><!-- LATIN SMALL LETTER O WITH GRAVE -->
+      <map code="0xf3" name="oacute"/><!-- LATIN SMALL LETTER O WITH ACUTE -->
+      <map code="0xf4" name="ocircumflex"/><!-- LATIN SMALL LETTER O WITH CIRCUMFLEX -->
+      <map code="0xf5" name="otilde"/><!-- LATIN SMALL LETTER O WITH TILDE -->
+      <map code="0xf6" name="odieresis"/><!-- LATIN SMALL LETTER O WITH DIAERESIS -->
+      <map code="0xf7" name="divide"/><!-- DIVISION SIGN -->
+      <map code="0xf8" name="oslash"/><!-- LATIN SMALL LETTER O WITH STROKE -->
+      <map code="0xf9" name="ugrave"/><!-- LATIN SMALL LETTER U WITH GRAVE -->
+      <map code="0xfa" name="uacute"/><!-- LATIN SMALL LETTER U WITH ACUTE -->
+      <map code="0xfb" name="ucircumflex"/><!-- LATIN SMALL LETTER U WITH CIRCUMFLEX -->
+      <map code="0xfc" name="udieresis"/><!-- LATIN SMALL LETTER U WITH DIAERESIS -->
+      <map code="0xfd" name="yacute"/><!-- LATIN SMALL LETTER Y WITH ACUTE -->
+      <map code="0xfe" name="thorn"/><!-- LATIN SMALL LETTER THORN -->
+      <map code="0xff" name="ydieresis"/><!-- LATIN SMALL LETTER Y WITH DIAERESIS -->
+      <map code="0x100" name="Amacron"/><!-- LATIN CAPITAL LETTER A WITH MACRON -->
+      <map code="0x101" name="amacron"/><!-- LATIN SMALL LETTER A WITH MACRON -->
+      <map code="0x102" name="Abreve"/><!-- LATIN CAPITAL LETTER A WITH BREVE -->
+      <map code="0x103" name="abreve"/><!-- LATIN SMALL LETTER A WITH BREVE -->
+      <map code="0x104" name="Aogonek"/><!-- LATIN CAPITAL LETTER A WITH OGONEK -->
+      <map code="0x105" name="aogonek"/><!-- LATIN SMALL LETTER A WITH OGONEK -->
+      <map code="0x106" name="Cacute"/><!-- LATIN CAPITAL LETTER C WITH ACUTE -->
+      <map code="0x107" name="cacute"/><!-- LATIN SMALL LETTER C WITH ACUTE -->
+      <map code="0x108" name="Ccircumflex"/><!-- LATIN CAPITAL LETTER C WITH CIRCUMFLEX -->
+      <map code="0x109" name="ccircumflex"/><!-- LATIN SMALL LETTER C WITH CIRCUMFLEX -->
+      <map code="0x10a" name="Cdotaccent"/><!-- LATIN CAPITAL LETTER C WITH DOT ABOVE -->
+      <map code="0x10b" name="cdotaccent"/><!-- LATIN SMALL LETTER C WITH DOT ABOVE -->
+      <map code="0x10c" name="Ccaron"/><!-- LATIN CAPITAL LETTER C WITH CARON -->
+      <map code="0x10d" name="ccaron"/><!-- LATIN SMALL LETTER C WITH CARON -->
+      <map code="0x10e" name="Dcaron"/><!-- LATIN CAPITAL LETTER D WITH CARON -->
+      <map code="0x10f" name="dcaron"/><!-- LATIN SMALL LETTER D WITH CARON -->
+      <map code="0x110" name="Dcroat"/><!-- LATIN CAPITAL LETTER D WITH STROKE -->
+      <map code="0x111" name="dcroat"/><!-- LATIN SMALL LETTER D WITH STROKE -->
+      <map code="0x112" name="Emacron"/><!-- LATIN CAPITAL LETTER E WITH MACRON -->
+      <map code="0x113" name="emacron"/><!-- LATIN SMALL LETTER E WITH MACRON -->
+      <map code="0x114" name="Ebreve"/><!-- LATIN CAPITAL LETTER E WITH BREVE -->
+      <map code="0x115" name="ebreve"/><!-- LATIN SMALL LETTER E WITH BREVE -->
+      <map code="0x116" name="Edotaccent"/><!-- LATIN CAPITAL LETTER E WITH DOT ABOVE -->
+      <map code="0x117" name="edotaccent"/><!-- LATIN SMALL LETTER E WITH DOT ABOVE -->
+      <map code="0x118" name="Eogonek"/><!-- LATIN CAPITAL LETTER E WITH OGONEK -->
+      <map code="0x119" name="eogonek"/><!-- LATIN SMALL LETTER E WITH OGONEK -->
+      <map code="0x11a" name="Ecaron"/><!-- LATIN CAPITAL LETTER E WITH CARON -->
+      <map code="0x11b" name="ecaron"/><!-- LATIN SMALL LETTER E WITH CARON -->
+      <map code="0x11c" name="Gcircumflex"/><!-- LATIN CAPITAL LETTER G WITH CIRCUMFLEX -->
+      <map code="0x11d" name="gcircumflex"/><!-- LATIN SMALL LETTER G WITH CIRCUMFLEX -->
+      <map code="0x11e" name="Gbreve"/><!-- LATIN CAPITAL LETTER G WITH BREVE -->
+      <map code="0x11f" name="gbreve"/><!-- LATIN SMALL LETTER G WITH BREVE -->
+      <map code="0x120" name="Gdotaccent"/><!-- LATIN CAPITAL LETTER G WITH DOT ABOVE -->
+      <map code="0x121" name="gdotaccent"/><!-- LATIN SMALL LETTER G WITH DOT ABOVE -->
+      <map code="0x122" name="Gcommaaccent"/><!-- LATIN CAPITAL LETTER G WITH CEDILLA -->
+      <map code="0x123" name="gcommaaccent"/><!-- LATIN SMALL LETTER G WITH CEDILLA -->
+      <map code="0x124" name="Hcircumflex"/><!-- LATIN CAPITAL LETTER H WITH CIRCUMFLEX -->
+      <map code="0x125" name="hcircumflex"/><!-- LATIN SMALL LETTER H WITH CIRCUMFLEX -->
+      <map code="0x126" name="Hbar"/><!-- LATIN CAPITAL LETTER H WITH STROKE -->
+      <map code="0x127" name="hbar"/><!-- LATIN SMALL LETTER H WITH STROKE -->
+      <map code="0x128" name="Itilde"/><!-- LATIN CAPITAL LETTER I WITH TILDE -->
+      <map code="0x129" name="itilde"/><!-- LATIN SMALL LETTER I WITH TILDE -->
+      <map code="0x12a" name="Imacron"/><!-- LATIN CAPITAL LETTER I WITH MACRON -->
+      <map code="0x12b" name="imacron"/><!-- LATIN SMALL LETTER I WITH MACRON -->
+      <map code="0x12c" name="Ibreve"/><!-- LATIN CAPITAL LETTER I WITH BREVE -->
+      <map code="0x12d" name="ibreve"/><!-- LATIN SMALL LETTER I WITH BREVE -->
+      <map code="0x12e" name="Iogonek"/><!-- LATIN CAPITAL LETTER I WITH OGONEK -->
+      <map code="0x12f" name="iogonek"/><!-- LATIN SMALL LETTER I WITH OGONEK -->
+      <map code="0x130" name="Idotaccent"/><!-- LATIN CAPITAL LETTER I WITH DOT ABOVE -->
+      <map code="0x131" name="dotlessi"/><!-- LATIN SMALL LETTER DOTLESS I -->
+      <map code="0x132" name="IJ"/><!-- LATIN CAPITAL LIGATURE IJ -->
+      <map code="0x133" name="ij"/><!-- LATIN SMALL LIGATURE IJ -->
+      <map code="0x134" name="Jcircumflex"/><!-- LATIN CAPITAL LETTER J WITH CIRCUMFLEX -->
+      <map code="0x135" name="jcircumflex"/><!-- LATIN SMALL LETTER J WITH CIRCUMFLEX -->
+      <map code="0x136" name="Kcommaaccent"/><!-- LATIN CAPITAL LETTER K WITH CEDILLA -->
+      <map code="0x137" name="kcommaaccent"/><!-- LATIN SMALL LETTER K WITH CEDILLA -->
+      <map code="0x138" name="kgreenlandic"/><!-- LATIN SMALL LETTER KRA -->
+      <map code="0x139" name="Lacute"/><!-- LATIN CAPITAL LETTER L WITH ACUTE -->
+      <map code="0x13a" name="lacute"/><!-- LATIN SMALL LETTER L WITH ACUTE -->
+      <map code="0x13b" name="Lcommaaccent"/><!-- LATIN CAPITAL LETTER L WITH CEDILLA -->
+      <map code="0x13c" name="lcommaaccent"/><!-- LATIN SMALL LETTER L WITH CEDILLA -->
+      <map code="0x13d" name="Lcaron"/><!-- LATIN CAPITAL LETTER L WITH CARON -->
+      <map code="0x13e" name="lcaron"/><!-- LATIN SMALL LETTER L WITH CARON -->
+      <map code="0x13f" name="Ldot"/><!-- LATIN CAPITAL LETTER L WITH MIDDLE DOT -->
+      <map code="0x140" name="ldot"/><!-- LATIN SMALL LETTER L WITH MIDDLE DOT -->
+      <map code="0x141" name="Lslash"/><!-- LATIN CAPITAL LETTER L WITH STROKE -->
+      <map code="0x142" name="lslash"/><!-- LATIN SMALL LETTER L WITH STROKE -->
+      <map code="0x143" name="Nacute"/><!-- LATIN CAPITAL LETTER N WITH ACUTE -->
+      <map code="0x144" name="nacute"/><!-- LATIN SMALL LETTER N WITH ACUTE -->
+      <map code="0x145" name="Ncommaaccent"/><!-- LATIN CAPITAL LETTER N WITH CEDILLA -->
+      <map code="0x146" name="ncommaaccent"/><!-- LATIN SMALL LETTER N WITH CEDILLA -->
+      <map code="0x147" name="Ncaron"/><!-- LATIN CAPITAL LETTER N WITH CARON -->
+      <map code="0x148" name="ncaron"/><!-- LATIN SMALL LETTER N WITH CARON -->
+      <map code="0x14a" name="Eng"/><!-- LATIN CAPITAL LETTER ENG -->
+      <map code="0x14b" name="eng"/><!-- LATIN SMALL LETTER ENG -->
+      <map code="0x14c" name="Omacron"/><!-- LATIN CAPITAL LETTER O WITH MACRON -->
+      <map code="0x14d" name="omacron"/><!-- LATIN SMALL LETTER O WITH MACRON -->
+      <map code="0x14e" name="Obreve"/><!-- LATIN CAPITAL LETTER O WITH BREVE -->
+      <map code="0x14f" name="obreve"/><!-- LATIN SMALL LETTER O WITH BREVE -->
+      <map code="0x150" name="Ohungarumlaut"/><!-- LATIN CAPITAL LETTER O WITH DOUBLE ACUTE -->
+      <map code="0x151" name="ohungarumlaut"/><!-- LATIN SMALL LETTER O WITH DOUBLE ACUTE -->
+      <map code="0x152" name="OE"/><!-- LATIN CAPITAL LIGATURE OE -->
+      <map code="0x153" name="oe"/><!-- LATIN SMALL LIGATURE OE -->
+      <map code="0x154" name="Racute"/><!-- LATIN CAPITAL LETTER R WITH ACUTE -->
+      <map code="0x155" name="racute"/><!-- LATIN SMALL LETTER R WITH ACUTE -->
+      <map code="0x156" name="Rcommaaccent"/><!-- LATIN CAPITAL LETTER R WITH CEDILLA -->
+      <map code="0x157" name="rcommaaccent"/><!-- LATIN SMALL LETTER R WITH CEDILLA -->
+      <map code="0x158" name="Rcaron"/><!-- LATIN CAPITAL LETTER R WITH CARON -->
+      <map code="0x159" name="rcaron"/><!-- LATIN SMALL LETTER R WITH CARON -->
+      <map code="0x15a" name="Sacute"/><!-- LATIN CAPITAL LETTER S WITH ACUTE -->
+      <map code="0x15b" name="sacute"/><!-- LATIN SMALL LETTER S WITH ACUTE -->
+      <map code="0x15c" name="Scircumflex"/><!-- LATIN CAPITAL LETTER S WITH CIRCUMFLEX -->
+      <map code="0x15d" name="scircumflex"/><!-- LATIN SMALL LETTER S WITH CIRCUMFLEX -->
+      <map code="0x15e" name="Scedilla"/><!-- LATIN CAPITAL LETTER S WITH CEDILLA -->
+      <map code="0x15f" name="scedilla"/><!-- LATIN SMALL LETTER S WITH CEDILLA -->
+      <map code="0x160" name="Scaron"/><!-- LATIN CAPITAL LETTER S WITH CARON -->
+      <map code="0x161" name="scaron"/><!-- LATIN SMALL LETTER S WITH CARON -->
+      <map code="0x162" name="Tcommaaccent"/><!-- LATIN CAPITAL LETTER T WITH CEDILLA -->
+      <map code="0x163" name="tcommaaccent"/><!-- LATIN SMALL LETTER T WITH CEDILLA -->
+      <map code="0x164" name="Tcaron"/><!-- LATIN CAPITAL LETTER T WITH CARON -->
+      <map code="0x165" name="tcaron"/><!-- LATIN SMALL LETTER T WITH CARON -->
+      <map code="0x166" name="Tbar"/><!-- LATIN CAPITAL LETTER T WITH STROKE -->
+      <map code="0x167" name="tbar"/><!-- LATIN SMALL LETTER T WITH STROKE -->
+      <map code="0x168" name="Utilde"/><!-- LATIN CAPITAL LETTER U WITH TILDE -->
+      <map code="0x169" name="utilde"/><!-- LATIN SMALL LETTER U WITH TILDE -->
+      <map code="0x16a" name="Umacron"/><!-- LATIN CAPITAL LETTER U WITH MACRON -->
+      <map code="0x16b" name="umacron"/><!-- LATIN SMALL LETTER U WITH MACRON -->
+      <map code="0x16c" name="Ubreve"/><!-- LATIN CAPITAL LETTER U WITH BREVE -->
+      <map code="0x16d" name="ubreve"/><!-- LATIN SMALL LETTER U WITH BREVE -->
+      <map code="0x16e" name="Uring"/><!-- LATIN CAPITAL LETTER U WITH RING ABOVE -->
+      <map code="0x16f" name="uring"/><!-- LATIN SMALL LETTER U WITH RING ABOVE -->
+      <map code="0x170" name="Uhungarumlaut"/><!-- LATIN CAPITAL LETTER U WITH DOUBLE ACUTE -->
+      <map code="0x171" name="uhungarumlaut"/><!-- LATIN SMALL LETTER U WITH DOUBLE ACUTE -->
+      <map code="0x172" name="Uogonek"/><!-- LATIN CAPITAL LETTER U WITH OGONEK -->
+      <map code="0x173" name="uogonek"/><!-- LATIN SMALL LETTER U WITH OGONEK -->
+      <map code="0x174" name="Wcircumflex"/><!-- LATIN CAPITAL LETTER W WITH CIRCUMFLEX -->
+      <map code="0x175" name="wcircumflex"/><!-- LATIN SMALL LETTER W WITH CIRCUMFLEX -->
+      <map code="0x176" name="Ycircumflex"/><!-- LATIN CAPITAL LETTER Y WITH CIRCUMFLEX -->
+      <map code="0x177" name="ycircumflex"/><!-- LATIN SMALL LETTER Y WITH CIRCUMFLEX -->
+      <map code="0x178" name="Ydieresis"/><!-- LATIN CAPITAL LETTER Y WITH DIAERESIS -->
+      <map code="0x179" name="Zacute"/><!-- LATIN CAPITAL LETTER Z WITH ACUTE -->
+      <map code="0x17a" name="zacute"/><!-- LATIN SMALL LETTER Z WITH ACUTE -->
+      <map code="0x17b" name="Zdotaccent"/><!-- LATIN CAPITAL LETTER Z WITH DOT ABOVE -->
+      <map code="0x17c" name="zdotaccent"/><!-- LATIN SMALL LETTER Z WITH DOT ABOVE -->
+      <map code="0x17d" name="Zcaron"/><!-- LATIN CAPITAL LETTER Z WITH CARON -->
+      <map code="0x17e" name="zcaron"/><!-- LATIN SMALL LETTER Z WITH CARON -->
+      <map code="0x192" name="florin"/><!-- LATIN SMALL LETTER F WITH HOOK -->
+      <map code="0x1fc" name="AEacute"/><!-- LATIN CAPITAL LETTER AE WITH ACUTE -->
+      <map code="0x1fd" name="aeacute"/><!-- LATIN SMALL LETTER AE WITH ACUTE -->
+      <map code="0x218" name="Scommaaccent"/><!-- LATIN CAPITAL LETTER S WITH COMMA BELOW -->
+      <map code="0x219" name="scommaaccent"/><!-- LATIN SMALL LETTER S WITH COMMA BELOW -->
+      <map code="0x237" name="dotlessj"/><!-- LATIN SMALL LETTER DOTLESS J -->
+      <map code="0x2c6" name="circumflex"/><!-- MODIFIER LETTER CIRCUMFLEX ACCENT -->
+      <map code="0x2c7" name="caron"/><!-- CARON -->
+      <map code="0x2d8" name="breve"/><!-- BREVE -->
+      <map code="0x2d9" name="dotaccent"/><!-- DOT ABOVE -->
+      <map code="0x2da" name="ring"/><!-- RING ABOVE -->
+      <map code="0x2db" name="ogonek"/><!-- OGONEK -->
+      <map code="0x2dc" name="tilde"/><!-- SMALL TILDE -->
+      <map code="0x2dd" name="hungarumlaut"/><!-- DOUBLE ACUTE ACCENT -->
+      <map code="0x394" name="Delta"/><!-- GREEK CAPITAL LETTER DELTA -->
+      <map code="0x3a9" name="Omega"/><!-- GREEK CAPITAL LETTER OMEGA -->
+      <map code="0x3c0" name="pi"/><!-- GREEK SMALL LETTER PI -->
+      <map code="0x1e02" name="uni1E02"/><!-- LATIN CAPITAL LETTER B WITH DOT ABOVE -->
+      <map code="0x1e03" name="uni1E03"/><!-- LATIN SMALL LETTER B WITH DOT ABOVE -->
+      <map code="0x1e0a" name="uni1E0A"/><!-- LATIN CAPITAL LETTER D WITH DOT ABOVE -->
+      <map code="0x1e0b" name="uni1E0B"/><!-- LATIN SMALL LETTER D WITH DOT ABOVE -->
+      <map code="0x1e1e" name="uni1E1E"/><!-- LATIN CAPITAL LETTER F WITH DOT ABOVE -->
+      <map code="0x1e1f" name="uni1E1F"/><!-- LATIN SMALL LETTER F WITH DOT ABOVE -->
+      <map code="0x1e40" name="uni1E40"/><!-- LATIN CAPITAL LETTER M WITH DOT ABOVE -->
+      <map code="0x1e41" name="uni1E41"/><!-- LATIN SMALL LETTER M WITH DOT ABOVE -->
+      <map code="0x1e56" name="uni1E56"/><!-- LATIN CAPITAL LETTER P WITH DOT ABOVE -->
+      <map code="0x1e57" name="uni1E57"/><!-- LATIN SMALL LETTER P WITH DOT ABOVE -->
+      <map code="0x1e60" name="uni1E60"/><!-- LATIN CAPITAL LETTER S WITH DOT ABOVE -->
+      <map code="0x1e61" name="uni1E61"/><!-- LATIN SMALL LETTER S WITH DOT ABOVE -->
+      <map code="0x1e6a" name="uni1E6A"/><!-- LATIN CAPITAL LETTER T WITH DOT ABOVE -->
+      <map code="0x1e6b" name="uni1E6B"/><!-- LATIN SMALL LETTER T WITH DOT ABOVE -->
+      <map code="0x1e80" name="Wgrave"/><!-- LATIN CAPITAL LETTER W WITH GRAVE -->
+      <map code="0x1e81" name="wgrave"/><!-- LATIN SMALL LETTER W WITH GRAVE -->
+      <map code="0x1e82" name="Wacute"/><!-- LATIN CAPITAL LETTER W WITH ACUTE -->
+      <map code="0x1e83" name="wacute"/><!-- LATIN SMALL LETTER W WITH ACUTE -->
+      <map code="0x1e84" name="Wdieresis"/><!-- LATIN CAPITAL LETTER W WITH DIAERESIS -->
+      <map code="0x1e85" name="wdieresis"/><!-- LATIN SMALL LETTER W WITH DIAERESIS -->
+      <map code="0x1ef2" name="Ygrave"/><!-- LATIN CAPITAL LETTER Y WITH GRAVE -->
+      <map code="0x1ef3" name="ygrave"/><!-- LATIN SMALL LETTER Y WITH GRAVE -->
+      <map code="0x2013" name="endash"/><!-- EN DASH -->
+      <map code="0x2014" name="emdash"/><!-- EM DASH -->
+      <map code="0x2018" name="quoteleft"/><!-- LEFT SINGLE QUOTATION MARK -->
+      <map code="0x2019" name="quoteright"/><!-- RIGHT SINGLE QUOTATION MARK -->
+      <map code="0x201a" name="quotesinglbase"/><!-- SINGLE LOW-9 QUOTATION MARK -->
+      <map code="0x201c" name="quotedblleft"/><!-- LEFT DOUBLE QUOTATION MARK -->
+      <map code="0x201d" name="quotedblright"/><!-- RIGHT DOUBLE QUOTATION MARK -->
+      <map code="0x201e" name="quotedblbase"/><!-- DOUBLE LOW-9 QUOTATION MARK -->
+      <map code="0x2020" name="dagger"/><!-- DAGGER -->
+      <map code="0x2021" name="daggerdbl"/><!-- DOUBLE DAGGER -->
+      <map code="0x2022" name="bullet"/><!-- BULLET -->
+      <map code="0x2026" name="ellipsis"/><!-- HORIZONTAL ELLIPSIS -->
+      <map code="0x2030" name="perthousand"/><!-- PER MILLE SIGN -->
+      <map code="0x2039" name="guilsinglleft"/><!-- SINGLE LEFT-POINTING ANGLE QUOTATION MARK -->
+      <map code="0x203a" name="guilsinglright"/><!-- SINGLE RIGHT-POINTING ANGLE QUOTATION MARK -->
+      <map code="0x2044" name="fraction"/><!-- FRACTION SLASH -->
+      <map code="0x20ac" name="Euro"/><!-- EURO SIGN -->
+      <map code="0x2122" name="trademark"/><!-- TRADE MARK SIGN -->
+      <map code="0x2126" name="Omega"/><!-- OHM SIGN -->
+      <map code="0x2202" name="partialdiff"/><!-- PARTIAL DIFFERENTIAL -->
+      <map code="0x2206" name="Delta"/><!-- INCREMENT -->
+      <map code="0x220f" name="product"/><!-- N-ARY PRODUCT -->
+      <map code="0x2211" name="summation"/><!-- N-ARY SUMMATION -->
+      <map code="0x2212" name="minus"/><!-- MINUS SIGN -->
+      <map code="0x221a" name="radical"/><!-- SQUARE ROOT -->
+      <map code="0x221e" name="infinity"/><!-- INFINITY -->
+      <map code="0x222b" name="integral"/><!-- INTEGRAL -->
+      <map code="0x2248" name="approxequal"/><!-- ALMOST EQUAL TO -->
+      <map code="0x2260" name="notequal"/><!-- NOT EQUAL TO -->
+      <map code="0x2264" name="lessequal"/><!-- LESS-THAN OR EQUAL TO -->
+      <map code="0x2265" name="greaterequal"/><!-- GREATER-THAN OR EQUAL TO -->
+      <map code="0x25ca" name="lozenge"/><!-- LOZENGE -->
+      <map code="0xf6c3" name="commaaccent"/><!-- ???? -->
+      <map code="0xfb00" name="ff"/><!-- LATIN SMALL LIGATURE FF -->
+      <map code="0xfb01" name="fi"/><!-- LATIN SMALL LIGATURE FI -->
+      <map code="0xfb02" name="fl"/><!-- LATIN SMALL LIGATURE FL -->
+    </cmap_format_4>
+  </cmap>
+
+  <name>
+    <namerecord nameID="0" platformID="1" platEncID="0" langID="0x0" unicode="True">
+      Copyright (c) 2011, Sorkin Type Co (www.sorkintype.com) with Reserved Font Name "Krona".
+    </namerecord>
+    <namerecord nameID="7" platformID="1" platEncID="0" langID="0x0" unicode="True">
+      Krona is a trademark of Sorkin Type Co.
+    </namerecord>
+    <namerecord nameID="8" platformID="1" platEncID="0" langID="0x0" unicode="True">
+      Yvonne Schuettler
+    </namerecord>
+    <namerecord nameID="9" platformID="1" platEncID="0" langID="0x0" unicode="True">
+      Yvonne Schüttler (original design); Ma Rui (additional weights)
+    </namerecord>
+    <namerecord nameID="10" platformID="1" platEncID="0" langID="0x0" unicode="True">
+      Krona One variable typeface. Original design by Yvonne Schüttler, spacing and mastering by Eben Sorkin, additional weights by Ma Rui.
+    </namerecord>
+    <namerecord nameID="11" platformID="1" platEncID="0" langID="0x0" unicode="True">
+      www.sorkintype.com
+    </namerecord>
+    <namerecord nameID="12" platformID="1" platEncID="0" langID="0x0" unicode="True">
+      www.ysch.de
+    </namerecord>
+    <namerecord nameID="13" platformID="1" platEncID="0" langID="0x0" unicode="True">
+      This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL
+    </namerecord>
+    <namerecord nameID="14" platformID="1" platEncID="0" langID="0x0" unicode="True">
+      http://scripts.sil.org/OFL
+    </namerecord>
+    <namerecord nameID="256" platformID="1" platEncID="0" langID="0x0" unicode="True">
+      Weight
+    </namerecord>
+    <namerecord nameID="0" platformID="3" platEncID="1" langID="0x409">
+      Copyright (c) 2011, Sorkin Type Co (www.sorkintype.com) with Reserved Font Name "Krona".
+    </namerecord>
+    <namerecord nameID="7" platformID="3" platEncID="1" langID="0x409">
+      Krona is a trademark of Sorkin Type Co.
+    </namerecord>
+    <namerecord nameID="8" platformID="3" platEncID="1" langID="0x409">
+      Yvonne Schuettler
+    </namerecord>
+    <namerecord nameID="9" platformID="3" platEncID="1" langID="0x409">
+      Yvonne Schüttler (original design); Ma Rui (additional weights)
+    </namerecord>
+    <namerecord nameID="10" platformID="3" platEncID="1" langID="0x409">
+      Krona One variable typeface. Original design by Yvonne Schüttler, spacing and mastering by Eben Sorkin, additional weights by Ma Rui.
+    </namerecord>
+    <namerecord nameID="11" platformID="3" platEncID="1" langID="0x409">
+      www.sorkintype.com
+    </namerecord>
+    <namerecord nameID="12" platformID="3" platEncID="1" langID="0x409">
+      www.ysch.de
+    </namerecord>
+    <namerecord nameID="13" platformID="3" platEncID="1" langID="0x409">
+      This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL
+    </namerecord>
+    <namerecord nameID="14" platformID="3" platEncID="1" langID="0x409">
+      http://scripts.sil.org/OFL
+    </namerecord>
+    <namerecord nameID="256" platformID="3" platEncID="1" langID="0x409">
+      Weight
+    </namerecord>
+    <namerecord nameID="1" platformID="3" platEncID="1" langID="0x409">
+      Krona One
+    </namerecord>
+    <namerecord nameID="1" platformID="1" platEncID="0" langID="0x0" unicode="True">
+      Krona One
+    </namerecord>
+    <namerecord nameID="2" platformID="3" platEncID="1" langID="0x409">
+      Regular
+    </namerecord>
+    <namerecord nameID="2" platformID="1" platEncID="0" langID="0x0" unicode="True">
+      Regular
+    </namerecord>
+    <namerecord nameID="3" platformID="3" platEncID="1" langID="0x409">
+      1.030;KronaOne;Variable
+    </namerecord>
+    <namerecord nameID="3" platformID="1" platEncID="0" langID="0x0" unicode="True">
+      1.030;KronaOne;Variable
+    </namerecord>
+    <namerecord nameID="4" platformID="3" platEncID="1" langID="0x409">
+      Krona One
+    </namerecord>
+    <namerecord nameID="4" platformID="1" platEncID="0" langID="0x0" unicode="True">
+      Krona One
+    </namerecord>
+    <namerecord nameID="5" platformID="3" platEncID="1" langID="0x409">
+      Version 1.030
+    </namerecord>
+    <namerecord nameID="5" platformID="1" platEncID="0" langID="0x0" unicode="True">
+      Version 1.030
+    </namerecord>
+    <namerecord nameID="6" platformID="3" platEncID="1" langID="0x409">
+      KronaOne-Variable
+    </namerecord>
+    <namerecord nameID="6" platformID="1" platEncID="0" langID="0x0" unicode="True">
+      KronaOne-Variable
+    </namerecord>
+    <namerecord nameID="16" platformID="3" platEncID="1" langID="0x409">
+      Krona One
+    </namerecord>
+    <namerecord nameID="16" platformID="1" platEncID="0" langID="0x0" unicode="True">
+      Krona One
+    </namerecord>
+    <namerecord nameID="17" platformID="3" platEncID="1" langID="0x409">
+      Regular
+    </namerecord>
+    <namerecord nameID="17" platformID="1" platEncID="0" langID="0x0" unicode="True">
+      Regular
+    </namerecord>
+    <namerecord nameID="18" platformID="3" platEncID="1" langID="0x409">
+      Krona One
+    </namerecord>
+    <namerecord nameID="18" platformID="1" platEncID="0" langID="0x0" unicode="True">
+      Krona One
+    </namerecord>
+    <namerecord nameID="25" platformID="3" platEncID="1" langID="0x409">
+      KronaOne
+    </namerecord>
+    <namerecord nameID="25" platformID="1" platEncID="0" langID="0x0" unicode="True">
+      KronaOne
+    </namerecord>
+  </name>
+
+  <post>
+    <formatType value="2.0"/>
+    <italicAngle value="0.0"/>
+    <underlinePosition value="-75"/>
+    <underlineThickness value="50"/>
+    <isFixedPitch value="0"/>
+    <minMemType42 value="0"/>
+    <maxMemType42 value="0"/>
+    <minMemType1 value="0"/>
+    <maxMemType1 value="0"/>
+    <psNames>
+      <!-- This file uses unique glyph names based on the information
+           found in the 'post' table. Since these names might not be unique,
+           we have to invent artificial names in case of clashes. In order to
+           be able to retain the original information, we need a name to
+           ps name mapping for those cases where they differ. That's what
+           you see below.
+            -->
+    </psNames>
+    <extraNames>
+      <!-- following are the name that are not taken from the standard Mac glyph order -->
+      <psName name="hbar"/>
+      <psName name="dotlessj"/>
+      <psName name="commaaccent"/>
+      <psName name="grave.cap"/>
+      <psName name="acute.cap"/>
+      <psName name="dieresis.cap"/>
+      <psName name="Euro"/>
+      <psName name="ring.cap"/>
+      <psName name="tilde.cap"/>
+      <psName name="kgreenlandic"/>
+      <psName name="dotaccent.cap"/>
+      <psName name="ldot"/>
+      <psName name="uni0001"/>
+      <psName name="uni0002"/>
+      <psName name="uni0003"/>
+      <psName name="uni0004"/>
+      <psName name="uni0005"/>
+      <psName name="uni0006"/>
+      <psName name="uni0007"/>
+      <psName name="uni0008"/>
+      <psName name="uni0009"/>
+      <psName name="uni0010"/>
+      <psName name="uni0011"/>
+      <psName name="uni0012"/>
+      <psName name="uni0013"/>
+      <psName name="uni0014"/>
+      <psName name="uni0015"/>
+      <psName name="uni0016"/>
+      <psName name="uni0017"/>
+      <psName name="uni0018"/>
+      <psName name="uni0019"/>
+      <psName name="uni00AD"/>
+      <psName name="eogonek"/>
+      <psName name="aogonek"/>
+      <psName name="Aogonek"/>
+      <psName name="Eogonek"/>
+      <psName name="caronvertical"/>
+      <psName name="dcaron"/>
+      <psName name="lcaron"/>
+      <psName name="Lcaron"/>
+      <psName name="tcaron"/>
+      <psName name="iogonek"/>
+      <psName name="Iogonek"/>
+      <psName name="uogonek"/>
+      <psName name="Uogonek"/>
+      <psName name="Dcroat"/>
+      <psName name="lacute"/>
+      <psName name="tbar"/>
+      <psName name="Tbar"/>
+      <psName name="Hbar"/>
+      <psName name="Lacute"/>
+      <psName name="macron.cap"/>
+      <psName name="Eng"/>
+      <psName name="eng"/>
+      <psName name="circumflex.cap"/>
+      <psName name="caron.cap"/>
+      <psName name="hungarumlaut.cap"/>
+      <psName name="breve.cap"/>
+      <psName name="hcircumflex"/>
+      <psName name="Amacron"/>
+      <psName name="Abreve"/>
+      <psName name="Ccircumflex"/>
+      <psName name="Cdotaccent"/>
+      <psName name="Dcaron"/>
+      <psName name="Ecaron"/>
+      <psName name="Emacron"/>
+      <psName name="Ebreve"/>
+      <psName name="Edotaccent"/>
+      <psName name="Gcircumflex"/>
+      <psName name="Gcommaaccent"/>
+      <psName name="Gdotaccent"/>
+      <psName name="Hcircumflex"/>
+      <psName name="Itilde"/>
+      <psName name="Imacron"/>
+      <psName name="Ibreve"/>
+      <psName name="IJ"/>
+      <psName name="Jcircumflex"/>
+      <psName name="Kcommaaccent"/>
+      <psName name="Lcommaaccent"/>
+      <psName name="Nacute"/>
+      <psName name="Ncaron"/>
+      <psName name="Ncommaaccent"/>
+      <psName name="Omacron"/>
+      <psName name="Obreve"/>
+      <psName name="Racute"/>
+      <psName name="Rcaron"/>
+      <psName name="Rcommaaccent"/>
+      <psName name="Sacute"/>
+      <psName name="Scircumflex"/>
+      <psName name="Scommaaccent"/>
+      <psName name="Tcaron"/>
+      <psName name="Tcommaaccent"/>
+      <psName name="Utilde"/>
+      <psName name="Umacron"/>
+      <psName name="Ubreve"/>
+      <psName name="Uring"/>
+      <psName name="Uhungarumlaut"/>
+      <psName name="Ohungarumlaut"/>
+      <psName name="Wgrave"/>
+      <psName name="Wacute"/>
+      <psName name="Wcircumflex"/>
+      <psName name="Wdieresis"/>
+      <psName name="Ygrave"/>
+      <psName name="Ycircumflex"/>
+      <psName name="Zacute"/>
+      <psName name="Zdotaccent"/>
+      <psName name="amacron"/>
+      <psName name="abreve"/>
+      <psName name="ccircumflex"/>
+      <psName name="cdotaccent"/>
+      <psName name="aeacute"/>
+      <psName name="ecaron"/>
+      <psName name="emacron"/>
+      <psName name="ebreve"/>
+      <psName name="edotaccent"/>
+      <psName name="gcircumflex"/>
+      <psName name="gdotaccent"/>
+      <psName name="gcommaaccent"/>
+      <psName name="itilde"/>
+      <psName name="imacron"/>
+      <psName name="ibreve"/>
+      <psName name="ygrave"/>
+      <psName name="ycircumflex"/>
+      <psName name="wgrave"/>
+      <psName name="wacute"/>
+      <psName name="wcircumflex"/>
+      <psName name="wdieresis"/>
+      <psName name="utilde"/>
+      <psName name="umacron"/>
+      <psName name="ubreve"/>
+      <psName name="uring"/>
+      <psName name="tcommaaccent"/>
+      <psName name="scommaaccent"/>
+      <psName name="sacute"/>
+      <psName name="scircumflex"/>
+      <psName name="rcaron"/>
+      <psName name="racute"/>
+      <psName name="rcommaaccent"/>
+      <psName name="ff"/>
+      <psName name="zacute"/>
+      <psName name="zdotaccent"/>
+      <psName name="omacron"/>
+      <psName name="obreve"/>
+      <psName name="nacute"/>
+      <psName name="ncaron"/>
+      <psName name="kcommaaccent"/>
+      <psName name="jcircumflex"/>
+      <psName name="ij"/>
+      <psName name="ncommaaccent"/>
+      <psName name="lcommaaccent"/>
+      <psName name="uni1E61"/>
+      <psName name="uni1E60"/>
+      <psName name="uni1E57"/>
+      <psName name="uni1E56"/>
+      <psName name="uni1E41"/>
+      <psName name="uni1E40"/>
+      <psName name="uni1E1E"/>
+      <psName name="uni1E0B"/>
+      <psName name="uni1E0A"/>
+      <psName name="uni1E03"/>
+      <psName name="uni1E02"/>
+      <psName name="uni1E1F"/>
+      <psName name="uni1E6A"/>
+      <psName name="uni1E6B"/>
+      <psName name="ohungarumlaut"/>
+      <psName name="uhungarumlaut"/>
+      <psName name="Ldot"/>
+      <psName name="AEacute"/>
+    </extraNames>
+  </post>
+
+  <gasp>
+    <gaspRange rangeMaxPPEM="8" rangeGaspBehavior="2"/>
+    <gaspRange rangeMaxPPEM="16" rangeGaspBehavior="1"/>
+    <gaspRange rangeMaxPPEM="65535" rangeGaspBehavior="3"/>
+  </gasp>
+
+</ttFont>

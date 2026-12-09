@@ -1,39 +1,37 @@
 # Character sheets
 
-Compare each glyph across five weights, from Light 300 on the left to Bold 700 on the right. The shaded 600 column shows the original Krona One Regular drawing. The eight sheets cover 411 Unicode code points and 15 unencoded glyph entries. Open any sheet for a closer look.
+Each row follows the same glyph from Light to Bold. The last sheet includes unencoded glyphs, identified by glyph ID. Blank entries have no visible outline.
 
-The v0.947 proofs carry the project’s working name, *GlyphWeight S1*. The v0.947 test fonts install as **Kronb**.
+[Weight comparison](selected-glyphs.png) · [Project and downloads](../README.md)
 
-[15 selected glyphs](selected-glyphs.png) · [Back to the film and font files](../README.md#preview)
+## U+0001 – U+0042
 
-## Basic Latin
+[![Character sheet 1](characters-01.svg)](characters-01.svg)
 
-[![Basic Latin, shown in all five weights](01-basic-latin.png)](01-basic-latin.png)
+## U+0043 – U+0078
 
-## Extended Latin (1 of 4)
+[![Character sheet 2](characters-02.svg)](characters-02.svg)
 
-[![Extended Latin (1 of 4), shown in all five weights](02-extended-latin-1.png)](02-extended-latin-1.png)
+## U+0079 – U+00CF
 
-## Extended Latin (2 of 4)
+[![Character sheet 3](characters-03.svg)](characters-03.svg)
 
-[![Extended Latin (2 of 4), shown in all five weights](03-extended-latin-2.png)](03-extended-latin-2.png)
+## U+00D0 – U+0105
 
-## Extended Latin (3 of 4)
+[![Character sheet 4](characters-04.svg)](characters-04.svg)
 
-[![Extended Latin (3 of 4), shown in all five weights](04-extended-latin-3.png)](04-extended-latin-3.png)
+## U+0106 – U+013B
 
-## Extended Latin (4 of 4)
+[![Character sheet 5](characters-05.svg)](characters-05.svg)
 
-[![Extended Latin (4 of 4), shown in all five weights](05-extended-latin-4.png)](05-extended-latin-4.png)
+## U+013C – U+0172
 
-## Numbers and symbols (1 of 2)
+[![Character sheet 6](characters-06.svg)](characters-06.svg)
 
-[![Numbers and symbols (1 of 2), shown in all five weights](06-numbers-and-symbols-1.png)](06-numbers-and-symbols-1.png)
+## U+0173 – U+2018
 
-## Numbers and symbols (2 of 2)
+[![Character sheet 7](characters-07.svg)](characters-07.svg)
 
-[![Numbers and symbols (2 of 2), shown in all five weights](07-numbers-and-symbols-2.png)](07-numbers-and-symbols-2.png)
+## U+2019 – GID 230
 
-## Unencoded glyphs and blank entries
-
-[![Unencoded glyphs and blank entries, shown in all five weights](08-unencoded-and-blank.png)](08-unencoded-and-blank.png)
+[![Character sheet 8](characters-08.svg)](characters-08.svg)

@@ -1,0 +1,1338 @@
+{
+  "protect_after": {
+    "A": [
+      "A",
+      "Aacute",
+      "Abreve",
+      "Acircumflex",
+      "Adieresis",
+      "Agrave",
+      "Amacron",
+      "Aogonek",
+      "Aring",
+      "Atilde"
+    ],
+    "AE": [
+      "ibreve",
+      "icircumflex",
+      "idieresis",
+      "jcircumflex"
+    ],
+    "AEacute": [
+      "ibreve",
+      "icircumflex",
+      "idieresis",
+      "jcircumflex"
+    ],
+    "Aacute": [
+      "A",
+      "Aacute",
+      "Abreve",
+      "Acircumflex",
+      "Adieresis",
+      "Agrave",
+      "Amacron",
+      "Aogonek",
+      "Aring",
+      "Atilde"
+    ],
+    "Abreve": [
+      "A",
+      "Aacute",
+      "Abreve",
+      "Acircumflex",
+      "Adieresis",
+      "Agrave",
+      "Amacron",
+      "Aogonek",
+      "Aring",
+      "Atilde"
+    ],
+    "Acircumflex": [
+      "A",
+      "Aacute",
+      "Abreve",
+      "Acircumflex",
+      "Adieresis",
+      "Agrave",
+      "Amacron",
+      "Aogonek",
+      "Aring",
+      "Atilde"
+    ],
+    "Adieresis": [
+      "A",
+      "Aacute",
+      "Abreve",
+      "Acircumflex",
+      "Adieresis",
+      "Agrave",
+      "Amacron",
+      "Aogonek",
+      "Aring",
+      "Atilde"
+    ],
+    "Agrave": [
+      "A",
+      "Aacute",
+      "Abreve",
+      "Acircumflex",
+      "Adieresis",
+      "Agrave",
+      "Amacron",
+      "Aogonek",
+      "Aring",
+      "Atilde"
+    ],
+    "Amacron": [
+      "A",
+      "Aacute",
+      "Abreve",
+      "Acircumflex",
+      "Adieresis",
+      "Agrave",
+      "Amacron",
+      "Aogonek",
+      "Aring",
+      "Atilde"
+    ],
+    "Aogonek": [
+      "A",
+      "Aacute",
+      "Abreve",
+      "Acircumflex",
+      "Adieresis",
+      "Agrave",
+      "Amacron",
+      "Aogonek",
+      "Aring",
+      "Atilde",
+      "Iogonek",
+      "J",
+      "Jcircumflex",
+      "iogonek",
+      "underscore"
+    ],
+    "Aring": [
+      "A",
+      "Aacute",
+      "Abreve",
+      "Acircumflex",
+      "Adieresis",
+      "Agrave",
+      "Amacron",
+      "Aogonek",
+      "Aring",
+      "Atilde"
+    ],
+    "Atilde": [
+      "A",
+      "Aacute",
+      "Abreve",
+      "Acircumflex",
+      "Adieresis",
+      "Agrave",
+      "Amacron",
+      "Aogonek",
+      "Aring",
+      "Atilde"
+    ],
+    "B": [
+      "Lslash"
+    ],
+    "D": [
+      "Dcroat",
+      "Eth",
+      "Lslash"
+    ],
+    "Dcaron": [
+      "Dcroat",
+      "Eth",
+      "Lslash"
+    ],
+    "Dcroat": [
+      "Dcroat",
+      "Eth"
+    ],
+    "E": [
+      "icircumflex",
+      "jcircumflex"
+    ],
+    "Eacute": [
+      "icircumflex",
+      "jcircumflex"
+    ],
+    "Ebreve": [
+      "icircumflex",
+      "jcircumflex"
+    ],
+    "Ecaron": [
+      "icircumflex",
+      "jcircumflex"
+    ],
+    "Ecircumflex": [
+      "icircumflex",
+      "jcircumflex"
+    ],
+    "Edieresis": [
+      "icircumflex",
+      "jcircumflex"
+    ],
+    "Edotaccent": [
+      "icircumflex",
+      "jcircumflex"
+    ],
+    "Egrave": [
+      "icircumflex",
+      "jcircumflex"
+    ],
+    "Emacron": [
+      "icircumflex",
+      "jcircumflex"
+    ],
+    "Eogonek": [
+      "icircumflex",
+      "jcircumflex"
+    ],
+    "Eth": [
+      "Dcroat",
+      "Eth"
+    ],
+    "Euro": [
+      "icircumflex",
+      "jcircumflex"
+    ],
+    "F": [
+      "ibreve",
+      "icircumflex",
+      "idieresis",
+      "jcircumflex"
+    ],
+    "I": [],
+    "Iacute": [
+      "Iacute",
+      "Ibreve",
+      "Icircumflex",
+      "Idieresis",
+      "Igrave",
+      "Imacron",
+      "Itilde",
+      "Jcircumflex",
+      "bracketright",
+      "ibreve",
+      "lacute"
+    ],
+    "Ibreve": [
+      "Iacute",
+      "Ibreve",
+      "Icircumflex",
+      "Idieresis",
+      "Igrave",
+      "Imacron",
+      "Itilde",
+      "Jcircumflex",
+      "braceright",
+      "bracketright",
+      "ibreve",
+      "lacute"
+    ],
+    "Icircumflex": [
+      "Iacute",
+      "Ibreve",
+      "Icircumflex",
+      "Idieresis",
+      "Igrave",
+      "Imacron",
+      "Itilde",
+      "Jcircumflex",
+      "braceright",
+      "bracketright",
+      "breve",
+      "ibreve",
+      "icircumflex",
+      "idieresis",
+      "imacron",
+      "jcircumflex",
+      "lacute",
+      "onesuperior",
+      "threequarters",
+      "threesuperior"
+    ],
+    "Idieresis": [
+      "Iacute",
+      "Ibreve",
+      "Icircumflex",
+      "Idieresis",
+      "Idotaccent",
+      "Igrave",
+      "Imacron",
+      "Itilde",
+      "Jcircumflex",
+      "braceright",
+      "bracketright",
+      "breve",
+      "ibreve",
+      "idieresis",
+      "lacute"
+    ],
+    "Idotaccent": [
+      "Idieresis",
+      "Itilde"
+    ],
+    "Igrave": [
+      "Iacute",
+      "Ibreve",
+      "Icircumflex",
+      "Idieresis",
+      "Igrave",
+      "Imacron",
+      "Itilde",
+      "Jcircumflex",
+      "bracketright",
+      "ibreve",
+      "idieresis",
+      "lacute"
+    ],
+    "Imacron": [
+      "Iacute",
+      "Ibreve",
+      "Icircumflex",
+      "Idieresis",
+      "Igrave",
+      "Imacron",
+      "Itilde",
+      "Jcircumflex",
+      "braceright",
+      "bracketright",
+      "lacute"
+    ],
+    "Itilde": [
+      "Iacute",
+      "Ibreve",
+      "Icircumflex",
+      "Idieresis",
+      "Igrave",
+      "Imacron",
+      "Itilde",
+      "Jcircumflex",
+      "braceright",
+      "bracketright",
+      "breve",
+      "ibreve",
+      "idieresis",
+      "lacute",
+      "threequarters"
+    ],
+    "J": [],
+    "Jcircumflex": [
+      "Iacute",
+      "Ibreve",
+      "Icircumflex",
+      "Idieresis",
+      "Igrave",
+      "Imacron",
+      "Itilde",
+      "Jcircumflex",
+      "braceright",
+      "bracketright",
+      "breve",
+      "ibreve",
+      "icircumflex",
+      "idieresis",
+      "imacron",
+      "jcircumflex",
+      "lacute",
+      "onesuperior",
+      "threequarters",
+      "threesuperior"
+    ],
+    "K": [
+      "A",
+      "AE",
+      "AEacute",
+      "Aacute",
+      "Abreve",
+      "Acircumflex",
+      "Adieresis",
+      "Agrave",
+      "Amacron",
+      "Aogonek",
+      "Aring",
+      "Atilde",
+      "Delta",
+      "V",
+      "W",
+      "Wacute",
+      "Wcircumflex",
+      "Wdieresis",
+      "Wgrave",
+      "Y",
+      "Yacute",
+      "Ycircumflex",
+      "Ydieresis",
+      "Ygrave",
+      "ibreve",
+      "icircumflex",
+      "idieresis",
+      "jcircumflex",
+      "x"
+    ],
+    "Kcommaaccent": [
+      "A",
+      "AE",
+      "AEacute",
+      "Aacute",
+      "Abreve",
+      "Acircumflex",
+      "Adieresis",
+      "Agrave",
+      "Amacron",
+      "Aogonek",
+      "Aring",
+      "Atilde",
+      "Delta",
+      "V",
+      "W",
+      "Wacute",
+      "Wcircumflex",
+      "Wdieresis",
+      "Wgrave",
+      "Y",
+      "Yacute",
+      "Ycircumflex",
+      "Ydieresis",
+      "Ygrave",
+      "ibreve",
+      "icircumflex",
+      "idieresis",
+      "jcircumflex",
+      "x"
+    ],
+    "OE": [
+      "icircumflex",
+      "jcircumflex"
+    ],
+    "T": [
+      "ibreve",
+      "icircumflex",
+      "jcircumflex"
+    ],
+    "Tbar": [
+      "ibreve",
+      "icircumflex",
+      "jcircumflex"
+    ],
+    "Tcaron": [
+      "ibreve",
+      "icircumflex",
+      "jcircumflex"
+    ],
+    "Tcommaaccent": [
+      "ibreve",
+      "icircumflex",
+      "jcircumflex"
+    ],
+    "U": [
+      "icircumflex",
+      "jcircumflex"
+    ],
+    "Uacute": [
+      "icircumflex",
+      "jcircumflex"
+    ],
+    "Ubreve": [
+      "icircumflex",
+      "jcircumflex"
+    ],
+    "Ucircumflex": [
+      "icircumflex",
+      "jcircumflex"
+    ],
+    "Udieresis": [
+      "icircumflex",
+      "jcircumflex"
+    ],
+    "Ugrave": [
+      "icircumflex",
+      "jcircumflex"
+    ],
+    "Uhungarumlaut": [
+      "icircumflex",
+      "jcircumflex"
+    ],
+    "Umacron": [
+      "icircumflex",
+      "jcircumflex"
+    ],
+    "Uogonek": [
+      "icircumflex",
+      "jcircumflex"
+    ],
+    "Uring": [
+      "icircumflex",
+      "jcircumflex"
+    ],
+    "Utilde": [
+      "icircumflex",
+      "jcircumflex"
+    ],
+    "V": [
+      "V",
+      "W",
+      "Wacute",
+      "Wcircumflex",
+      "Wdieresis",
+      "Wgrave",
+      "ibreve",
+      "icircumflex",
+      "idieresis",
+      "jcircumflex"
+    ],
+    "W": [
+      "V",
+      "W",
+      "Wacute",
+      "Wcircumflex",
+      "Wdieresis",
+      "Wgrave",
+      "ibreve",
+      "icircumflex",
+      "idieresis",
+      "jcircumflex"
+    ],
+    "Wacute": [
+      "V",
+      "W",
+      "Wacute",
+      "Wcircumflex",
+      "Wdieresis",
+      "Wgrave",
+      "ibreve",
+      "icircumflex",
+      "idieresis",
+      "jcircumflex"
+    ],
+    "Wcircumflex": [
+      "V",
+      "W",
+      "Wacute",
+      "Wcircumflex",
+      "Wdieresis",
+      "Wgrave",
+      "ibreve",
+      "icircumflex",
+      "idieresis",
+      "jcircumflex"
+    ],
+    "Wdieresis": [
+      "V",
+      "W",
+      "Wacute",
+      "Wcircumflex",
+      "Wdieresis",
+      "Wgrave",
+      "ibreve",
+      "icircumflex",
+      "idieresis",
+      "jcircumflex"
+    ],
+    "Wgrave": [
+      "V",
+      "W",
+      "Wacute",
+      "Wcircumflex",
+      "Wdieresis",
+      "Wgrave",
+      "ibreve",
+      "icircumflex",
+      "idieresis",
+      "jcircumflex"
+    ],
+    "X": [
+      "ibreve",
+      "icircumflex",
+      "idieresis",
+      "jcircumflex"
+    ],
+    "Y": [
+      "ibreve",
+      "icircumflex",
+      "idieresis",
+      "jcircumflex"
+    ],
+    "Yacute": [
+      "ibreve",
+      "icircumflex",
+      "idieresis",
+      "jcircumflex"
+    ],
+    "Ycircumflex": [
+      "ibreve",
+      "icircumflex",
+      "idieresis",
+      "jcircumflex"
+    ],
+    "Ydieresis": [
+      "ibreve",
+      "icircumflex",
+      "idieresis",
+      "jcircumflex"
+    ],
+    "Ygrave": [
+      "ibreve",
+      "icircumflex",
+      "idieresis",
+      "jcircumflex"
+    ],
+    "Z": [
+      "ibreve",
+      "icircumflex",
+      "idieresis",
+      "jcircumflex"
+    ],
+    "Zacute": [
+      "ibreve",
+      "icircumflex",
+      "idieresis",
+      "jcircumflex"
+    ],
+    "Zcaron": [
+      "ibreve",
+      "icircumflex",
+      "idieresis",
+      "jcircumflex"
+    ],
+    "Zdotaccent": [
+      "ibreve",
+      "icircumflex",
+      "idieresis",
+      "jcircumflex"
+    ],
+    "b": [
+      "Lslash"
+    ],
+    "braceleft": [
+      "Ibreve",
+      "Icircumflex",
+      "Idieresis",
+      "Imacron",
+      "Itilde",
+      "J",
+      "Jcircumflex",
+      "ibreve",
+      "iogonek"
+    ],
+    "bracketleft": [
+      "Iacute",
+      "Ibreve",
+      "Icircumflex",
+      "Idieresis",
+      "Igrave",
+      "Imacron",
+      "Iogonek",
+      "Itilde",
+      "J",
+      "Jcircumflex",
+      "iogonek",
+      "underscore"
+    ],
+    "breve": [
+      "Icircumflex",
+      "Idieresis",
+      "Itilde",
+      "Jcircumflex",
+      "ibreve",
+      "icircumflex",
+      "idieresis",
+      "jcircumflex"
+    ],
+    "cedilla": [
+      "Iogonek",
+      "J",
+      "Jcircumflex",
+      "iogonek",
+      "underscore"
+    ],
+    "circumflex": [
+      "ibreve",
+      "icircumflex",
+      "idieresis",
+      "jcircumflex"
+    ],
+    "dcaron": [
+      "Iacute",
+      "Ibreve",
+      "Icircumflex",
+      "Idieresis",
+      "Itilde",
+      "Jcircumflex",
+      "T",
+      "Tbar",
+      "Tcaron",
+      "Tcommaaccent",
+      "V",
+      "W",
+      "Wacute",
+      "Wcircumflex",
+      "Wdieresis",
+      "Wgrave",
+      "Y",
+      "Yacute",
+      "Ycircumflex",
+      "Ydieresis",
+      "Ygrave",
+      "breve",
+      "hbar",
+      "iacute",
+      "ibreve",
+      "icircumflex",
+      "idieresis",
+      "igrave",
+      "imacron",
+      "jcircumflex",
+      "lacute",
+      "macron",
+      "onesuperior",
+      "percent",
+      "perthousand",
+      "seven",
+      "uni1E6A",
+      "yen"
+    ],
+    "dcroat": [
+      "T",
+      "Tbar",
+      "Tcaron",
+      "Tcommaaccent",
+      "V",
+      "W",
+      "Wacute",
+      "Wcircumflex",
+      "Wdieresis",
+      "Wgrave",
+      "hbar",
+      "ibreve",
+      "icircumflex",
+      "idieresis",
+      "jcircumflex",
+      "uni1E6A"
+    ],
+    "dotlessi": [],
+    "dotlessj": [],
+    "f": [
+      "Iacute",
+      "Icircumflex",
+      "Itilde",
+      "Jcircumflex",
+      "V",
+      "W",
+      "Wacute",
+      "Wcircumflex",
+      "Wdieresis",
+      "Wgrave",
+      "Y",
+      "Yacute",
+      "Ycircumflex",
+      "Ydieresis",
+      "Ygrave",
+      "breve",
+      "germandbls",
+      "hbar",
+      "iacute",
+      "ibreve",
+      "icircumflex",
+      "idieresis",
+      "igrave",
+      "imacron",
+      "itilde",
+      "jcircumflex",
+      "lacute",
+      "macron",
+      "onesuperior",
+      "perthousand",
+      "t",
+      "tbar",
+      "tcaron",
+      "tcommaaccent",
+      "uni1E6B",
+      "yen"
+    ],
+    "ff": [
+      "Iacute",
+      "Icircumflex",
+      "Itilde",
+      "Jcircumflex",
+      "V",
+      "W",
+      "Wacute",
+      "Wcircumflex",
+      "Wdieresis",
+      "Wgrave",
+      "Y",
+      "Yacute",
+      "Ycircumflex",
+      "Ydieresis",
+      "Ygrave",
+      "breve",
+      "germandbls",
+      "hbar",
+      "iacute",
+      "ibreve",
+      "icircumflex",
+      "idieresis",
+      "igrave",
+      "imacron",
+      "itilde",
+      "jcircumflex",
+      "lacute",
+      "macron",
+      "onesuperior",
+      "perthousand",
+      "t",
+      "tbar",
+      "tcaron",
+      "tcommaaccent",
+      "uni1E6B",
+      "yen"
+    ],
+    "florin": [
+      "ibreve",
+      "icircumflex",
+      "idieresis",
+      "jcircumflex"
+    ],
+    "fraction": [
+      "Ibreve",
+      "Idieresis",
+      "Imacron",
+      "Itilde"
+    ],
+    "grave": [
+      "icircumflex",
+      "jcircumflex"
+    ],
+    "hungarumlaut": [
+      "Iacute",
+      "Ibreve",
+      "Icircumflex",
+      "Idieresis",
+      "Igrave",
+      "Imacron",
+      "Itilde",
+      "Jcircumflex",
+      "braceright",
+      "bracketright",
+      "breve",
+      "ibreve",
+      "icircumflex",
+      "idieresis",
+      "jcircumflex",
+      "lacute",
+      "threequarters"
+    ],
+    "iacute": [
+      "Icircumflex",
+      "Itilde",
+      "Jcircumflex",
+      "ibreve",
+      "icircumflex",
+      "idieresis",
+      "jcircumflex"
+    ],
+    "ibreve": [
+      "Iacute",
+      "Ibreve",
+      "Icircumflex",
+      "Idieresis",
+      "Igrave",
+      "Jcircumflex",
+      "T",
+      "Tbar",
+      "Tcaron",
+      "Tcommaaccent",
+      "V",
+      "W",
+      "Wacute",
+      "Wcircumflex",
+      "Wdieresis",
+      "Wgrave",
+      "X",
+      "Y",
+      "Yacute",
+      "Ycircumflex",
+      "Ydieresis",
+      "Ygrave",
+      "b",
+      "braceright",
+      "breve",
+      "circumflex",
+      "grave",
+      "hbar",
+      "iacute",
+      "ibreve",
+      "icircumflex",
+      "idieresis",
+      "igrave",
+      "imacron",
+      "itilde",
+      "jcircumflex",
+      "lacute",
+      "macron",
+      "onesuperior",
+      "seven",
+      "thorn",
+      "threequarters",
+      "threesuperior",
+      "tilde",
+      "twosuperior",
+      "uni1E03",
+      "uni1E6A",
+      "yen"
+    ],
+    "icircumflex": [
+      "Icircumflex",
+      "Itilde",
+      "Jcircumflex",
+      "T",
+      "Tbar",
+      "Tcaron",
+      "Tcommaaccent",
+      "U",
+      "Uacute",
+      "Ubreve",
+      "Ucircumflex",
+      "Udieresis",
+      "Ugrave",
+      "Uhungarumlaut",
+      "Umacron",
+      "Uogonek",
+      "Uring",
+      "Utilde",
+      "V",
+      "W",
+      "Wacute",
+      "Wcircumflex",
+      "Wdieresis",
+      "Wgrave",
+      "X",
+      "Y",
+      "Yacute",
+      "Ycircumflex",
+      "Ydieresis",
+      "Ygrave",
+      "Z",
+      "Zacute",
+      "Zcaron",
+      "Zdotaccent",
+      "acute",
+      "breve",
+      "circumflex",
+      "greaterequal",
+      "hbar",
+      "iacute",
+      "ibreve",
+      "icircumflex",
+      "idieresis",
+      "igrave",
+      "imacron",
+      "itilde",
+      "jcircumflex",
+      "macron",
+      "seven",
+      "tilde",
+      "uni1E6A",
+      "yen"
+    ],
+    "idieresis": [
+      "Iacute",
+      "Ibreve",
+      "Icircumflex",
+      "Idieresis",
+      "Itilde",
+      "Jcircumflex",
+      "V",
+      "W",
+      "Wacute",
+      "Wcircumflex",
+      "Wdieresis",
+      "Wgrave",
+      "Y",
+      "Yacute",
+      "Ycircumflex",
+      "Ydieresis",
+      "Ygrave",
+      "breve",
+      "circumflex",
+      "hbar",
+      "iacute",
+      "ibreve",
+      "icircumflex",
+      "idieresis",
+      "igrave",
+      "imacron",
+      "itilde",
+      "jcircumflex",
+      "lacute",
+      "macron",
+      "onesuperior",
+      "seven",
+      "yen"
+    ],
+    "igrave": [
+      "ibreve",
+      "icircumflex",
+      "idieresis",
+      "jcircumflex"
+    ],
+    "imacron": [
+      "Icircumflex",
+      "Jcircumflex",
+      "ibreve",
+      "icircumflex",
+      "idieresis",
+      "jcircumflex"
+    ],
+    "integral": [
+      "icircumflex",
+      "jcircumflex"
+    ],
+    "itilde": [
+      "Icircumflex",
+      "Idieresis",
+      "Itilde",
+      "Jcircumflex",
+      "ibreve",
+      "icircumflex",
+      "idieresis",
+      "jcircumflex"
+    ],
+    "jcircumflex": [
+      "Icircumflex",
+      "Itilde",
+      "Jcircumflex",
+      "T",
+      "Tbar",
+      "Tcaron",
+      "Tcommaaccent",
+      "U",
+      "Uacute",
+      "Ubreve",
+      "Ucircumflex",
+      "Udieresis",
+      "Ugrave",
+      "Uhungarumlaut",
+      "Umacron",
+      "Uogonek",
+      "Uring",
+      "Utilde",
+      "V",
+      "W",
+      "Wacute",
+      "Wcircumflex",
+      "Wdieresis",
+      "Wgrave",
+      "X",
+      "Y",
+      "Yacute",
+      "Ycircumflex",
+      "Ydieresis",
+      "Ygrave",
+      "Z",
+      "Zacute",
+      "Zcaron",
+      "Zdotaccent",
+      "acute",
+      "breve",
+      "circumflex",
+      "hbar",
+      "iacute",
+      "ibreve",
+      "icircumflex",
+      "idieresis",
+      "igrave",
+      "imacron",
+      "itilde",
+      "jcircumflex",
+      "macron",
+      "seven",
+      "uni1E6A",
+      "yen"
+    ],
+    "lacute": [
+      "Iacute",
+      "Ibreve",
+      "Icircumflex",
+      "Idieresis",
+      "Igrave",
+      "Imacron",
+      "Itilde",
+      "Jcircumflex",
+      "ibreve"
+    ],
+    "lcaron": [
+      "Iacute",
+      "Icircumflex",
+      "Idieresis",
+      "Itilde",
+      "Jcircumflex",
+      "V",
+      "W",
+      "Wacute",
+      "Wcircumflex",
+      "Wdieresis",
+      "Wgrave",
+      "hbar",
+      "ibreve",
+      "icircumflex",
+      "idieresis",
+      "jcircumflex"
+    ],
+    "macron": [
+      "ibreve",
+      "icircumflex",
+      "idieresis",
+      "jcircumflex"
+    ],
+    "o": [
+      "Lslash"
+    ],
+    "oacute": [
+      "Lslash"
+    ],
+    "obreve": [
+      "Lslash"
+    ],
+    "ocircumflex": [
+      "Lslash"
+    ],
+    "odieresis": [
+      "Lslash"
+    ],
+    "ograve": [
+      "Lslash"
+    ],
+    "ohungarumlaut": [
+      "Lslash"
+    ],
+    "omacron": [
+      "Lslash"
+    ],
+    "one": [
+      "A",
+      "Aacute",
+      "Abreve",
+      "Acircumflex",
+      "Adieresis",
+      "Agrave",
+      "Amacron",
+      "Aogonek",
+      "Aring",
+      "Atilde"
+    ],
+    "onesuperior": [
+      "Lslash"
+    ],
+    "oslash": [
+      "Lslash"
+    ],
+    "otilde": [
+      "Lslash"
+    ],
+    "p": [
+      "Lslash"
+    ],
+    "paragraph": [
+      "icircumflex",
+      "jcircumflex"
+    ],
+    "parenleft": [
+      "Itilde"
+    ],
+    "r": [],
+    "racute": [
+      "Iacute",
+      "Icircumflex",
+      "Idieresis",
+      "Imacron",
+      "Itilde",
+      "Jcircumflex",
+      "ibreve",
+      "idieresis"
+    ],
+    "radical": [
+      "hbar",
+      "ibreve",
+      "icircumflex",
+      "idieresis",
+      "jcircumflex"
+    ],
+    "rcaron": [
+      "Iacute",
+      "Ibreve",
+      "Icircumflex",
+      "Idieresis",
+      "Imacron",
+      "Itilde",
+      "Jcircumflex",
+      "ibreve",
+      "idieresis",
+      "lacute"
+    ],
+    "rcommaaccent": [],
+    "seven": [
+      "ibreve",
+      "icircumflex",
+      "idieresis",
+      "jcircumflex"
+    ],
+    "summation": [
+      "Iogonek",
+      "iogonek"
+    ],
+    "tbar": [
+      "Lslash"
+    ],
+    "tcaron": [
+      "Iacute",
+      "Ibreve",
+      "Icircumflex",
+      "Idieresis",
+      "Itilde",
+      "Jcircumflex",
+      "T",
+      "Tbar",
+      "Tcaron",
+      "Tcommaaccent",
+      "V",
+      "W",
+      "Wacute",
+      "Wcircumflex",
+      "Wdieresis",
+      "Wgrave",
+      "X",
+      "Y",
+      "Yacute",
+      "Ycircumflex",
+      "Ydieresis",
+      "Ygrave",
+      "Z",
+      "Zacute",
+      "Zcaron",
+      "Zdotaccent",
+      "breve",
+      "circumflex",
+      "degree",
+      "hbar",
+      "iacute",
+      "ibreve",
+      "icircumflex",
+      "idieresis",
+      "igrave",
+      "imacron",
+      "itilde",
+      "jcircumflex",
+      "lacute",
+      "macron",
+      "onesuperior",
+      "seven",
+      "twosuperior",
+      "uni1E6A",
+      "x",
+      "yen"
+    ],
+    "thorn": [
+      "Lslash"
+    ],
+    "threesuperior": [
+      "Itilde",
+      "Jcircumflex",
+      "ibreve"
+    ],
+    "tilde": [
+      "Itilde",
+      "ibreve"
+    ],
+    "underscore": [
+      "Iogonek",
+      "J",
+      "Jcircumflex",
+      "bracketright",
+      "dotlessj",
+      "florin",
+      "integral",
+      "iogonek",
+      "j",
+      "jcircumflex",
+      "underscore"
+    ],
+    "uni1E02": [
+      "Lslash"
+    ],
+    "uni1E03": [
+      "Lslash"
+    ],
+    "uni1E0A": [
+      "Dcroat",
+      "Eth",
+      "Lslash"
+    ],
+    "uni1E1E": [
+      "ibreve",
+      "icircumflex",
+      "idieresis",
+      "jcircumflex"
+    ],
+    "uni1E1F": [
+      "Iacute",
+      "Icircumflex",
+      "Itilde",
+      "Jcircumflex",
+      "V",
+      "W",
+      "Wacute",
+      "Wcircumflex",
+      "Wdieresis",
+      "Wgrave",
+      "Y",
+      "Yacute",
+      "Ycircumflex",
+      "Ydieresis",
+      "Ygrave",
+      "breve",
+      "germandbls",
+      "hbar",
+      "iacute",
+      "ibreve",
+      "icircumflex",
+      "idieresis",
+      "igrave",
+      "imacron",
+      "itilde",
+      "jcircumflex",
+      "lacute",
+      "macron",
+      "onesuperior",
+      "perthousand",
+      "t",
+      "tbar",
+      "tcaron",
+      "tcommaaccent",
+      "uni1E6B",
+      "yen"
+    ],
+    "uni1E57": [
+      "Lslash"
+    ],
+    "uni1E6A": [
+      "ibreve",
+      "icircumflex",
+      "jcircumflex"
+    ],
+    "yen": [
+      "ibreve",
+      "icircumflex",
+      "idieresis",
+      "jcircumflex"
+    ]
+  }
+}

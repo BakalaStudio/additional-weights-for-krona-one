@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<glyph name="breve.cap" format="2">
+  <advance width="680" />
+  <outline>
+    <contour>
+      <point x="340" y="1640" type="qcurve" />
+      <point x="240" y="1640" />
+      <point x="82" y="1697" />
+      <point x="-31" y="1800" />
+      <point x="-99" y="1943" />
+      <point x="-109" y="2030" type="qcurve" />
+      <point x="118" y="2030" type="line" />
+      <point x="129" y="1944" />
+      <point x="246" y="1849" />
+      <point x="340" y="1849" type="qcurve" />
+      <point x="434" y="1849" />
+      <point x="551" y="1944" />
+      <point x="562" y="2030" type="qcurve" />
+      <point x="789" y="2030" type="line" />
+      <point x="779" y="1943" />
+      <point x="713" y="1800" />
+      <point x="601" y="1697" />
+      <point x="442" y="1640" />
+    </contour>
+  </outline>
+</glyph>

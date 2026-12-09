@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<glyph name="hungarumlaut.cap" format="2">
+  <advance width="680" />
+  <outline>
+    <contour>
+      <point x="678" y="1711" type="line" />
+      <point x="1067" y="2017" type="line" />
+      <point x="1202" y="1849" type="line" />
+      <point x="780" y="1562" type="line" />
+    </contour>
+    <contour>
+      <point x="84" y="1711" type="line" />
+      <point x="473" y="2017" type="line" />
+      <point x="608" y="1849" type="line" />
+      <point x="186" y="1562" type="line" />
+    </contour>
+  </outline>
+</glyph>

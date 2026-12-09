@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<glyph name="macron.cap" format="2">
+  <advance width="680" />
+  <outline>
+    <contour>
+      <point x="-56" y="2013" type="line" />
+      <point x="737" y="2013" type="line" />
+      <point x="737" y="1770" type="line" />
+      <point x="-56" y="1770" type="line" />
+    </contour>
+  </outline>
+</glyph>

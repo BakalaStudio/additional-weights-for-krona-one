@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<glyph name="tilde.cap" format="2">
+  <advance width="707" />
+  <outline>
+    <contour>
+      <point x="-94" y="1913" type="line" />
+      <point x="-40" y="1970" />
+      <point x="94" y="2030" />
+      <point x="166" y="2030" type="qcurve" />
+      <point x="229" y="2030" />
+      <point x="325" y="1991" />
+      <point x="411" y="1944" />
+      <point x="493" y="1905" />
+      <point x="542" y="1905" type="qcurve" />
+      <point x="572" y="1905" />
+      <point x="643" y="1922" />
+      <point x="713" y="1952" />
+      <point x="778" y="1994" />
+      <point x="802" y="2018" type="qcurve" />
+      <point x="802" y="1778" type="line" />
+      <point x="748" y="1721" />
+      <point x="614" y="1661" />
+      <point x="542" y="1661" type="qcurve" />
+      <point x="479" y="1661" />
+      <point x="383" y="1700" />
+      <point x="297" y="1747" />
+      <point x="215" y="1786" />
+      <point x="166" y="1786" type="qcurve" />
+      <point x="136" y="1786" />
+      <point x="65" y="1769" />
+      <point x="-5" y="1739" />
+      <point x="-70" y="1697" />
+      <point x="-94" y="1673" type="qcurve" />
+    </contour>
+  </outline>
+</glyph>

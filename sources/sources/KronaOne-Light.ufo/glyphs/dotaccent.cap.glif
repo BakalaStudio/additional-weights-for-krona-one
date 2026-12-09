@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<glyph name="dotaccent.cap" format="2">
+  <advance width="680" />
+  <outline>
+    <contour>
+      <point x="340" y="1730" type="qcurve" />
+      <point x="304" y="1730" />
+      <point x="251" y="1748" />
+      <point x="212" y="1783" />
+      <point x="192" y="1828" />
+      <point x="192" y="1854" type="qcurve" />
+      <point x="192" y="1881" />
+      <point x="212" y="1923" />
+      <point x="252" y="1959" />
+      <point x="306" y="1978" />
+      <point x="340" y="1978" type="qcurve" />
+      <point x="374" y="1978" />
+      <point x="428" y="1959" />
+      <point x="465" y="1925" />
+      <point x="487" y="1879" />
+      <point x="487" y="1854" type="qcurve" />
+      <point x="487" y="1830" />
+      <point x="464" y="1785" />
+      <point x="427" y="1751" />
+      <point x="372" y="1730" />
+    </contour>
+  </outline>
+</glyph>

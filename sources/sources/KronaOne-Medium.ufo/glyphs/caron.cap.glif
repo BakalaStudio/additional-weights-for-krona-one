@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<glyph name="caron.cap" format="2">
+  <advance width="1334" />
+  <outline>
+    <contour>
+      <point x="232" y="1836" type="line" />
+      <point x="330" y="2017" type="line" />
+      <point x="664" y="1849" type="line" />
+      <point x="998" y="2017" type="line" />
+      <point x="1096" y="1836" type="line" />
+      <point x="664" y="1622" type="line" />
+    </contour>
+  </outline>
+</glyph>

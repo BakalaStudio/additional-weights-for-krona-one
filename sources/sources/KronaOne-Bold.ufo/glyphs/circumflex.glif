@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<glyph name="circumflex" format="2">
+  <advance width="1084" />
+  <unicode hex="02C6" />
+  <outline>
+    <contour>
+      <point x="59" y="1547" type="line" />
+      <point x="539" y="1909" type="line" />
+      <point x="1019" y="1547" type="line" />
+      <point x="861" y="1339" type="line" />
+      <point x="539" y="1582" type="line" />
+      <point x="217" y="1339" type="line" />
+    </contour>
+  </outline>
+</glyph>

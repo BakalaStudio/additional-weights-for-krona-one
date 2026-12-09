@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<glyph name="mu" format="2">
+  <advance width="1706" />
+  <unicode hex="00B5" />
+  <outline>
+    <contour>
+      <point x="445" y="-481" type="line" />
+      <point x="185" y="-481" type="line" />
+      <point x="186" y="1180" type="line" />
+      <point x="186" y="1181" type="line" />
+      <point x="446" y="1181" type="line" />
+      <point x="446" y="598" type="line" />
+      <point x="446" y="510" />
+      <point x="487" y="364" />
+      <point x="587" y="260" />
+      <point x="748" y="206" />
+      <point x="869" y="206" type="qcurve" />
+      <point x="923" y="206" />
+      <point x="1035" y="232" />
+      <point x="1137" y="275" />
+      <point x="1225" y="334" />
+      <point x="1258" y="370" type="qcurve" />
+      <point x="1258" y="1181" type="line" />
+      <point x="1518" y="1181" type="line" />
+      <point x="1518" y="1" type="line" />
+      <point x="1258" y="1" type="line" />
+      <point x="1258" y="101" type="line" />
+      <point x="1143" y="37" />
+      <point x="912" y="-20" />
+      <point x="808" y="-20" type="qcurve" />
+      <point x="701" y="-20" />
+      <point x="521" y="22" />
+      <point x="445" y="72" type="qcurve" />
+    </contour>
+  </outline>
+</glyph>

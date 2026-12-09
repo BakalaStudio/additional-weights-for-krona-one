@@ -1,9 +1,0 @@
-<?xml version='1.0' encoding='UTF-8'?>
-<glyph name="quotedblbase" format="2">
-  <advance width="1529"/>
-  <unicode hex="201E"/>
-  <outline>
-    <component base="quoteleft" xScale="-0.99993896484375" yScale="-0.99993896484375" xOffset="914" yOffset="1279"/>
-    <component base="quoteleft" xScale="-0.99993896484375" yScale="-0.99993896484375" xOffset="1456" yOffset="1279"/>
-  </outline>
-</glyph>
