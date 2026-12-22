@@ -1,2 +1,2 @@
-964a8211daabaf133df6bf6c22515433f91d7dba2a3b48ae4184ae0592580b58  ttf/KronaOne-Variable.ttf
-858ba7a14a781d88dc382261efcff0e7d45b9977a003765fda1fbda48ceb45d8  woff2/KronaOne-Variable.woff2
+6fa0b2e2b942c6595e868a973c0a1b41da3d7dedb2eb4d9113a2db069633d771  ttf/KronaOne[wght].ttf
+f1fe1f79f9859973744f63cf2ef43d936b6a6cfa25dd1de3077312e6c9588b72  woff2/KronaOne[wght].woff2

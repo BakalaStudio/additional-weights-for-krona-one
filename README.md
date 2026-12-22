@@ -1,45 +1,45 @@
-# Krona One Variable
+# Krona One Variable · 1.051
 
-Yvonne Schüttler designed [Krona One](https://fonts.google.com/specimen/Krona+One). Eben Sorkin handled spacing and mastering for the original. Ma Rui developed the additional weights and variable font in this independent extension.
+Krona One is a wide sans serif designed by [Yvonne Schüttler](https://fonts.google.com/specimen/Krona+One). Eben Sorkin handled spacing and mastering for the original. Ma Rui developed the additional weights and variable font in this independent extension.
 
-[Download the desktop font](ttf/KronaOne-Variable.ttf?raw=true) · [Web font](woff2/KronaOne-Variable.woff2?raw=true) · [Editable sources](sources/) · [All character sheets](specimens/)
+[Desktop TTF](ttf/KronaOne%5Bwght%5D.ttf?raw=true) · [Web WOFF2](woff2/KronaOne%5Bwght%5D.woff2?raw=true) · [Release downloads](https://github.com/BakalaStudio/additional-weights-for-krona-one/releases/tag/v1.051) · [Editable sources](sources/) · [Character sheets](specimens/)
 
 ![Krona One from Light to Bold](specimens/selected-glyphs.png)
 
 ## Weight axis
 
-One file covers the full range from 300 to 700. Choose a named style or set any intermediate weight in an application that supports variable fonts.
+One file covers the range from 300 to 700. Choose a named style or set an intermediate weight in an application that supports variable fonts.
 
 | 300 | 400 | 500 | 600 | 700 |
 | --- | --- | --- | --- | --- |
 | Light | Regular (default) | Medium | SemiBold | Bold |
 
-The upstream Regular drawing served as the design reference for SemiBold 600. This extension has its own Regular at 400.
+**Upgrading from the original single-weight font?** Start with SemiBold 600 to match the weight of the original Regular. The new default Regular 400 is lighter.
 
 ## Desktop
 
-Install [KronaOne-Variable.ttf](ttf/KronaOne-Variable.ttf?raw=true) and choose **Krona One** in the font menu. If a different version of the family is already installed, check which version your application loads.
+Install `KronaOne[wght].ttf` and choose **Krona One** in the font menu. If you see only the original Regular, disable the older copy and reopen the application.
 
 ## Web
 
-Copy the [WOFF2 file](woff2/KronaOne-Variable.woff2?raw=true) to your site and adjust the path to match your stylesheet.
+Copy `KronaOne[wght].woff2` to your site and adjust the path to match your stylesheet.
 
 ```css
 @font-face {
   font-family: "Krona One";
-  src: url("./woff2/KronaOne-Variable.woff2") format("woff2");
+  src: url("./woff2/KronaOne[wght].woff2") format("woff2");
   font-weight: 300 700;
   font-style: normal;
   font-display: swap;
 }
 ```
 
-![Timetable set with Krona One](specimens/typesetting.png)
+![Ferry timetable set in Krona One](specimens/typesetting.png)
 
-## Source and license
+## Sources and license
 
-Version 1.030 includes [five UFO masters and a Designspace file](sources/), a reproducible Python build, and [checksums for both fonts](SHA256SUMS.txt).
+Version 1.051 includes 459 glyphs covering 434 Unicode code points. See the [character sheets](specimens/) for all five weights, the [build instructions](sources/) for the five UFO masters and Python scripts, and the [SHA-256 checksums](SHA256SUMS.txt) for both fonts.
 
-Original copyright © 2011 Sorkin Type Co. [Original project credits](https://github.com/googlefonts/kronaone/blob/72c7f1c10ccfa67e3cc1ce0eadbca479e78c84f3/FONTLOG.txt) · [SIL Open Font License 1.1](OFL.txt)
+[Authors](AUTHORS.txt) · [Contributors](CONTRIBUTORS.txt) · [Original project credits](https://github.com/googlefonts/kronaone/blob/72c7f1c10ccfa67e3cc1ce0eadbca479e78c84f3/FONTLOG.txt) · [SIL Open Font License 1.1](OFL.txt)
 
 The license reserves the names “Krona” and “Krona One”. Permission to use these names does not automatically extend to other modified versions.

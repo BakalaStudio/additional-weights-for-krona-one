@@ -64,21 +64,21 @@
       <point x="2708" y="493" type="qcurve" />
       <point x="1568" y="493" type="line" />
       <point x="1583" y="429" />
-      <point x="1676" y="321" />
-      <point x="1814" y="248" />
-      <point x="1999" y="205" />
+      <point x="1677" y="319" />
+      <point x="1818" y="246" />
+      <point x="2010" y="205" />
       <point x="2106" y="205" type="qcurve" />
-      <point x="2211" y="205" />
-      <point x="2416" y="246" />
+      <point x="2200" y="205" />
+      <point x="2413" y="245" />
       <point x="2512" y="280" type="qcurve" />
       <point x="2598" y="76" type="line" />
-      <point x="2542" y="52" />
-      <point x="2421" y="14" />
-      <point x="2294" y="-9" />
-      <point x="2152" y="-21" />
-      <point x="2077" y="-21" type="qcurve" />
-      <point x="1889" y="-21" />
-      <point x="1594" y="78" />
+      <point x="2540" y="51" />
+      <point x="2418" y="15" />
+      <point x="2285" y="-9" />
+      <point x="2146" y="-21" />
+      <point x="2079" y="-21" type="qcurve" />
+      <point x="1896" y="-21" />
+      <point x="1599" y="73" />
       <point x="1395" y="243" />
       <point x="1293" y="467" />
     </contour>

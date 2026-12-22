@@ -1,5 +1,7 @@
 """Build Krona One from five editable, point-compatible quadratic UFO masters."""
+from io import BytesIO
 from pathlib import Path
+import eszett, attachments, horizontal, metadata
 from types import SimpleNamespace
 import sys
 from spacing import add_drift_spacing
@@ -56,14 +58,14 @@ def load_master(path, template):
 
 
 def names(font):
-    text = {1:"Krona One", 2:"Regular", 3:"1.030;KronaOne;Variable",
-            4:"Krona One", 5:"Version 1.030", 6:"KronaOne-Variable",
+    text = {1:"Krona One", 2:"Regular", 3:"1.051;KronaOne;Variable",
+            4:"Krona One", 5:"Version 1.051", 6:"KronaOne-Regular",
             16:"Krona One", 17:"Regular", 18:"Krona One", 25:"KronaOne"}
     for name_id, value in text.items():
         font["name"].removeNames(nameID=name_id)
         font["name"].setName(value, name_id, 3, 1, 0x409)
         font["name"].setName(value, name_id, 1, 0, 0)
-    font["head"].fontRevision = 1.030
+    font["head"].fontRevision = 1.051
     font["head"].macStyle &= ~3
     font["OS/2"].fsSelection = (font["OS/2"].fsSelection & ~(1 | 32)) | 64
     font["OS/2"].usWeightClass = 400
@@ -115,6 +117,26 @@ def build(source_dir, output):
     spec, = design.axes
     masters = {s.location[spec.name]: load_master(s.path, source_dir / "font-tables.ttx")
                for s in design.sources}
+    # A shared component can preserve perfect symmetry with the wrong orientation.
+    for w, master in masters.items():
+        for name, side in (("guilsinglleft", -1), ("guilsinglright", 1),
+                           ("guillemotleft", -1), ("guillemotright", 1)):
+            glyf = master["glyf"]
+            pts, ends, flags = glyf[name].getCoordinates(glyf)
+            start = 0
+            for end in ends:
+                xs = [x for x,y in pts[start:end+1]]
+                ys = [y for x,y in pts[start:end+1]]
+                tip = min(xs) if side < 0 else max(xs)
+                if len(xs) != 6 or xs.count(tip) != 1 or abs(2*ys[xs.index(tip)] - max(ys) - min(ys)) > 2:
+                    raise ValueError(f"Incorrect guillemet direction at {name} / {w}")
+                start = end+1
+        # A half turn preserves winding. Only the accent in U+0123 turns.
+        base, accent = master["glyf"]["gcommaaccent"].components
+        name, matrix = accent.getComponentInfo()
+        if (base.glyphName != "g" or name != "commaaccent"
+                or matrix[:4] != (-1, 0, 0, -1)):
+            raise ValueError(f"Unexpected Latvian g accent at {w}")
     center = masters[spec.default]
     names(center)
     axis = Axis()
@@ -156,8 +178,7 @@ def build(source_dir, output):
     addOpenTypeFeatures(center, source_dir / "kerning.fea")
     apply_kern_regions(center, spec, regions, source_dir / "kerning.fea")
     # The four phantom points in each gvar tuple already carry the UFO advances and
-    # sidebearings. A duplicate HVAR changes subpixel placement of two upstream glyphs
-    # in FreeType despite producing identical advances.
+    # sidebearings. Build HVAR only after applying all spacing adjustments.
     add_light_spacing(center, source_dir / "spacing.json")
     add_bold_spacing(center, source_dir / "bold-spacing.json")
     add_collision_spacing(center, source_dir / "collision-spacing.json")
@@ -171,9 +192,32 @@ def build(source_dir, output):
     add_pace(center,source_dir / "pace.json")
     center["OS/2"].recalcAvgCharWidth(center)
     center.recalcTimestamp = False
-    center.save(output)
+    # Freeze quadratic master rounding before deriving the added glyphs.
+    intermediate = BytesIO()
+    center.save(intermediate)
+    intermediate.seek(0)
+    font = TTFont(intermediate, recalcTimestamp=False)
+    eszett.apply(font)
+    attachments.apply(font)
+    import technical
+    metadata.apply(font)
+    technical.apply(font)
+    import symbols
+    symbols.apply(font)
+    import extended
+    extended.apply(font)
+    import composed
+    composed.apply(font)
+    horizontal.apply(font)
+    import winding
+    winding.apply(font)
+    import rhythm, json
+    rhythm.apply(font,json.loads((source_dir/'rhythm.json').read_text(encoding='utf-8')))
+    import axis_map
+    axis_map.apply(font, locations)
+    font.save(output)
 
 
 if __name__ == "__main__":
     home = Path(__file__).resolve().parent
-    build(home / "sources", Path(sys.argv[1]) if len(sys.argv) > 1 else home / "KronaOne-Variable.ttf")
+    build(home / "sources", Path(sys.argv[1]) if len(sys.argv) > 1 else home / "KronaOne[wght].ttf")
