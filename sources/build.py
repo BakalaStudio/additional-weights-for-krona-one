@@ -58,14 +58,14 @@ def load_master(path, template):
 
 
 def names(font):
-    text = {1:"Krona One", 2:"Regular", 3:"1.051;KronaOne;Variable",
-            4:"Krona One", 5:"Version 1.051", 6:"KronaOne-Regular",
+    text = {1:"Krona One", 2:"Regular", 3:"1.052;KronaOne;Variable",
+            4:"Krona One", 5:"Version 1.052", 6:"KronaOne-Regular",
             16:"Krona One", 17:"Regular", 18:"Krona One", 25:"KronaOne"}
     for name_id, value in text.items():
         font["name"].removeNames(nameID=name_id)
         font["name"].setName(value, name_id, 3, 1, 0x409)
         font["name"].setName(value, name_id, 1, 0, 0)
-    font["head"].fontRevision = 1.051
+    font["head"].fontRevision = 1.052
     font["head"].macStyle &= ~3
     font["OS/2"].fsSelection = (font["OS/2"].fsSelection & ~(1 | 32)) | 64
     font["OS/2"].usWeightClass = 400

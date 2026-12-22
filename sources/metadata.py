@@ -18,14 +18,14 @@ def apply(font):
         raise ValueError('Unexpected cmap delta')
     name=font['name']
     original_notice = name.getDebugName(0)
-    values={0:COPYRIGHT + " " + original_notice,3:'1.051;STC;KronaOne-Regular',4:'Krona One Regular',
-            5:'Version 1.051',6:'KronaOne-Regular',18:'Krona One Regular'}
+    values={0:COPYRIGHT + " " + original_notice,3:'1.052;STC;KronaOne-Regular',4:'Krona One Regular',
+            5:'Version 1.052',6:'KronaOne-Regular',18:'Krona One Regular'}
     for n in (*values,16,17):
         name.removeNames(nameID=n)
     for n,val in values.items():
         for lang in [(3,1,0x409),(1,0,0)]:
             name.setName(val,n,*lang)
-    font['head'].fontRevision=1.051
+    font['head'].fontRevision=1.052
     os2=font['OS/2']
     os2.version=max(os2.version,4)
     os2.fsSelection |= 1 << 7

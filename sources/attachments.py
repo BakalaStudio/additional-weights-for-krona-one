@@ -170,8 +170,13 @@ def _features(font):
     ]
     # The top of the ogonek is designed to line up with a base's right foot.
     # Existing precomposed characters continue to use their original outlines.
+    # Anchor reference heights are constant across the weight axis.
+    # Keep existing placement when the Regular outline moves by a few units.
+    anchor_min = {'y': -528, 'ygrave': -528, 'yacute': -528, 'ycircumflex': -528, 'ydieresis': -528}
+    anchor_max = {'Aring': 2029, 'Uring': 2029, 'gcommaaccent': 1652, 'uni030A.cap': 2029}
     for name, base in bases.items():
         glyph = glyf[name]
+        top_y = anchor_max.get(name, glyph.yMax)
         middle = round((glyph.xMin + glyph.xMax) / 2)
         x = 341 if base in "IiJjıȷ" else middle
         if base == 't':
@@ -180,9 +185,9 @@ def _features(font):
             x = 610
         # Existing precomposed above accents need room for the next mark.
         top_shift = 0
-        if glyph.yMax > (1650 if name in caps else 1300) and name not in ("i", "j"):
-            top_shift = glyph.yMax + 64 - (1563 if name in caps else 1280)
-        bottom = min(0, glyph.yMin + 20)
+        if top_y > (1650 if name in caps else 1300) and name not in ("i", "j"):
+            top_shift = top_y + 64 - (1563 if name in caps else 1280)
+        bottom = min(0, anchor_min.get(name, glyph.yMin) + 20)
         comma = {"T": 847, "t": 515, "S": 1012, "s": 742}.get(base, x)
         cedilla = {"c": 758, "s": 741}.get(base, x)
         right = glyph.xMax if base in "AaEeIiıUuLl" else x + 160
@@ -193,7 +198,7 @@ def _features(font):
     lines += ["} mark;", "feature mkmk {"]
     for name in top:
         # Leave space for a second, lower-case-form accent, including Bold.
-        lines.append(f"pos mark {name} <anchor 0 {glyf[name].yMax - 1160}> mark @top;")
+        lines.append(f"pos mark {name} <anchor 0 {anchor_max.get(name, glyf[name].yMax) - 1160}> mark @top;")
     for name in below:
         y = glyf[name].yMin - 200
         lines.append(f"pos mark {name} <anchor 0 {y}> mark @commaBelow "

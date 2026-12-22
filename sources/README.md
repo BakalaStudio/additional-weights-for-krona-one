@@ -1,4 +1,4 @@
-# Building Krona One 1.051
+# Building Krona One 1.052
 
 Open [KronaOne.designspace](sources/KronaOne.designspace) with the five masters in their original relative locations. Each UFO contains 424 base glyphs. The build scripts add and assemble characters, position marks, set spacing and kerning, and write the final font with 459 glyphs.
 
